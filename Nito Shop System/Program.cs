@@ -16,7 +16,7 @@ namespace Nito_Shop_System
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new NitoHomeScreen());
+            Application.Run(new LoginPage());
         }
     }
 }

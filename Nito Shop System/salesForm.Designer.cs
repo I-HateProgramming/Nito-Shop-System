@@ -108,23 +108,27 @@
             // 
             // filterBtn
             // 
-            this.filterBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.filterBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.filterBtn.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.filterBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.filterBtn.Location = new System.Drawing.Point(693, 164);
             this.filterBtn.Name = "filterBtn";
             this.filterBtn.Size = new System.Drawing.Size(143, 45);
             this.filterBtn.TabIndex = 20;
             this.filterBtn.Text = "Filter";
-            this.filterBtn.UseVisualStyleBackColor = true;
+            this.filterBtn.UseVisualStyleBackColor = false;
             // 
             // showAllBtn
             // 
-            this.showAllBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.showAllBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.showAllBtn.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.showAllBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.showAllBtn.Location = new System.Drawing.Point(842, 164);
             this.showAllBtn.Name = "showAllBtn";
             this.showAllBtn.Size = new System.Drawing.Size(143, 45);
             this.showAllBtn.TabIndex = 21;
             this.showAllBtn.Text = "Show All";
-            this.showAllBtn.UseVisualStyleBackColor = true;
+            this.showAllBtn.UseVisualStyleBackColor = false;
             // 
             // dataGridView1
             // 
@@ -167,6 +171,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(1062, 728);
             this.Controls.Add(this.totalSalesLbl);
             this.Controls.Add(this.totalSalesTextLbl);

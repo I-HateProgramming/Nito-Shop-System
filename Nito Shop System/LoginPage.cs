@@ -74,5 +74,6 @@ namespace Nito_Shop_System
         {
             Helper.ConfirmExit();
         }
+
     }
 }
