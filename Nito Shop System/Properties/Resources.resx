@@ -118,13 +118,34 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="940768274_1532103852097508_4157090203705041761_n (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\940768274_1532103852097508_4157090203705041761_n (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="940929739_3386641675058124_1322613868408305604_n (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\940929739_3386641675058124_1322613868408305604_n (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="943243890_1142359415438048_3320296999595372081_n (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\943243890_1142359415438048_3320296999595372081_n (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="941058467_1679818353614807_17504341050421476_n (1)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\941058467_1679818353614807_17504341050421476_n (1)1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="images" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\images.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="941058467_1679818353614807_17504341050421476_n (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\941058467_1679818353614807_17504341050421476_n (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="941058467_1679818353614807_17504341050421476_n (1)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\941058467_1679818353614807_17504341050421476_n (1)1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="943099189_1135711685905453_3329464121782992144_n (1) (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\943099189_1135711685905453_3329464121782992144_n (1) (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="941248965_1668133544962328_3774074903108993302_n (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\941248965_1668133544962328_3774074903108993302_n (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="942323850_1176404824805281_242906431604631160_n (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\942323850_1176404824805281_242906431604631160_n (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="942308477_994961713262545_4283745919801382629_n" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\942308477_994961713262545_4283745919801382629_n.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

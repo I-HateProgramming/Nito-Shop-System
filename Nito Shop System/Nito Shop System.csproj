@@ -136,5 +136,26 @@
   <ItemGroup>
     <None Include="Resources\941058467_1679818353614807_17504341050421476_n %281%291.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\941248965_1668133544962328_3774074903108993302_n %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\942323850_1176404824805281_242906431604631160_n %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\943099189_1135711685905453_3329464121782992144_n %281%29 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\940768274_1532103852097508_4157090203705041761_n %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\940929739_3386641675058124_1322613868408305604_n %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\943243890_1142359415438048_3320296999595372081_n %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\942308477_994961713262545_4283745919801382629_n.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

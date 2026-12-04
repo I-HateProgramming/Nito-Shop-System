@@ -63,6 +63,26 @@ namespace Nito_Shop_System.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _940768274_1532103852097508_4157090203705041761_n__1_ {
+            get {
+                object obj = ResourceManager.GetObject("940768274_1532103852097508_4157090203705041761_n (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _940929739_3386641675058124_1322613868408305604_n__1_ {
+            get {
+                object obj = ResourceManager.GetObject("940929739_3386641675058124_1322613868408305604_n (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap _941058467_1679818353614807_17504341050421476_n__1_ {
             get {
                 object obj = ResourceManager.GetObject("941058467_1679818353614807_17504341050421476_n (1)", resourceCulture);
@@ -76,6 +96,56 @@ namespace Nito_Shop_System.Properties {
         internal static System.Drawing.Bitmap _941058467_1679818353614807_17504341050421476_n__1_1 {
             get {
                 object obj = ResourceManager.GetObject("941058467_1679818353614807_17504341050421476_n (1)1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _941248965_1668133544962328_3774074903108993302_n__1_ {
+            get {
+                object obj = ResourceManager.GetObject("941248965_1668133544962328_3774074903108993302_n (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _942308477_994961713262545_4283745919801382629_n {
+            get {
+                object obj = ResourceManager.GetObject("942308477_994961713262545_4283745919801382629_n", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _942323850_1176404824805281_242906431604631160_n__1_ {
+            get {
+                object obj = ResourceManager.GetObject("942323850_1176404824805281_242906431604631160_n (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _943099189_1135711685905453_3329464121782992144_n__1___1_ {
+            get {
+                object obj = ResourceManager.GetObject("943099189_1135711685905453_3329464121782992144_n (1) (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _943243890_1142359415438048_3320296999595372081_n__1_ {
+            get {
+                object obj = ResourceManager.GetObject("943243890_1142359415438048_3320296999595372081_n (1)", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
