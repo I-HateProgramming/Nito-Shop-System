@@ -20,6 +20,13 @@ namespace Nito_Shop_System
             }
         }
 
+        public static void toLoginPage(Form currentForm)
+        {
+            LoginPage login = new LoginPage();
+            login.Show();
+            currentForm.Close();
+        }
+
         public static void toHomeScreen(Form currentForm)
         {
             NitoHomeScreen homescreen = new NitoHomeScreen();

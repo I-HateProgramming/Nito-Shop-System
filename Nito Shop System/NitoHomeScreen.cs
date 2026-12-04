@@ -17,21 +17,21 @@ namespace Nito_Shop_System
             InitializeComponent();
         }
 
-        private void exitBtn_Click(object sender, EventArgs e)
+        private void logoutBtn_Click(object sender, EventArgs e)
         {
-            Helper.ConfirmExit();
+            Helper.toLoginPage(this);
         }
 
         private void inboundBtn_Click(object sender, EventArgs e)
         {
-            inBoundForm inbound = new inBoundForm();
+            incomingForm inbound = new incomingForm();
             inbound.Show();
             this.Hide();
         }
 
         private void outboundBtn_Click(object sender, EventArgs e)
         {
-            outBoundForm outbound = new outBoundForm();
+            outgoingForm outbound = new outgoingForm();
             outbound.Show();
             this.Hide();
         }

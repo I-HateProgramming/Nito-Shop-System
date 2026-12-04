@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Nito_Shop_System
 {
-    public partial class outBoundForm : Form
+    public partial class outgoingForm : Form
     {
-        public outBoundForm()
+        public outgoingForm()
         {
             InitializeComponent();
         }

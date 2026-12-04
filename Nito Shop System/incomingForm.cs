@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Nito_Shop_System
 {
-    public partial class inBoundForm : Form
+    public partial class incomingForm : Form
     {
-        public inBoundForm()
+        public incomingForm()
         {
             InitializeComponent();
         }
@@ -20,11 +20,6 @@ namespace Nito_Shop_System
         private void backBtn_Click(object sender, EventArgs e)
         {
             Helper.toHomeScreen(this);
-        }
-
-        private void inBoundForm_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }

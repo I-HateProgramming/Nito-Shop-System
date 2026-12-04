@@ -48,11 +48,11 @@
   <ItemGroup>
     <Compile Include="dConnection.cs" />
     <Compile Include="Helper.cs" />
-    <Compile Include="inBoundForm.cs">
+    <Compile Include="incomingForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="inBoundForm.Designer.cs">
-      <DependentUpon>inBoundForm.cs</DependentUpon>
+    <Compile Include="incomingForm.Designer.cs">
+      <DependentUpon>incomingForm.cs</DependentUpon>
     </Compile>
     <Compile Include="inventoryForm.cs">
       <SubType>Form</SubType>
@@ -72,11 +72,11 @@
     <Compile Include="NitoHomeScreen.Designer.cs">
       <DependentUpon>NitoHomeScreen.cs</DependentUpon>
     </Compile>
-    <Compile Include="outBoundForm.cs">
+    <Compile Include="outgoingForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="outBoundForm.Designer.cs">
-      <DependentUpon>outBoundForm.cs</DependentUpon>
+    <Compile Include="outgoingForm.Designer.cs">
+      <DependentUpon>outgoingForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -86,8 +86,8 @@
     <Compile Include="salesForm.Designer.cs">
       <DependentUpon>salesForm.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="inBoundForm.resx">
-      <DependentUpon>inBoundForm.cs</DependentUpon>
+    <EmbeddedResource Include="incomingForm.resx">
+      <DependentUpon>incomingForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="inventoryForm.resx">
       <DependentUpon>inventoryForm.cs</DependentUpon>
@@ -98,8 +98,8 @@
     <EmbeddedResource Include="NitoHomeScreen.resx">
       <DependentUpon>NitoHomeScreen.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="outBoundForm.resx">
-      <DependentUpon>outBoundForm.cs</DependentUpon>
+    <EmbeddedResource Include="outgoingForm.resx">
+      <DependentUpon>outgoingForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
