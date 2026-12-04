@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.inboundBtn = new System.Windows.Forms.Button();
-            this.outboundBtn = new System.Windows.Forms.Button();
+            this.incomingBtn = new System.Windows.Forms.Button();
+            this.outgoingBtn = new System.Windows.Forms.Button();
             this.salesBtn = new System.Windows.Forms.Button();
             this.inventoryBtn = new System.Windows.Forms.Button();
             this.logoutBtn = new System.Windows.Forms.Button();
@@ -56,37 +56,37 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
-            // inboundBtn
+            // incomingBtn
             // 
-            this.inboundBtn.BackColor = System.Drawing.Color.Tan;
-            this.inboundBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.inboundBtn.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.inboundBtn.Location = new System.Drawing.Point(469, 320);
-            this.inboundBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.inboundBtn.Name = "inboundBtn";
-            this.inboundBtn.Size = new System.Drawing.Size(245, 203);
-            this.inboundBtn.TabIndex = 6;
-            this.inboundBtn.TabStop = false;
-            this.inboundBtn.Text = "Incoming Orders";
-            this.inboundBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.inboundBtn.UseVisualStyleBackColor = false;
-            this.inboundBtn.Click += new System.EventHandler(this.inboundBtn_Click);
+            this.incomingBtn.BackColor = System.Drawing.Color.Tan;
+            this.incomingBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.incomingBtn.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.incomingBtn.Location = new System.Drawing.Point(469, 320);
+            this.incomingBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.incomingBtn.Name = "incomingBtn";
+            this.incomingBtn.Size = new System.Drawing.Size(245, 203);
+            this.incomingBtn.TabIndex = 6;
+            this.incomingBtn.TabStop = false;
+            this.incomingBtn.Text = "Incoming Orders";
+            this.incomingBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.incomingBtn.UseVisualStyleBackColor = false;
+            this.incomingBtn.Click += new System.EventHandler(this.incomingBtn_Click);
             // 
-            // outboundBtn
+            // outgoingBtn
             // 
-            this.outboundBtn.BackColor = System.Drawing.Color.Tan;
-            this.outboundBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.outboundBtn.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.outboundBtn.Location = new System.Drawing.Point(740, 320);
-            this.outboundBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.outboundBtn.Name = "outboundBtn";
-            this.outboundBtn.Size = new System.Drawing.Size(237, 203);
-            this.outboundBtn.TabIndex = 7;
-            this.outboundBtn.TabStop = false;
-            this.outboundBtn.Text = "Outgoing Orders";
-            this.outboundBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.outboundBtn.UseVisualStyleBackColor = false;
-            this.outboundBtn.Click += new System.EventHandler(this.outboundBtn_Click);
+            this.outgoingBtn.BackColor = System.Drawing.Color.Tan;
+            this.outgoingBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.outgoingBtn.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.outgoingBtn.Location = new System.Drawing.Point(740, 320);
+            this.outgoingBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.outgoingBtn.Name = "outgoingBtn";
+            this.outgoingBtn.Size = new System.Drawing.Size(237, 203);
+            this.outgoingBtn.TabIndex = 7;
+            this.outgoingBtn.TabStop = false;
+            this.outgoingBtn.Text = "Outgoing Orders";
+            this.outgoingBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.outgoingBtn.UseVisualStyleBackColor = false;
+            this.outgoingBtn.Click += new System.EventHandler(this.outgoingBtn_Click);
             // 
             // salesBtn
             // 
@@ -303,8 +303,8 @@
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.salesBtn);
             this.Controls.Add(this.inventoryBtn);
-            this.Controls.Add(this.outboundBtn);
-            this.Controls.Add(this.inboundBtn);
+            this.Controls.Add(this.outgoingBtn);
+            this.Controls.Add(this.incomingBtn);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "NitoHomeScreen";
@@ -325,8 +325,8 @@
         }
 
         #endregion
-        private System.Windows.Forms.Button inboundBtn;
-        private System.Windows.Forms.Button outboundBtn;
+        private System.Windows.Forms.Button incomingBtn;
+        private System.Windows.Forms.Button outgoingBtn;
         private System.Windows.Forms.Button salesBtn;
         private System.Windows.Forms.Button inventoryBtn;
         private System.Windows.Forms.Button logoutBtn;

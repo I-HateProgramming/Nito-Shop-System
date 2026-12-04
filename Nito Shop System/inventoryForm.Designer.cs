@@ -33,7 +33,6 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(inventoryForm));
-            this.label1 = new System.Windows.Forms.Label();
             this.dgvInventory = new System.Windows.Forms.DataGridView();
             this.ProductId = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ProductName = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -52,17 +51,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvInventory)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Linen;
-            this.label1.Font = new System.Drawing.Font("Franklin Gothic Heavy", 21.85714F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label1.Location = new System.Drawing.Point(165, 124);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(0, 43);
-            this.label1.TabIndex = 16;
             // 
             // dgvInventory
             // 
@@ -94,7 +82,7 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvInventory.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvInventory.Location = new System.Drawing.Point(44, 175);
-            this.dgvInventory.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dgvInventory.Margin = new System.Windows.Forms.Padding(4);
             this.dgvInventory.Name = "dgvInventory";
             dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle4.BackColor = System.Drawing.Color.Beige;
@@ -156,7 +144,7 @@
             this.btnFilter.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnFilter.ForeColor = System.Drawing.Color.SaddleBrown;
             this.btnFilter.Location = new System.Drawing.Point(1169, 112);
-            this.btnFilter.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnFilter.Margin = new System.Windows.Forms.Padding(4);
             this.btnFilter.Name = "btnFilter";
             this.btnFilter.Size = new System.Drawing.Size(183, 46);
             this.btnFilter.TabIndex = 22;
@@ -175,7 +163,7 @@
             "Low Stock",
             "Out of Stock"});
             this.cmbStockStatus.Location = new System.Drawing.Point(856, 112);
-            this.cmbStockStatus.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cmbStockStatus.Margin = new System.Windows.Forms.Padding(4);
             this.cmbStockStatus.Name = "cmbStockStatus";
             this.cmbStockStatus.Size = new System.Drawing.Size(283, 38);
             this.cmbStockStatus.TabIndex = 21;
@@ -194,7 +182,7 @@
             "Accessories",
             "Decorations"});
             this.cmbCategory.Location = new System.Drawing.Point(516, 110);
-            this.cmbCategory.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cmbCategory.Margin = new System.Windows.Forms.Padding(4);
             this.cmbCategory.Name = "cmbCategory";
             this.cmbCategory.Size = new System.Drawing.Size(331, 38);
             this.cmbCategory.TabIndex = 20;
@@ -206,7 +194,7 @@
             this.txtSearch.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtSearch.ForeColor = System.Drawing.Color.SaddleBrown;
             this.txtSearch.Location = new System.Drawing.Point(40, 112);
-            this.txtSearch.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtSearch.Margin = new System.Windows.Forms.Padding(4);
             this.txtSearch.Name = "txtSearch";
             this.txtSearch.Size = new System.Drawing.Size(467, 37);
             this.txtSearch.TabIndex = 19;
@@ -218,7 +206,7 @@
             this.btnAddProduct.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAddProduct.ForeColor = System.Drawing.Color.SaddleBrown;
             this.btnAddProduct.Location = new System.Drawing.Point(1360, 112);
-            this.btnAddProduct.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnAddProduct.Margin = new System.Windows.Forms.Padding(4);
             this.btnAddProduct.Name = "btnAddProduct";
             this.btnAddProduct.Size = new System.Drawing.Size(169, 46);
             this.btnAddProduct.TabIndex = 18;
@@ -278,7 +266,6 @@
             this.Controls.Add(this.cmbCategory);
             this.Controls.Add(this.txtSearch);
             this.Controls.Add(this.btnAddProduct);
-            this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "inventoryForm";
@@ -293,7 +280,6 @@
         }
 
         #endregion
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.DataGridView dgvInventory;
         private System.Windows.Forms.Button btnFilter;
         private System.Windows.Forms.ComboBox cmbStockStatus;

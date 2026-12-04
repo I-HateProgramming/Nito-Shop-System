@@ -22,14 +22,14 @@ namespace Nito_Shop_System
             Helper.toLoginPage(this);
         }
 
-        private void inboundBtn_Click(object sender, EventArgs e)
+        private void incomingBtn_Click(object sender, EventArgs e)
         {
             incomingForm inbound = new incomingForm();
             inbound.Show();
             this.Hide();
         }
 
-        private void outboundBtn_Click(object sender, EventArgs e)
+        private void outgoingBtn_Click(object sender, EventArgs e)
         {
             outgoingForm outbound = new outgoingForm();
             outbound.Show();
