@@ -10,7 +10,7 @@ namespace Nito_Shop_System
 {
     public static class dConnection
     {
-        public static string ConnectionString = @"Data Source=LAPTOP-JBA0TGBN\SQLEXPRESS;Initial Catalog=Nito_DB;Integrated Security=True;TrustServerCertificate=True";
+        public static string ConnectionString = @"Data Source=.\SQLEXPRESS;Initial Catalog=Nito_DB;Integrated Security=True;TrustServerCertificate=True";
 
         public static DataTable GetData(string query)
         {
