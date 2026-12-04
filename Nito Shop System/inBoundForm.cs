@@ -22,5 +22,9 @@ namespace Nito_Shop_System
             Helper.toHomeScreen(this);
         }
 
+        private void inBoundForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
