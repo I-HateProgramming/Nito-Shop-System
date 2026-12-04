@@ -59,7 +59,7 @@
             // dtpFrom
             // 
             this.dtpFrom.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpFrom.Location = new System.Drawing.Point(173, 111);
+            this.dtpFrom.Location = new System.Drawing.Point(176, 119);
             this.dtpFrom.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dtpFrom.Name = "dtpFrom";
             this.dtpFrom.Size = new System.Drawing.Size(592, 37);
@@ -68,7 +68,7 @@
             // toFrom
             // 
             this.toFrom.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.toFrom.Location = new System.Drawing.Point(847, 111);
+            this.toFrom.Location = new System.Drawing.Point(847, 119);
             this.toFrom.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.toFrom.Name = "toFrom";
             this.toFrom.Size = new System.Drawing.Size(632, 37);
@@ -90,7 +90,7 @@
             this.filterBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.filterBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.filterBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.filterBtn.Location = new System.Drawing.Point(1120, 154);
+            this.filterBtn.Location = new System.Drawing.Point(1137, 160);
             this.filterBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.filterBtn.Name = "filterBtn";
             this.filterBtn.Size = new System.Drawing.Size(191, 46);
@@ -103,7 +103,7 @@
             this.showAllBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.showAllBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.showAllBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.showAllBtn.Location = new System.Drawing.Point(1335, 154);
+            this.showAllBtn.Location = new System.Drawing.Point(1334, 160);
             this.showAllBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.showAllBtn.Name = "showAllBtn";
             this.showAllBtn.Size = new System.Drawing.Size(191, 46);
@@ -118,7 +118,7 @@
             this.dataGridView1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(37, 208);
+            this.dataGridView1.Location = new System.Drawing.Point(37, 220);
             this.dataGridView1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.ReadOnly = true;
@@ -134,7 +134,7 @@
             this.totalSalesTextLbl.AutoSize = true;
             this.totalSalesTextLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.totalSalesTextLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.totalSalesTextLbl.Location = new System.Drawing.Point(31, 752);
+            this.totalSalesTextLbl.Location = new System.Drawing.Point(31, 764);
             this.totalSalesTextLbl.Name = "totalSalesTextLbl";
             this.totalSalesTextLbl.Size = new System.Drawing.Size(155, 32);
             this.totalSalesTextLbl.TabIndex = 23;
@@ -145,7 +145,7 @@
             this.totalSalesLbl.AutoSize = true;
             this.totalSalesLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.totalSalesLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.totalSalesLbl.Location = new System.Drawing.Point(189, 752);
+            this.totalSalesLbl.Location = new System.Drawing.Point(189, 764);
             this.totalSalesLbl.Name = "totalSalesLbl";
             this.totalSalesLbl.Size = new System.Drawing.Size(93, 32);
             this.totalSalesLbl.TabIndex = 24;

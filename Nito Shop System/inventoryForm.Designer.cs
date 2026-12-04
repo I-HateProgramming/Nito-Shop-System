@@ -34,20 +34,20 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(inventoryForm));
             this.dgvInventory = new System.Windows.Forms.DataGridView();
+            this.filterBtn = new System.Windows.Forms.Button();
+            this.cmbStockStatus = new System.Windows.Forms.ComboBox();
+            this.cmbCategory = new System.Windows.Forms.ComboBox();
+            this.txtSearch = new System.Windows.Forms.TextBox();
+            this.addProductBtn = new System.Windows.Forms.Button();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.backBtn = new System.Windows.Forms.Button();
+            this.label9 = new System.Windows.Forms.Label();
             this.ProductId = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ProductName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Category = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Quantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Price = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Satatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.btnFilter = new System.Windows.Forms.Button();
-            this.cmbStockStatus = new System.Windows.Forms.ComboBox();
-            this.cmbCategory = new System.Windows.Forms.ComboBox();
-            this.txtSearch = new System.Windows.Forms.TextBox();
-            this.btnAddProduct = new System.Windows.Forms.Button();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.backBtn = new System.Windows.Forms.Button();
-            this.label9 = new System.Windows.Forms.Label();
+            this.Status = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvInventory)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
@@ -72,7 +72,7 @@
             this.Category,
             this.Quantity,
             this.Price,
-            this.Satatus});
+            this.Status});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.Tan;
             dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -96,60 +96,18 @@
             this.dgvInventory.Size = new System.Drawing.Size(1485, 599);
             this.dgvInventory.TabIndex = 23;
             // 
-            // ProductId
+            // filterBtn
             // 
-            this.ProductId.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.ProductId.HeaderText = "Product ID";
-            this.ProductId.MinimumWidth = 6;
-            this.ProductId.Name = "ProductId";
-            // 
-            // ProductName
-            // 
-            this.ProductName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.ProductName.HeaderText = "Product Name";
-            this.ProductName.MinimumWidth = 6;
-            this.ProductName.Name = "ProductName";
-            // 
-            // Category
-            // 
-            this.Category.HeaderText = "Category";
-            this.Category.MinimumWidth = 6;
-            this.Category.Name = "Category";
-            this.Category.Width = 125;
-            // 
-            // Quantity
-            // 
-            this.Quantity.HeaderText = "Quantity";
-            this.Quantity.MinimumWidth = 6;
-            this.Quantity.Name = "Quantity";
-            this.Quantity.Width = 125;
-            // 
-            // Price
-            // 
-            this.Price.HeaderText = "Price";
-            this.Price.MinimumWidth = 6;
-            this.Price.Name = "Price";
-            this.Price.Width = 125;
-            // 
-            // Satatus
-            // 
-            this.Satatus.HeaderText = "Status";
-            this.Satatus.MinimumWidth = 6;
-            this.Satatus.Name = "Satatus";
-            this.Satatus.Width = 125;
-            // 
-            // btnFilter
-            // 
-            this.btnFilter.BackColor = System.Drawing.Color.Linen;
-            this.btnFilter.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnFilter.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.btnFilter.Location = new System.Drawing.Point(1169, 112);
-            this.btnFilter.Margin = new System.Windows.Forms.Padding(4);
-            this.btnFilter.Name = "btnFilter";
-            this.btnFilter.Size = new System.Drawing.Size(183, 46);
-            this.btnFilter.TabIndex = 22;
-            this.btnFilter.Text = "Filter";
-            this.btnFilter.UseVisualStyleBackColor = false;
+            this.filterBtn.BackColor = System.Drawing.Color.Linen;
+            this.filterBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.filterBtn.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.filterBtn.Location = new System.Drawing.Point(1169, 112);
+            this.filterBtn.Margin = new System.Windows.Forms.Padding(4);
+            this.filterBtn.Name = "filterBtn";
+            this.filterBtn.Size = new System.Drawing.Size(183, 46);
+            this.filterBtn.TabIndex = 22;
+            this.filterBtn.Text = "Filter";
+            this.filterBtn.UseVisualStyleBackColor = false;
             // 
             // cmbStockStatus
             // 
@@ -200,18 +158,18 @@
             this.txtSearch.TabIndex = 19;
             this.txtSearch.Text = "Search";
             // 
-            // btnAddProduct
+            // addProductBtn
             // 
-            this.btnAddProduct.BackColor = System.Drawing.Color.Linen;
-            this.btnAddProduct.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAddProduct.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.btnAddProduct.Location = new System.Drawing.Point(1360, 112);
-            this.btnAddProduct.Margin = new System.Windows.Forms.Padding(4);
-            this.btnAddProduct.Name = "btnAddProduct";
-            this.btnAddProduct.Size = new System.Drawing.Size(169, 46);
-            this.btnAddProduct.TabIndex = 18;
-            this.btnAddProduct.Text = "+ Add Product";
-            this.btnAddProduct.UseVisualStyleBackColor = false;
+            this.addProductBtn.BackColor = System.Drawing.Color.Linen;
+            this.addProductBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.addProductBtn.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.addProductBtn.Location = new System.Drawing.Point(1360, 112);
+            this.addProductBtn.Margin = new System.Windows.Forms.Padding(4);
+            this.addProductBtn.Name = "addProductBtn";
+            this.addProductBtn.Size = new System.Drawing.Size(169, 46);
+            this.addProductBtn.TabIndex = 18;
+            this.addProductBtn.Text = "+ Add Product";
+            this.addProductBtn.UseVisualStyleBackColor = false;
             // 
             // panel1
             // 
@@ -253,6 +211,48 @@
             this.label9.TabIndex = 18;
             this.label9.Text = "Inventory Management";
             // 
+            // ProductId
+            // 
+            this.ProductId.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.ProductId.HeaderText = "Product ID";
+            this.ProductId.MinimumWidth = 6;
+            this.ProductId.Name = "ProductId";
+            // 
+            // ProductName
+            // 
+            this.ProductName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.ProductName.HeaderText = "Product Name";
+            this.ProductName.MinimumWidth = 6;
+            this.ProductName.Name = "ProductName";
+            // 
+            // Category
+            // 
+            this.Category.HeaderText = "Category";
+            this.Category.MinimumWidth = 6;
+            this.Category.Name = "Category";
+            this.Category.Width = 125;
+            // 
+            // Quantity
+            // 
+            this.Quantity.HeaderText = "Quantity";
+            this.Quantity.MinimumWidth = 6;
+            this.Quantity.Name = "Quantity";
+            this.Quantity.Width = 125;
+            // 
+            // Price
+            // 
+            this.Price.HeaderText = "Price";
+            this.Price.MinimumWidth = 6;
+            this.Price.Name = "Price";
+            this.Price.Width = 125;
+            // 
+            // Status
+            // 
+            this.Status.HeaderText = "Status";
+            this.Status.MinimumWidth = 6;
+            this.Status.Name = "Status";
+            this.Status.Width = 125;
+            // 
             // inventoryForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -261,11 +261,11 @@
             this.ClientSize = new System.Drawing.Size(1579, 814);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.dgvInventory);
-            this.Controls.Add(this.btnFilter);
+            this.Controls.Add(this.filterBtn);
             this.Controls.Add(this.cmbStockStatus);
             this.Controls.Add(this.cmbCategory);
             this.Controls.Add(this.txtSearch);
-            this.Controls.Add(this.btnAddProduct);
+            this.Controls.Add(this.addProductBtn);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "inventoryForm";
@@ -281,19 +281,19 @@
 
         #endregion
         private System.Windows.Forms.DataGridView dgvInventory;
-        private System.Windows.Forms.Button btnFilter;
+        private System.Windows.Forms.Button filterBtn;
         private System.Windows.Forms.ComboBox cmbStockStatus;
         private System.Windows.Forms.ComboBox cmbCategory;
         private System.Windows.Forms.TextBox txtSearch;
-        private System.Windows.Forms.Button btnAddProduct;
+        private System.Windows.Forms.Button addProductBtn;
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Button backBtn;
+        private System.Windows.Forms.Label label9;
         private System.Windows.Forms.DataGridViewTextBoxColumn ProductId;
         private System.Windows.Forms.DataGridViewTextBoxColumn ProductName;
         private System.Windows.Forms.DataGridViewTextBoxColumn Category;
         private System.Windows.Forms.DataGridViewTextBoxColumn Quantity;
         private System.Windows.Forms.DataGridViewTextBoxColumn Price;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Satatus;
-        private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Button backBtn;
-        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Status;
     }
 }

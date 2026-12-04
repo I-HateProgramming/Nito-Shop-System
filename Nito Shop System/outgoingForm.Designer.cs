@@ -42,12 +42,12 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.comboBox3 = new System.Windows.Forms.ComboBox();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.cmbPackagingInstructions = new System.Windows.Forms.ComboBox();
+            this.cmbHandlingInstructions = new System.Windows.Forms.ComboBox();
+            this.cmbPackagingMaterial = new System.Windows.Forms.ComboBox();
+            this.productNameTxt = new System.Windows.Forms.TextBox();
+            this.productIdTxt = new System.Windows.Forms.TextBox();
+            this.dgvOutgoing = new System.Windows.Forms.DataGridView();
             this.Column1 = new System.Windows.Forms.DataGridViewCheckBoxColumn();
             this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -59,10 +59,10 @@
             this.panel1 = new System.Windows.Forms.Panel();
             this.backBtn = new System.Windows.Forms.Button();
             this.removeBtn = new System.Windows.Forms.Button();
-            this.label10 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.productResultLbl = new System.Windows.Forms.Label();
+            this.customerResultLbl = new System.Windows.Forms.Label();
+            this.deliveryOrderResultLbl = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvOutgoing)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -193,65 +193,65 @@
             this.label2.TabIndex = 43;
             this.label2.Text = "Product Name:";
             // 
-            // comboBox3
+            // cmbPackagingInstructions
             // 
-            this.comboBox3.BackColor = System.Drawing.Color.OldLace;
-            this.comboBox3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox3.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.comboBox3.FormattingEnabled = true;
-            this.comboBox3.Location = new System.Drawing.Point(1107, 217);
-            this.comboBox3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.comboBox3.Name = "comboBox3";
-            this.comboBox3.Size = new System.Drawing.Size(423, 38);
-            this.comboBox3.TabIndex = 58;
+            this.cmbPackagingInstructions.BackColor = System.Drawing.Color.OldLace;
+            this.cmbPackagingInstructions.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbPackagingInstructions.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbPackagingInstructions.FormattingEnabled = true;
+            this.cmbPackagingInstructions.Location = new System.Drawing.Point(1107, 217);
+            this.cmbPackagingInstructions.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cmbPackagingInstructions.Name = "cmbPackagingInstructions";
+            this.cmbPackagingInstructions.Size = new System.Drawing.Size(423, 38);
+            this.cmbPackagingInstructions.TabIndex = 58;
             // 
-            // comboBox2
+            // cmbHandlingInstructions
             // 
-            this.comboBox2.BackColor = System.Drawing.Color.OldLace;
-            this.comboBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox2.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(1107, 158);
-            this.comboBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(423, 38);
-            this.comboBox2.TabIndex = 57;
+            this.cmbHandlingInstructions.BackColor = System.Drawing.Color.OldLace;
+            this.cmbHandlingInstructions.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbHandlingInstructions.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbHandlingInstructions.FormattingEnabled = true;
+            this.cmbHandlingInstructions.Location = new System.Drawing.Point(1107, 158);
+            this.cmbHandlingInstructions.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cmbHandlingInstructions.Name = "cmbHandlingInstructions";
+            this.cmbHandlingInstructions.Size = new System.Drawing.Size(423, 38);
+            this.cmbHandlingInstructions.TabIndex = 57;
             // 
-            // comboBox1
+            // cmbPackagingMaterial
             // 
-            this.comboBox1.BackColor = System.Drawing.Color.OldLace;
-            this.comboBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox1.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(1107, 101);
-            this.comboBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(423, 38);
-            this.comboBox1.TabIndex = 56;
+            this.cmbPackagingMaterial.BackColor = System.Drawing.Color.OldLace;
+            this.cmbPackagingMaterial.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbPackagingMaterial.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbPackagingMaterial.FormattingEnabled = true;
+            this.cmbPackagingMaterial.Location = new System.Drawing.Point(1107, 101);
+            this.cmbPackagingMaterial.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cmbPackagingMaterial.Name = "cmbPackagingMaterial";
+            this.cmbPackagingMaterial.Size = new System.Drawing.Size(423, 38);
+            this.cmbPackagingMaterial.TabIndex = 56;
             // 
-            // textBox2
+            // productNameTxt
             // 
-            this.textBox2.BackColor = System.Drawing.Color.OldLace;
-            this.textBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox2.Location = new System.Drawing.Point(357, 142);
-            this.textBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(379, 37);
-            this.textBox2.TabIndex = 55;
+            this.productNameTxt.BackColor = System.Drawing.Color.OldLace;
+            this.productNameTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.productNameTxt.Location = new System.Drawing.Point(357, 146);
+            this.productNameTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.productNameTxt.Name = "productNameTxt";
+            this.productNameTxt.Size = new System.Drawing.Size(379, 37);
+            this.productNameTxt.TabIndex = 55;
             // 
-            // textBox1
+            // productIdTxt
             // 
-            this.textBox1.BackColor = System.Drawing.Color.OldLace;
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(357, 81);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(379, 37);
-            this.textBox1.TabIndex = 54;
+            this.productIdTxt.BackColor = System.Drawing.Color.OldLace;
+            this.productIdTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.productIdTxt.Location = new System.Drawing.Point(357, 89);
+            this.productIdTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.productIdTxt.Name = "productIdTxt";
+            this.productIdTxt.Size = new System.Drawing.Size(379, 37);
+            this.productIdTxt.TabIndex = 54;
             // 
-            // dataGridView1
+            // dgvOutgoing
             // 
-            this.dataGridView1.BackgroundColor = System.Drawing.Color.OldLace;
+            this.dgvOutgoing.BackgroundColor = System.Drawing.Color.OldLace;
             dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
             dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -259,9 +259,9 @@
             dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dgvOutgoing.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvOutgoing.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvOutgoing.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.Column1,
             this.Column2,
             this.Column3,
@@ -274,13 +274,13 @@
             dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dataGridView1.DefaultCellStyle = dataGridViewCellStyle2;
-            this.dataGridView1.Location = new System.Drawing.Point(15, 367);
-            this.dataGridView1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.Size = new System.Drawing.Size(1539, 389);
-            this.dataGridView1.TabIndex = 53;
+            this.dgvOutgoing.DefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvOutgoing.Location = new System.Drawing.Point(15, 367);
+            this.dgvOutgoing.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.dgvOutgoing.Name = "dgvOutgoing";
+            this.dgvOutgoing.RowHeadersWidth = 51;
+            this.dgvOutgoing.Size = new System.Drawing.Size(1539, 389);
+            this.dgvOutgoing.TabIndex = 53;
             // 
             // Column1
             // 
@@ -397,48 +397,48 @@
             this.removeBtn.Text = "Remove";
             this.removeBtn.UseVisualStyleBackColor = false;
             // 
-            // label10
+            // productResultLbl
             // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label10.Location = new System.Drawing.Point(353, 194);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(182, 31);
-            this.label10.TabIndex = 63;
-            this.label10.Text = "Product result";
+            this.productResultLbl.AutoSize = true;
+            this.productResultLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.productResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.productResultLbl.Location = new System.Drawing.Point(353, 194);
+            this.productResultLbl.Name = "productResultLbl";
+            this.productResultLbl.Size = new System.Drawing.Size(182, 31);
+            this.productResultLbl.TabIndex = 63;
+            this.productResultLbl.Text = "Product result";
             // 
-            // label11
+            // customerResultLbl
             // 
-            this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label11.Location = new System.Drawing.Point(353, 238);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(206, 31);
-            this.label11.TabIndex = 64;
-            this.label11.Text = "Customer result";
+            this.customerResultLbl.AutoSize = true;
+            this.customerResultLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.customerResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.customerResultLbl.Location = new System.Drawing.Point(353, 238);
+            this.customerResultLbl.Name = "customerResultLbl";
+            this.customerResultLbl.Size = new System.Drawing.Size(206, 31);
+            this.customerResultLbl.TabIndex = 64;
+            this.customerResultLbl.Text = "Customer result";
             // 
-            // label12
+            // deliveryOrderResultLbl
             // 
-            this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label12.Location = new System.Drawing.Point(353, 283);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(215, 31);
-            this.label12.TabIndex = 65;
-            this.label12.Text = "delivorder. result";
+            this.deliveryOrderResultLbl.AutoSize = true;
+            this.deliveryOrderResultLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.deliveryOrderResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.deliveryOrderResultLbl.Location = new System.Drawing.Point(353, 283);
+            this.deliveryOrderResultLbl.Name = "deliveryOrderResultLbl";
+            this.deliveryOrderResultLbl.Size = new System.Drawing.Size(215, 31);
+            this.deliveryOrderResultLbl.TabIndex = 65;
+            this.deliveryOrderResultLbl.Text = "delivorder. result";
             // 
-            // outBoundForm
+            // outgoingForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(1579, 814);
-            this.Controls.Add(this.label12);
-            this.Controls.Add(this.label11);
-            this.Controls.Add(this.label10);
+            this.Controls.Add(this.deliveryOrderResultLbl);
+            this.Controls.Add(this.customerResultLbl);
+            this.Controls.Add(this.productResultLbl);
             this.Controls.Add(this.chuBtn);
             this.Controls.Add(this.packBtn);
             this.Controls.Add(this.selectAllBtn);
@@ -450,23 +450,22 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.comboBox3);
-            this.Controls.Add(this.comboBox2);
-            this.Controls.Add(this.comboBox1);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.cmbPackagingInstructions);
+            this.Controls.Add(this.cmbHandlingInstructions);
+            this.Controls.Add(this.cmbPackagingMaterial);
+            this.Controls.Add(this.productNameTxt);
+            this.Controls.Add(this.productIdTxt);
+            this.Controls.Add(this.dgvOutgoing);
             this.Controls.Add(this.updateBtn);
             this.Controls.Add(this.addBtn);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.removeBtn);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.Name = "outBoundForm";
+            this.Name = "outgoingForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Outgoing Orders";
-            this.Load += new System.EventHandler(this.outBoundForm_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvOutgoing)).EndInit();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.ResumeLayout(false);
@@ -488,12 +487,12 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.ComboBox comboBox3;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.ComboBox cmbPackagingInstructions;
+        private System.Windows.Forms.ComboBox cmbHandlingInstructions;
+        private System.Windows.Forms.ComboBox cmbPackagingMaterial;
+        private System.Windows.Forms.TextBox productNameTxt;
+        private System.Windows.Forms.TextBox productIdTxt;
+        private System.Windows.Forms.DataGridView dgvOutgoing;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Button updateBtn;
         private System.Windows.Forms.Button addBtn;
@@ -504,8 +503,8 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column5;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.Label productResultLbl;
+        private System.Windows.Forms.Label customerResultLbl;
+        private System.Windows.Forms.Label deliveryOrderResultLbl;
     }
 }
