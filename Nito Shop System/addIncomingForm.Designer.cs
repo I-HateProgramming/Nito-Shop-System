@@ -82,6 +82,7 @@
             this.saveBtn.TabIndex = 94;
             this.saveBtn.Text = "Save";
             this.saveBtn.UseVisualStyleBackColor = false;
+            this.saveBtn.Click += new System.EventHandler(this.saveBtn_Click);
             // 
             // cancelBtn
             // 
@@ -95,6 +96,7 @@
             this.cancelBtn.TabIndex = 93;
             this.cancelBtn.Text = "Cancel";
             this.cancelBtn.UseVisualStyleBackColor = false;
+            this.cancelBtn.Click += new System.EventHandler(this.cancelBtn_Click);
             // 
             // arrivalDateLbl
             // 
@@ -172,6 +174,7 @@
             this.unitPriceTxt.Size = new System.Drawing.Size(161, 37);
             this.unitPriceTxt.TabIndex = 86;
             this.unitPriceTxt.TabStop = false;
+            this.unitPriceTxt.TextChanged += new System.EventHandler(this.unitPriceTxt_TextChanged);
             // 
             // quantityTxt
             // 
@@ -182,6 +185,7 @@
             this.quantityTxt.Name = "quantityTxt";
             this.quantityTxt.Size = new System.Drawing.Size(161, 37);
             this.quantityTxt.TabIndex = 85;
+            this.quantityTxt.TextChanged += new System.EventHandler(this.quantityTxt_TextChanged);
             // 
             // cmbArtisan
             // 
@@ -277,6 +281,7 @@
             this.Name = "addIncomingForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "New Incoming Order";
+            this.Load += new System.EventHandler(this.addIncomingForm_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.ResumeLayout(false);
