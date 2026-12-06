@@ -88,5 +88,53 @@ namespace Nito_Shop_System
 
             LoadProducts();
         }
+
+        private void txtSearch_Enter(object sender, EventArgs e)
+        {
+            if (txtSearch.Text == "Search")
+                txtSearch.Text = "";
+        }
+
+        private void txtSearch_Leave(object sender, EventArgs e)
+        {
+            if (txtSearch.Text.Trim() == "")
+                txtSearch.Text = "Search";
+        }
+
+        private void filterBtn_Click(object sender, EventArgs e)
+        {
+            string query = "SELECT * FROM Product WHERE 1 = 1";
+
+            string search = txtSearch.Text.Trim();
+            if (search != "" && search != "Search")
+            {
+                query += " AND ProductName LIKE '%" + search + "%'";
+            }
+
+            if (cmbCategory.Text != "" && cmbCategory.Text != "All Categories")
+            {
+                query += " AND Category = '" + cmbCategory.Text + "'";
+            }
+
+            if (cmbStockStatus.Text != "" && cmbStockStatus.Text != "All Stock Status")
+            {
+                query += " AND Status = '" + cmbStockStatus.Text + "'";
+            }
+
+            try
+            {
+                DataTable result = dConnection.GetData(query);
+                dgvInventory.DataSource = result;
+
+                if (result.Rows.Count == 0)
+                {
+                    MessageBox.Show("No products found.");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+        }
     }
 }
