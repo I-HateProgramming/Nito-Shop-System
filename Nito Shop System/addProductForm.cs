@@ -1,0 +1,84 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Nito_Shop_System
+{
+    public partial class addProductForm : Form
+    {
+        public addProductForm()
+        {
+            InitializeComponent();
+        }
+
+        private void cancelBtn_Click(object sender, EventArgs e)
+        {
+            Helper.Cancel(this);
+        }
+
+        private void saveBtn_Click(object sender, EventArgs e)
+        {
+            decimal price;
+            int quantity;
+            string status;
+
+            if (txtProductName.Text.Trim() == "")
+            {
+                MessageBox.Show("Please enter the product name.");
+                return;
+            }
+
+            if (cmbCategory.SelectedIndex == -1)
+            {
+                MessageBox.Show("Please choose a category.");
+                return;
+            }
+
+            if (!decimal.TryParse(priceTxt.Text, out price) || price < 0)
+            {
+                MessageBox.Show("Please enter a valid price.");
+                return;
+            }
+
+            
+            if (!int.TryParse(quantityTxt.Text, out quantity) || quantity < 0)
+            {
+                MessageBox.Show("Please enter a valid quantity.");
+                return;
+            }
+
+
+            if (quantity == 0)
+                status = "Out of Stock";
+            else if (quantity <= 10)
+                status = "Low Stock";
+            else
+                status = "In Stock";
+
+
+            string name = txtProductName.Text.Trim();
+            string description = txtDescription.Text.Trim();
+            string category = cmbCategory.Text;
+
+            string query = "INSERT INTO Product (ProductName, Description, Category, Price, Quantity, Status) " +
+                           "VALUES ('" + name + "', '" + description + "', '" + category + "', " + price + ", " + quantity + ", '" + status + "')";
+
+            try
+            {
+                dConnection.Execute(query);
+                MessageBox.Show("Product added.");
+                this.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+        }
+    }
+}

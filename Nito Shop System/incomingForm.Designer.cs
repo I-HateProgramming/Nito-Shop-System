@@ -29,84 +29,278 @@
         private void InitializeComponent()
         {
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(incomingForm));
-            this.label7 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.dtpArrivalDate = new System.Windows.Forms.DateTimePicker();
-            this.dtpOrderDate = new System.Windows.Forms.DateTimePicker();
-            this.totalPriceTxt = new System.Windows.Forms.TextBox();
-            this.quantityTxt = new System.Windows.Forms.TextBox();
-            this.artisanTxt = new System.Windows.Forms.TextBox();
-            this.productOrderTxt = new System.Windows.Forms.TextBox();
-            this.updateBtn = new System.Windows.Forms.Button();
             this.addBtn = new System.Windows.Forms.Button();
-            this.TotalPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Quantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.ArrivalDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.OrderDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Artisan = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.ProdOrder = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgvIncoming = new System.Windows.Forms.DataGridView();
+            this.colOrderNo = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colArtisan = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colProduct = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colOrderDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colArrivalDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colUnitPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colQuantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colTotalPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colStatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.deleteBtn = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.backBtn = new System.Windows.Forms.Button();
             this.label9 = new System.Windows.Forms.Label();
             this.showAllBtn = new System.Windows.Forms.Button();
             this.clearBtn = new System.Windows.Forms.Button();
             this.searchBtn = new System.Windows.Forms.Button();
+            this.receivedBtn = new System.Windows.Forms.Button();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.cmbOrderNo = new System.Windows.Forms.ComboBox();
+            this.cmbArtisan = new System.Windows.Forms.ComboBox();
+            this.backBtn = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvIncoming)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
-            // label7
+            // addBtn
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label7.Location = new System.Drawing.Point(1276, 169);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(140, 32);
-            this.label7.TabIndex = 41;
-            this.label7.Text = "Total Price";
+            this.addBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.addBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.addBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.addBtn.Location = new System.Drawing.Point(923, 758);
+            this.addBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.addBtn.Name = "addBtn";
+            this.addBtn.Size = new System.Drawing.Size(176, 44);
+            this.addBtn.TabIndex = 26;
+            this.addBtn.Text = "Add";
+            this.addBtn.UseVisualStyleBackColor = false;
+            this.addBtn.Click += new System.EventHandler(this.addBtn_Click);
             // 
-            // label6
+            // dgvIncoming
             // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label6.Location = new System.Drawing.Point(1276, 85);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(116, 32);
-            this.label6.TabIndex = 40;
-            this.label6.Text = "Quantity";
+            this.dgvIncoming.AllowUserToAddRows = false;
+            this.dgvIncoming.BackgroundColor = System.Drawing.Color.OldLace;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.SaddleBrown;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvIncoming.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvIncoming.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvIncoming.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colOrderNo,
+            this.colArtisan,
+            this.colProduct,
+            this.colOrderDate,
+            this.colArrivalDate,
+            this.colUnitPrice,
+            this.colQuantity,
+            this.colTotalPrice,
+            this.colStatus});
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.Tan;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle4;
+            this.dgvIncoming.Location = new System.Drawing.Point(35, 270);
+            this.dgvIncoming.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.dgvIncoming.MultiSelect = false;
+            this.dgvIncoming.Name = "dgvIncoming";
+            this.dgvIncoming.ReadOnly = true;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.Beige;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.857143F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvIncoming.RowHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            this.dgvIncoming.RowHeadersWidth = 72;
+            this.dgvIncoming.RowTemplate.Height = 30;
+            this.dgvIncoming.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvIncoming.Size = new System.Drawing.Size(1497, 481);
+            this.dgvIncoming.TabIndex = 25;
             // 
-            // label5
+            // colOrderNo
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label5.Location = new System.Drawing.Point(583, 85);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(149, 32);
-            this.label5.TabIndex = 39;
-            this.label5.Text = "Order Date";
+            this.colOrderNo.HeaderText = "Order No.";
+            this.colOrderNo.MinimumWidth = 9;
+            this.colOrderNo.Name = "colOrderNo";
+            this.colOrderNo.ReadOnly = true;
+            this.colOrderNo.Width = 175;
             // 
-            // label4
+            // colArtisan
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label4.Location = new System.Drawing.Point(583, 166);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(156, 32);
-            this.label4.TabIndex = 38;
-            this.label4.Text = "Arrival Date";
+            this.colArtisan.HeaderText = "Artisan";
+            this.colArtisan.MinimumWidth = 9;
+            this.colArtisan.Name = "colArtisan";
+            this.colArtisan.ReadOnly = true;
+            this.colArtisan.Width = 175;
+            // 
+            // colProduct
+            // 
+            this.colProduct.HeaderText = "Product";
+            this.colProduct.MinimumWidth = 6;
+            this.colProduct.Name = "colProduct";
+            this.colProduct.ReadOnly = true;
+            this.colProduct.Width = 125;
+            // 
+            // colOrderDate
+            // 
+            this.colOrderDate.HeaderText = "Order Date";
+            this.colOrderDate.MinimumWidth = 9;
+            this.colOrderDate.Name = "colOrderDate";
+            this.colOrderDate.ReadOnly = true;
+            this.colOrderDate.Width = 175;
+            // 
+            // colArrivalDate
+            // 
+            this.colArrivalDate.HeaderText = "Arrival Date";
+            this.colArrivalDate.MinimumWidth = 9;
+            this.colArrivalDate.Name = "colArrivalDate";
+            this.colArrivalDate.ReadOnly = true;
+            this.colArrivalDate.Width = 175;
+            // 
+            // colUnitPrice
+            // 
+            dataGridViewCellStyle2.Format = "C2";
+            dataGridViewCellStyle2.NullValue = null;
+            this.colUnitPrice.DefaultCellStyle = dataGridViewCellStyle2;
+            this.colUnitPrice.HeaderText = "Unit Price";
+            this.colUnitPrice.MinimumWidth = 6;
+            this.colUnitPrice.Name = "colUnitPrice";
+            this.colUnitPrice.ReadOnly = true;
+            this.colUnitPrice.Width = 125;
+            // 
+            // colQuantity
+            // 
+            this.colQuantity.HeaderText = "Quantity";
+            this.colQuantity.MinimumWidth = 9;
+            this.colQuantity.Name = "colQuantity";
+            this.colQuantity.ReadOnly = true;
+            this.colQuantity.Width = 175;
+            // 
+            // colTotalPrice
+            // 
+            dataGridViewCellStyle3.Format = "C2";
+            dataGridViewCellStyle3.NullValue = null;
+            this.colTotalPrice.DefaultCellStyle = dataGridViewCellStyle3;
+            this.colTotalPrice.HeaderText = "Total Price";
+            this.colTotalPrice.MinimumWidth = 9;
+            this.colTotalPrice.Name = "colTotalPrice";
+            this.colTotalPrice.ReadOnly = true;
+            this.colTotalPrice.Width = 175;
+            // 
+            // colStatus
+            // 
+            this.colStatus.HeaderText = "Status";
+            this.colStatus.MinimumWidth = 6;
+            this.colStatus.Name = "colStatus";
+            this.colStatus.ReadOnly = true;
+            this.colStatus.Width = 125;
+            // 
+            // deleteBtn
+            // 
+            this.deleteBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.deleteBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.deleteBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.deleteBtn.Location = new System.Drawing.Point(1105, 759);
+            this.deleteBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.deleteBtn.Name = "deleteBtn";
+            this.deleteBtn.Size = new System.Drawing.Size(165, 44);
+            this.deleteBtn.TabIndex = 28;
+            this.deleteBtn.Text = "Delete";
+            this.deleteBtn.UseVisualStyleBackColor = false;
+            this.deleteBtn.Click += new System.EventHandler(this.deleteBtn_Click);
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.Tan;
+            this.panel1.Controls.Add(this.backBtn);
+            this.panel1.Controls.Add(this.label9);
+            this.panel1.Location = new System.Drawing.Point(0, -2);
+            this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(1609, 70);
+            this.panel1.TabIndex = 60;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Arial", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.label9.Location = new System.Drawing.Point(75, 22);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(205, 29);
+            this.label9.TabIndex = 18;
+            this.label9.Text = "Incoming Orders";
+            // 
+            // showAllBtn
+            // 
+            this.showAllBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.showAllBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.showAllBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.showAllBtn.Location = new System.Drawing.Point(623, 202);
+            this.showAllBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.showAllBtn.Name = "showAllBtn";
+            this.showAllBtn.Size = new System.Drawing.Size(176, 44);
+            this.showAllBtn.TabIndex = 61;
+            this.showAllBtn.Text = "Show All";
+            this.showAllBtn.UseVisualStyleBackColor = false;
+            // 
+            // clearBtn
+            // 
+            this.clearBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.clearBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.clearBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.clearBtn.Location = new System.Drawing.Point(623, 157);
+            this.clearBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.clearBtn.Name = "clearBtn";
+            this.clearBtn.Size = new System.Drawing.Size(176, 44);
+            this.clearBtn.TabIndex = 62;
+            this.clearBtn.Text = "Clear";
+            this.clearBtn.UseVisualStyleBackColor = false;
+            // 
+            // searchBtn
+            // 
+            this.searchBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.searchBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.searchBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.searchBtn.Location = new System.Drawing.Point(623, 113);
+            this.searchBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.searchBtn.Name = "searchBtn";
+            this.searchBtn.Size = new System.Drawing.Size(176, 44);
+            this.searchBtn.TabIndex = 63;
+            this.searchBtn.Text = "Search";
+            this.searchBtn.UseVisualStyleBackColor = false;
+            // 
+            // receivedBtn
+            // 
+            this.receivedBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.receivedBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.receivedBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.receivedBtn.Location = new System.Drawing.Point(1276, 759);
+            this.receivedBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.receivedBtn.Name = "receivedBtn";
+            this.receivedBtn.Size = new System.Drawing.Size(256, 44);
+            this.receivedBtn.TabIndex = 66;
+            this.receivedBtn.Text = "Mark as Received";
+            this.receivedBtn.UseVisualStyleBackColor = false;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label2.Location = new System.Drawing.Point(65, 85);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(234, 32);
+            this.label2.TabIndex = 36;
+            this.label2.Text = "Product Order No.";
             // 
             // label3
             // 
@@ -119,218 +313,29 @@
             this.label3.TabIndex = 37;
             this.label3.Text = "Artisan";
             // 
-            // label2
+            // cmbOrderNo
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label2.Location = new System.Drawing.Point(69, 85);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(184, 32);
-            this.label2.TabIndex = 36;
-            this.label2.Text = "Product Order";
+            this.cmbOrderNo.BackColor = System.Drawing.Color.Linen;
+            this.cmbOrderNo.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbOrderNo.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbOrderNo.FormattingEnabled = true;
+            this.cmbOrderNo.Location = new System.Drawing.Point(71, 124);
+            this.cmbOrderNo.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbOrderNo.Name = "cmbOrderNo";
+            this.cmbOrderNo.Size = new System.Drawing.Size(489, 38);
+            this.cmbOrderNo.TabIndex = 64;
             // 
-            // dtpArrivalDate
+            // cmbArtisan
             // 
-            this.dtpArrivalDate.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpArrivalDate.CalendarForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.dtpArrivalDate.CalendarMonthBackground = System.Drawing.Color.Ivory;
-            this.dtpArrivalDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpArrivalDate.Location = new System.Drawing.Point(588, 198);
-            this.dtpArrivalDate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.dtpArrivalDate.Name = "dtpArrivalDate";
-            this.dtpArrivalDate.Size = new System.Drawing.Size(663, 37);
-            this.dtpArrivalDate.TabIndex = 34;
-            // 
-            // dtpOrderDate
-            // 
-            this.dtpOrderDate.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpOrderDate.CalendarForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.dtpOrderDate.CalendarMonthBackground = System.Drawing.Color.Ivory;
-            this.dtpOrderDate.CalendarTitleBackColor = System.Drawing.SystemColors.ControlText;
-            this.dtpOrderDate.CalendarTitleForeColor = System.Drawing.Color.Maroon;
-            this.dtpOrderDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpOrderDate.Location = new System.Drawing.Point(588, 119);
-            this.dtpOrderDate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.dtpOrderDate.Name = "dtpOrderDate";
-            this.dtpOrderDate.Size = new System.Drawing.Size(663, 37);
-            this.dtpOrderDate.TabIndex = 33;
-            // 
-            // totalPriceTxt
-            // 
-            this.totalPriceTxt.BackColor = System.Drawing.Color.OldLace;
-            this.totalPriceTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.totalPriceTxt.Location = new System.Drawing.Point(1281, 201);
-            this.totalPriceTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.totalPriceTxt.Name = "totalPriceTxt";
-            this.totalPriceTxt.Size = new System.Drawing.Size(161, 37);
-            this.totalPriceTxt.TabIndex = 32;
-            this.totalPriceTxt.TabStop = false;
-            // 
-            // quantityTxt
-            // 
-            this.quantityTxt.BackColor = System.Drawing.Color.OldLace;
-            this.quantityTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.quantityTxt.Location = new System.Drawing.Point(1281, 117);
-            this.quantityTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.quantityTxt.Name = "quantityTxt";
-            this.quantityTxt.Size = new System.Drawing.Size(161, 37);
-            this.quantityTxt.TabIndex = 31;
-            // 
-            // artisanTxt
-            // 
-            this.artisanTxt.BackColor = System.Drawing.Color.OldLace;
-            this.artisanTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.artisanTxt.Location = new System.Drawing.Point(71, 201);
-            this.artisanTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.artisanTxt.Name = "artisanTxt";
-            this.artisanTxt.Size = new System.Drawing.Size(489, 37);
-            this.artisanTxt.TabIndex = 30;
-            // 
-            // productOrderTxt
-            // 
-            this.productOrderTxt.BackColor = System.Drawing.Color.OldLace;
-            this.productOrderTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.productOrderTxt.Location = new System.Drawing.Point(71, 117);
-            this.productOrderTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.productOrderTxt.Name = "productOrderTxt";
-            this.productOrderTxt.Size = new System.Drawing.Size(489, 37);
-            this.productOrderTxt.TabIndex = 29;
-            // 
-            // updateBtn
-            // 
-            this.updateBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.updateBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.updateBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.updateBtn.Location = new System.Drawing.Point(1173, 756);
-            this.updateBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.updateBtn.Name = "updateBtn";
-            this.updateBtn.Size = new System.Drawing.Size(185, 44);
-            this.updateBtn.TabIndex = 27;
-            this.updateBtn.Text = "Update";
-            this.updateBtn.UseVisualStyleBackColor = false;
-            // 
-            // addBtn
-            // 
-            this.addBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.addBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.addBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.addBtn.Location = new System.Drawing.Point(992, 756);
-            this.addBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.addBtn.Name = "addBtn";
-            this.addBtn.Size = new System.Drawing.Size(176, 44);
-            this.addBtn.TabIndex = 26;
-            this.addBtn.Text = "Add";
-            this.addBtn.UseVisualStyleBackColor = false;
-            // 
-            // TotalPrice
-            // 
-            this.TotalPrice.HeaderText = "Total Price";
-            this.TotalPrice.MinimumWidth = 9;
-            this.TotalPrice.Name = "TotalPrice";
-            this.TotalPrice.Width = 175;
-            // 
-            // Quantity
-            // 
-            this.Quantity.HeaderText = "Quantity";
-            this.Quantity.MinimumWidth = 9;
-            this.Quantity.Name = "Quantity";
-            this.Quantity.Width = 175;
-            // 
-            // ArrivalDate
-            // 
-            this.ArrivalDate.HeaderText = "Arrival Date";
-            this.ArrivalDate.MinimumWidth = 9;
-            this.ArrivalDate.Name = "ArrivalDate";
-            this.ArrivalDate.Width = 175;
-            // 
-            // OrderDate
-            // 
-            this.OrderDate.HeaderText = "Order Date";
-            this.OrderDate.MinimumWidth = 9;
-            this.OrderDate.Name = "OrderDate";
-            this.OrderDate.Width = 175;
-            // 
-            // Artisan
-            // 
-            this.Artisan.HeaderText = "Artisan";
-            this.Artisan.MinimumWidth = 9;
-            this.Artisan.Name = "Artisan";
-            this.Artisan.Width = 175;
-            // 
-            // ProdOrder
-            // 
-            this.ProdOrder.HeaderText = "Product Order";
-            this.ProdOrder.MinimumWidth = 9;
-            this.ProdOrder.Name = "ProdOrder";
-            this.ProdOrder.Width = 175;
-            // 
-            // dgvIncoming
-            // 
-            this.dgvIncoming.BackgroundColor = System.Drawing.Color.OldLace;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.SaddleBrown;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvIncoming.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            this.dgvIncoming.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvIncoming.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.ProdOrder,
-            this.Artisan,
-            this.OrderDate,
-            this.ArrivalDate,
-            this.Quantity,
-            this.TotalPrice});
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.Tan;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.857143F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvIncoming.Location = new System.Drawing.Point(35, 270);
-            this.dgvIncoming.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.dgvIncoming.Name = "dgvIncoming";
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.Beige;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.857143F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvIncoming.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
-            this.dgvIncoming.RowHeadersWidth = 72;
-            this.dgvIncoming.RowTemplate.Height = 31;
-            this.dgvIncoming.Size = new System.Drawing.Size(1495, 481);
-            this.dgvIncoming.TabIndex = 25;
-            // 
-            // deleteBtn
-            // 
-            this.deleteBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.deleteBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.deleteBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.deleteBtn.Location = new System.Drawing.Point(1364, 756);
-            this.deleteBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.deleteBtn.Name = "deleteBtn";
-            this.deleteBtn.Size = new System.Drawing.Size(165, 44);
-            this.deleteBtn.TabIndex = 28;
-            this.deleteBtn.Text = "Delete";
-            this.deleteBtn.UseVisualStyleBackColor = false;
-            // 
-            // panel1
-            // 
-            this.panel1.BackColor = System.Drawing.Color.Tan;
-            this.panel1.Controls.Add(this.backBtn);
-            this.panel1.Controls.Add(this.label9);
-            this.panel1.Location = new System.Drawing.Point(0, -2);
-            this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1609, 70);
-            this.panel1.TabIndex = 60;
+            this.cmbArtisan.BackColor = System.Drawing.Color.Linen;
+            this.cmbArtisan.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbArtisan.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbArtisan.FormattingEnabled = true;
+            this.cmbArtisan.Location = new System.Drawing.Point(71, 202);
+            this.cmbArtisan.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbArtisan.Name = "cmbArtisan";
+            this.cmbArtisan.Size = new System.Drawing.Size(489, 38);
+            this.cmbArtisan.TabIndex = 65;
             // 
             // backBtn
             // 
@@ -350,79 +355,21 @@
             this.backBtn.UseVisualStyleBackColor = false;
             this.backBtn.Click += new System.EventHandler(this.backBtn_Click);
             // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Arial", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label9.Location = new System.Drawing.Point(75, 22);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(205, 29);
-            this.label9.TabIndex = 18;
-            this.label9.Text = "Incoming Orders";
-            // 
-            // showAllBtn
-            // 
-            this.showAllBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.showAllBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.showAllBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.showAllBtn.Location = new System.Drawing.Point(399, 759);
-            this.showAllBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.showAllBtn.Name = "showAllBtn";
-            this.showAllBtn.Size = new System.Drawing.Size(176, 44);
-            this.showAllBtn.TabIndex = 61;
-            this.showAllBtn.Text = "Show All";
-            this.showAllBtn.UseVisualStyleBackColor = false;
-            // 
-            // clearBtn
-            // 
-            this.clearBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.clearBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.clearBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.clearBtn.Location = new System.Drawing.Point(217, 759);
-            this.clearBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.clearBtn.Name = "clearBtn";
-            this.clearBtn.Size = new System.Drawing.Size(176, 44);
-            this.clearBtn.TabIndex = 62;
-            this.clearBtn.Text = "Clear";
-            this.clearBtn.UseVisualStyleBackColor = false;
-            // 
-            // searchBtn
-            // 
-            this.searchBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.searchBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.searchBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.searchBtn.Location = new System.Drawing.Point(35, 759);
-            this.searchBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.searchBtn.Name = "searchBtn";
-            this.searchBtn.Size = new System.Drawing.Size(176, 44);
-            this.searchBtn.TabIndex = 63;
-            this.searchBtn.Text = "Search";
-            this.searchBtn.UseVisualStyleBackColor = false;
-            // 
             // incomingForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
-            this.ClientSize = new System.Drawing.Size(1579, 814);
+            this.ClientSize = new System.Drawing.Size(1558, 814);
+            this.Controls.Add(this.receivedBtn);
+            this.Controls.Add(this.cmbArtisan);
+            this.Controls.Add(this.cmbOrderNo);
             this.Controls.Add(this.searchBtn);
             this.Controls.Add(this.clearBtn);
             this.Controls.Add(this.showAllBtn);
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.label7);
-            this.Controls.Add(this.label6);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.dtpArrivalDate);
-            this.Controls.Add(this.dtpOrderDate);
-            this.Controls.Add(this.totalPriceTxt);
-            this.Controls.Add(this.quantityTxt);
-            this.Controls.Add(this.artisanTxt);
-            this.Controls.Add(this.productOrderTxt);
-            this.Controls.Add(this.updateBtn);
             this.Controls.Add(this.addBtn);
             this.Controls.Add(this.dgvIncoming);
             this.Controls.Add(this.deleteBtn);
@@ -440,26 +387,7 @@
         }
 
         #endregion
-        private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.DateTimePicker dtpArrivalDate;
-        private System.Windows.Forms.DateTimePicker dtpOrderDate;
-        private System.Windows.Forms.TextBox totalPriceTxt;
-        private System.Windows.Forms.TextBox quantityTxt;
-        private System.Windows.Forms.TextBox artisanTxt;
-        private System.Windows.Forms.TextBox productOrderTxt;
-        private System.Windows.Forms.Button updateBtn;
         private System.Windows.Forms.Button addBtn;
-        private System.Windows.Forms.DataGridViewTextBoxColumn TotalPrice;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Quantity;
-        private System.Windows.Forms.DataGridViewTextBoxColumn ArrivalDate;
-        private System.Windows.Forms.DataGridViewTextBoxColumn OrderDate;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Artisan;
-        private System.Windows.Forms.DataGridViewTextBoxColumn ProdOrder;
         private System.Windows.Forms.DataGridView dgvIncoming;
         private System.Windows.Forms.Button deleteBtn;
         private System.Windows.Forms.Panel panel1;
@@ -468,5 +396,19 @@
         private System.Windows.Forms.Button showAllBtn;
         private System.Windows.Forms.Button clearBtn;
         private System.Windows.Forms.Button searchBtn;
+        private System.Windows.Forms.Button receivedBtn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colOrderNo;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colArtisan;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colProduct;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colOrderDate;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colArrivalDate;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colUnitPrice;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colQuantity;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colTotalPrice;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colStatus;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.ComboBox cmbOrderNo;
+        private System.Windows.Forms.ComboBox cmbArtisan;
     }
 }

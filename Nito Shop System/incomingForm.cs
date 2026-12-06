@@ -21,5 +21,17 @@ namespace Nito_Shop_System
         {
             Helper.toHomeScreen(this);
         }
+
+        private void addBtn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void deleteBtn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+
     }
 }

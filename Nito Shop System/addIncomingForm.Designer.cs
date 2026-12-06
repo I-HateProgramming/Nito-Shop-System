@@ -1,0 +1,308 @@
+﻿namespace Nito_Shop_System
+{
+    partial class addIncomingForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.label9 = new System.Windows.Forms.Label();
+            this.saveBtn = new System.Windows.Forms.Button();
+            this.cancelBtn = new System.Windows.Forms.Button();
+            this.arrivalDateLbl = new System.Windows.Forms.Label();
+            this.orderDateLbl = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.unitPriceTxt = new System.Windows.Forms.TextBox();
+            this.quantityTxt = new System.Windows.Forms.TextBox();
+            this.cmbArtisan = new System.Windows.Forms.ComboBox();
+            this.cmbProduct = new System.Windows.Forms.ComboBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.totalPriceLbl = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.panel1.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.Tan;
+            this.panel1.Controls.Add(this.label9);
+            this.panel1.Location = new System.Drawing.Point(1, -1);
+            this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(667, 74);
+            this.panel1.TabIndex = 80;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Arial", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.label9.Location = new System.Drawing.Point(12, 21);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(248, 29);
+            this.label9.TabIndex = 18;
+            this.label9.Text = "New Incoming Order";
+            // 
+            // saveBtn
+            // 
+            this.saveBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.saveBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.saveBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.saveBtn.Location = new System.Drawing.Point(478, 631);
+            this.saveBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.saveBtn.Name = "saveBtn";
+            this.saveBtn.Size = new System.Drawing.Size(176, 44);
+            this.saveBtn.TabIndex = 94;
+            this.saveBtn.Text = "Save";
+            this.saveBtn.UseVisualStyleBackColor = false;
+            // 
+            // cancelBtn
+            // 
+            this.cancelBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.cancelBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cancelBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.cancelBtn.Location = new System.Drawing.Point(296, 631);
+            this.cancelBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cancelBtn.Name = "cancelBtn";
+            this.cancelBtn.Size = new System.Drawing.Size(176, 44);
+            this.cancelBtn.TabIndex = 93;
+            this.cancelBtn.Text = "Cancel";
+            this.cancelBtn.UseVisualStyleBackColor = false;
+            // 
+            // arrivalDateLbl
+            // 
+            this.arrivalDateLbl.AutoSize = true;
+            this.arrivalDateLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.arrivalDateLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.arrivalDateLbl.Location = new System.Drawing.Point(236, 491);
+            this.arrivalDateLbl.Name = "arrivalDateLbl";
+            this.arrivalDateLbl.Size = new System.Drawing.Size(164, 32);
+            this.arrivalDateLbl.TabIndex = 92;
+            this.arrivalDateLbl.Text = "__________";
+            // 
+            // orderDateLbl
+            // 
+            this.orderDateLbl.AutoSize = true;
+            this.orderDateLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.orderDateLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.orderDateLbl.Location = new System.Drawing.Point(176, 424);
+            this.orderDateLbl.Name = "orderDateLbl";
+            this.orderDateLbl.Size = new System.Drawing.Size(164, 32);
+            this.orderDateLbl.TabIndex = 91;
+            this.orderDateLbl.Text = "__________";
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label1.Location = new System.Drawing.Point(13, 491);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(217, 32);
+            this.label1.TabIndex = 90;
+            this.label1.Text = "Expected Arrival:";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label4.Location = new System.Drawing.Point(13, 424);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(157, 32);
+            this.label4.TabIndex = 89;
+            this.label4.Text = "Order Date:";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label7.Location = new System.Drawing.Point(13, 341);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(139, 32);
+            this.label7.TabIndex = 88;
+            this.label7.Text = "Unit Price:";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label6.Location = new System.Drawing.Point(13, 257);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(124, 32);
+            this.label6.TabIndex = 87;
+            this.label6.Text = "Quantity:";
+            // 
+            // unitPriceTxt
+            // 
+            this.unitPriceTxt.BackColor = System.Drawing.Color.OldLace;
+            this.unitPriceTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.unitPriceTxt.Location = new System.Drawing.Point(18, 373);
+            this.unitPriceTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.unitPriceTxt.Name = "unitPriceTxt";
+            this.unitPriceTxt.Size = new System.Drawing.Size(161, 37);
+            this.unitPriceTxt.TabIndex = 86;
+            this.unitPriceTxt.TabStop = false;
+            // 
+            // quantityTxt
+            // 
+            this.quantityTxt.BackColor = System.Drawing.Color.OldLace;
+            this.quantityTxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.quantityTxt.Location = new System.Drawing.Point(18, 289);
+            this.quantityTxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.quantityTxt.Name = "quantityTxt";
+            this.quantityTxt.Size = new System.Drawing.Size(161, 37);
+            this.quantityTxt.TabIndex = 85;
+            // 
+            // cmbArtisan
+            // 
+            this.cmbArtisan.BackColor = System.Drawing.Color.Linen;
+            this.cmbArtisan.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbArtisan.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbArtisan.FormattingEnabled = true;
+            this.cmbArtisan.Location = new System.Drawing.Point(19, 134);
+            this.cmbArtisan.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbArtisan.Name = "cmbArtisan";
+            this.cmbArtisan.Size = new System.Drawing.Size(489, 38);
+            this.cmbArtisan.TabIndex = 84;
+            // 
+            // cmbProduct
+            // 
+            this.cmbProduct.BackColor = System.Drawing.Color.Linen;
+            this.cmbProduct.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbProduct.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbProduct.FormattingEnabled = true;
+            this.cmbProduct.Location = new System.Drawing.Point(19, 215);
+            this.cmbProduct.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbProduct.Name = "cmbProduct";
+            this.cmbProduct.Size = new System.Drawing.Size(489, 38);
+            this.cmbProduct.TabIndex = 83;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label3.Location = new System.Drawing.Point(13, 98);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(107, 32);
+            this.label3.TabIndex = 82;
+            this.label3.Text = "Artisan:";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label2.Location = new System.Drawing.Point(13, 176);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(115, 32);
+            this.label2.TabIndex = 81;
+            this.label2.Text = "Product:";
+            // 
+            // totalPriceLbl
+            // 
+            this.totalPriceLbl.AutoSize = true;
+            this.totalPriceLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.totalPriceLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.totalPriceLbl.Location = new System.Drawing.Point(166, 553);
+            this.totalPriceLbl.Name = "totalPriceLbl";
+            this.totalPriceLbl.Size = new System.Drawing.Size(164, 32);
+            this.totalPriceLbl.TabIndex = 96;
+            this.totalPriceLbl.Text = "__________";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label8.Location = new System.Drawing.Point(12, 553);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(148, 32);
+            this.label8.TabIndex = 95;
+            this.label8.Text = "Total Price:";
+            // 
+            // addIncomingForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.Ivory;
+            this.ClientSize = new System.Drawing.Size(665, 685);
+            this.Controls.Add(this.totalPriceLbl);
+            this.Controls.Add(this.label8);
+            this.Controls.Add(this.panel1);
+            this.Controls.Add(this.saveBtn);
+            this.Controls.Add(this.cancelBtn);
+            this.Controls.Add(this.arrivalDateLbl);
+            this.Controls.Add(this.orderDateLbl);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.unitPriceTxt);
+            this.Controls.Add(this.quantityTxt);
+            this.Controls.Add(this.cmbArtisan);
+            this.Controls.Add(this.cmbProduct);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label2);
+            this.Name = "addIncomingForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "New Incoming Order";
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Button saveBtn;
+        private System.Windows.Forms.Button cancelBtn;
+        private System.Windows.Forms.Label arrivalDateLbl;
+        private System.Windows.Forms.Label orderDateLbl;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.TextBox unitPriceTxt;
+        private System.Windows.Forms.TextBox quantityTxt;
+        private System.Windows.Forms.ComboBox cmbArtisan;
+        private System.Windows.Forms.ComboBox cmbProduct;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label totalPriceLbl;
+        private System.Windows.Forms.Label label8;
+    }
+}

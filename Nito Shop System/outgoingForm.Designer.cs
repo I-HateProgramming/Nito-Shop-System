@@ -254,7 +254,7 @@
             this.dgvOutgoing.BackgroundColor = System.Drawing.Color.OldLace;
             dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
             dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
@@ -279,6 +279,7 @@
             this.dgvOutgoing.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvOutgoing.Name = "dgvOutgoing";
             this.dgvOutgoing.RowHeadersWidth = 51;
+            this.dgvOutgoing.RowTemplate.Height = 30;
             this.dgvOutgoing.Size = new System.Drawing.Size(1539, 389);
             this.dgvOutgoing.TabIndex = 53;
             // 

@@ -34,5 +34,10 @@ namespace Nito_Shop_System
             currentForm.Close();
         }
 
+        public static void Cancel(Form currentForm)
+        {
+            currentForm.Close();
+        }
+
     }
 }
