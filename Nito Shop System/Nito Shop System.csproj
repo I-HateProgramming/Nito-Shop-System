@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AddArtisan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddArtisan.Designer.cs">
+      <DependentUpon>AddArtisan.cs</DependentUpon>
+    </Compile>
     <Compile Include="addIncomingForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -110,6 +116,9 @@
     <Compile Include="updateProductForm.Designer.cs">
       <DependentUpon>updateProductForm.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="AddArtisan.resx">
+      <DependentUpon>AddArtisan.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="addIncomingForm.resx">
       <DependentUpon>addIncomingForm.cs</DependentUpon>
     </EmbeddedResource>
