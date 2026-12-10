@@ -57,11 +57,11 @@
             this.updateBtn = new System.Windows.Forms.Button();
             this.addBtn = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.backBtn = new System.Windows.Forms.Button();
             this.removeBtn = new System.Windows.Forms.Button();
             this.productResultLbl = new System.Windows.Forms.Label();
             this.customerResultLbl = new System.Windows.Forms.Label();
             this.deliveryOrderResultLbl = new System.Windows.Forms.Label();
+            this.backBtn = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOutgoing)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
@@ -71,10 +71,10 @@
             this.chuBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.chuBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chuBtn.ForeColor = System.Drawing.Color.Ivory;
-            this.chuBtn.Location = new System.Drawing.Point(1332, 322);
+            this.chuBtn.Location = new System.Drawing.Point(1238, 322);
             this.chuBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.chuBtn.Name = "chuBtn";
-            this.chuBtn.Size = new System.Drawing.Size(221, 39);
+            this.chuBtn.Size = new System.Drawing.Size(315, 39);
             this.chuBtn.TabIndex = 52;
             this.chuBtn.Text = "Create Handling Unit";
             this.chuBtn.UseVisualStyleBackColor = false;
@@ -84,7 +84,7 @@
             this.packBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.packBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.packBtn.ForeColor = System.Drawing.Color.Ivory;
-            this.packBtn.Location = new System.Drawing.Point(1131, 322);
+            this.packBtn.Location = new System.Drawing.Point(1036, 322);
             this.packBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.packBtn.Name = "packBtn";
             this.packBtn.Size = new System.Drawing.Size(196, 39);
@@ -367,24 +367,6 @@
             this.panel1.Size = new System.Drawing.Size(1591, 70);
             this.panel1.TabIndex = 59;
             // 
-            // backBtn
-            // 
-            this.backBtn.BackColor = System.Drawing.Color.Transparent;
-            this.backBtn.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("backBtn.BackgroundImage")));
-            this.backBtn.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.backBtn.FlatAppearance.BorderSize = 0;
-            this.backBtn.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
-            this.backBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gray;
-            this.backBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.backBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.backBtn.Location = new System.Drawing.Point(17, 2);
-            this.backBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.backBtn.Name = "backBtn";
-            this.backBtn.Size = new System.Drawing.Size(67, 68);
-            this.backBtn.TabIndex = 14;
-            this.backBtn.UseVisualStyleBackColor = false;
-            this.backBtn.Click += new System.EventHandler(this.backBtn_Click);
-            // 
             // removeBtn
             // 
             this.removeBtn.BackColor = System.Drawing.Color.SaddleBrown;
@@ -430,6 +412,24 @@
             this.deliveryOrderResultLbl.Size = new System.Drawing.Size(215, 31);
             this.deliveryOrderResultLbl.TabIndex = 65;
             this.deliveryOrderResultLbl.Text = "delivorder. result";
+            // 
+            // backBtn
+            // 
+            this.backBtn.BackColor = System.Drawing.Color.Transparent;
+            this.backBtn.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("backBtn.BackgroundImage")));
+            this.backBtn.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.backBtn.FlatAppearance.BorderSize = 0;
+            this.backBtn.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
+            this.backBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gray;
+            this.backBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.backBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.backBtn.Location = new System.Drawing.Point(17, 2);
+            this.backBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.backBtn.Name = "backBtn";
+            this.backBtn.Size = new System.Drawing.Size(67, 68);
+            this.backBtn.TabIndex = 14;
+            this.backBtn.UseVisualStyleBackColor = false;
+            this.backBtn.Click += new System.EventHandler(this.backBtn_Click);
             // 
             // outgoingForm
             // 
