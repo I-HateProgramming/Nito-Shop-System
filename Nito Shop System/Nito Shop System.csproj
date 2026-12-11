@@ -90,11 +90,11 @@
     <Compile Include="NitoHomeScreen.Designer.cs">
       <DependentUpon>NitoHomeScreen.cs</DependentUpon>
     </Compile>
-    <Compile Include="orderDetails.cs">
+    <Compile Include="orderDetailsForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="orderDetails.Designer.cs">
-      <DependentUpon>orderDetails.cs</DependentUpon>
+    <Compile Include="orderDetailsForm.Designer.cs">
+      <DependentUpon>orderDetailsForm.cs</DependentUpon>
     </Compile>
     <Compile Include="outgoingForm.cs">
       <SubType>Form</SubType>
@@ -137,8 +137,8 @@
     <EmbeddedResource Include="NitoHomeScreen.resx">
       <DependentUpon>NitoHomeScreen.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="orderDetails.resx">
-      <DependentUpon>orderDetails.cs</DependentUpon>
+    <EmbeddedResource Include="orderDetailsForm.resx">
+      <DependentUpon>orderDetailsForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="outgoingForm.resx">
       <DependentUpon>outgoingForm.cs</DependentUpon>

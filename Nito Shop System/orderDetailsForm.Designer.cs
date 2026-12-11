@@ -1,6 +1,6 @@
 ﻿namespace Nito_Shop_System
 {
-    partial class orderDetails
+    partial class orderDetailsForm
     {
         /// <summary>
         /// Required designer variable.
@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(orderDetails));
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(orderDetailsForm));
             this.dgvOrderDetails = new System.Windows.Forms.DataGridView();
             this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -38,12 +38,12 @@
             this.Column5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column6 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.button1 = new System.Windows.Forms.Button();
+            this.backBtn = new System.Windows.Forms.Button();
             this.label10 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.purchaseorderresultLbl = new System.Windows.Forms.Label();
-            this.artisanresultLbl = new System.Windows.Forms.Label();
+            this.purchaseOrderResultLbl = new System.Windows.Forms.Label();
+            this.artisanResultLbl = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOrderDetails)).BeginInit();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
@@ -52,14 +52,14 @@
             // 
             this.dgvOrderDetails.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
             this.dgvOrderDetails.BackgroundColor = System.Drawing.Color.OldLace;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.Ivory;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvOrderDetails.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvOrderDetails.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvOrderDetails.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvOrderDetails.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.Column2,
@@ -67,14 +67,14 @@
             this.Column4,
             this.Column5,
             this.Column6});
-            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = System.Drawing.Color.Tan;
-            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvOrderDetails.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.Tan;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvOrderDetails.DefaultCellStyle = dataGridViewCellStyle2;
             this.dgvOrderDetails.Location = new System.Drawing.Point(37, 234);
             this.dgvOrderDetails.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvOrderDetails.Name = "dgvOrderDetails";
@@ -121,7 +121,7 @@
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.Tan;
-            this.panel2.Controls.Add(this.button1);
+            this.panel2.Controls.Add(this.backBtn);
             this.panel2.Controls.Add(this.label10);
             this.panel2.Location = new System.Drawing.Point(0, -2);
             this.panel2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
@@ -129,29 +129,29 @@
             this.panel2.Size = new System.Drawing.Size(1263, 73);
             this.panel2.TabIndex = 68;
             // 
-            // button1
+            // backBtn
             // 
-            this.button1.BackColor = System.Drawing.Color.Transparent;
-            this.button1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button1.BackgroundImage")));
-            this.button1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.button1.FlatAppearance.BorderSize = 0;
-            this.button1.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
-            this.button1.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gray;
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(17, 2);
-            this.button1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(67, 68);
-            this.button1.TabIndex = 14;
-            this.button1.UseVisualStyleBackColor = false;
+            this.backBtn.BackColor = System.Drawing.Color.Transparent;
+            this.backBtn.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("backBtn.BackgroundImage")));
+            this.backBtn.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.backBtn.FlatAppearance.BorderSize = 0;
+            this.backBtn.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
+            this.backBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gray;
+            this.backBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.backBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.backBtn.Location = new System.Drawing.Point(0, 0);
+            this.backBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.backBtn.Name = "backBtn";
+            this.backBtn.Size = new System.Drawing.Size(67, 68);
+            this.backBtn.TabIndex = 14;
+            this.backBtn.UseVisualStyleBackColor = false;
             // 
             // label10
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Arial", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label10.Location = new System.Drawing.Point(89, 22);
+            this.label10.Location = new System.Drawing.Point(73, 20);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(162, 29);
             this.label10.TabIndex = 18;
@@ -179,42 +179,42 @@
             this.label2.TabIndex = 70;
             this.label2.Text = "Artisan:";
             // 
-            // purchaseorderresultLbl
+            // purchaseOrderResultLbl
             // 
-            this.purchaseorderresultLbl.AutoSize = true;
-            this.purchaseorderresultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.purchaseorderresultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.purchaseorderresultLbl.Location = new System.Drawing.Point(300, 104);
-            this.purchaseorderresultLbl.Name = "purchaseorderresultLbl";
-            this.purchaseorderresultLbl.Size = new System.Drawing.Size(320, 32);
-            this.purchaseorderresultLbl.TabIndex = 71;
-            this.purchaseorderresultLbl.Text = "purchase Order No.result";
+            this.purchaseOrderResultLbl.AutoSize = true;
+            this.purchaseOrderResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.purchaseOrderResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.purchaseOrderResultLbl.Location = new System.Drawing.Point(300, 104);
+            this.purchaseOrderResultLbl.Name = "purchaseOrderResultLbl";
+            this.purchaseOrderResultLbl.Size = new System.Drawing.Size(164, 32);
+            this.purchaseOrderResultLbl.TabIndex = 71;
+            this.purchaseOrderResultLbl.Text = "__________";
             // 
-            // artisanresultLbl
+            // artisanResultLbl
             // 
-            this.artisanresultLbl.AutoSize = true;
-            this.artisanresultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.artisanresultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.artisanresultLbl.Location = new System.Drawing.Point(144, 156);
-            this.artisanresultLbl.Name = "artisanresultLbl";
-            this.artisanresultLbl.Size = new System.Drawing.Size(171, 32);
-            this.artisanresultLbl.TabIndex = 72;
-            this.artisanresultLbl.Text = "artisan.result";
+            this.artisanResultLbl.AutoSize = true;
+            this.artisanResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.artisanResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.artisanResultLbl.Location = new System.Drawing.Point(144, 156);
+            this.artisanResultLbl.Name = "artisanResultLbl";
+            this.artisanResultLbl.Size = new System.Drawing.Size(164, 32);
+            this.artisanResultLbl.TabIndex = 72;
+            this.artisanResultLbl.Text = "__________";
             // 
-            // orderDetails
+            // orderDetailsForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(1069, 668);
-            this.Controls.Add(this.artisanresultLbl);
-            this.Controls.Add(this.purchaseorderresultLbl);
+            this.Controls.Add(this.artisanResultLbl);
+            this.Controls.Add(this.purchaseOrderResultLbl);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.dgvOrderDetails);
-            this.Name = "orderDetails";
-            this.Text = "orderDetails";
+            this.Name = "orderDetailsForm";
+            this.Text = "Order Details";
             ((System.ComponentModel.ISupportInitialize)(this.dgvOrderDetails)).EndInit();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
@@ -227,7 +227,7 @@
 
         private System.Windows.Forms.DataGridView dgvOrderDetails;
         private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button backBtn;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
@@ -236,7 +236,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Column6;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label purchaseorderresultLbl;
-        private System.Windows.Forms.Label artisanresultLbl;
+        private System.Windows.Forms.Label purchaseOrderResultLbl;
+        private System.Windows.Forms.Label artisanResultLbl;
     }
 }

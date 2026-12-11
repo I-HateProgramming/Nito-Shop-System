@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Nito_Shop_System
 {
-    public partial class orderDetails : Form
+    public partial class orderDetailsForm : Form
     {
-        public orderDetails()
+        public orderDetailsForm()
         {
             InitializeComponent();
         }

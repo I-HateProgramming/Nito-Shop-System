@@ -32,8 +32,6 @@
             this.label9 = new System.Windows.Forms.Label();
             this.saveBtn = new System.Windows.Forms.Button();
             this.cancelBtn = new System.Windows.Forms.Button();
-            this.arrivalDateLbl = new System.Windows.Forms.Label();
-            this.orderDateLbl = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
@@ -46,6 +44,9 @@
             this.label2 = new System.Windows.Forms.Label();
             this.totalPriceLbl = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
+            this.orderDateDtp = new System.Windows.Forms.DateTimePicker();
+            this.expectedDateDtp = new System.Windows.Forms.DateTimePicker();
+            this.addItemBtn = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -56,7 +57,7 @@
             this.panel1.Location = new System.Drawing.Point(1, -1);
             this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(667, 74);
+            this.panel1.Size = new System.Drawing.Size(721, 74);
             this.panel1.TabIndex = 80;
             // 
             // label9
@@ -75,7 +76,7 @@
             this.saveBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.saveBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.saveBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.saveBtn.Location = new System.Drawing.Point(478, 631);
+            this.saveBtn.Location = new System.Drawing.Point(532, 630);
             this.saveBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.saveBtn.Name = "saveBtn";
             this.saveBtn.Size = new System.Drawing.Size(176, 44);
@@ -89,7 +90,7 @@
             this.cancelBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.cancelBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cancelBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.cancelBtn.Location = new System.Drawing.Point(296, 631);
+            this.cancelBtn.Location = new System.Drawing.Point(350, 630);
             this.cancelBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.cancelBtn.Name = "cancelBtn";
             this.cancelBtn.Size = new System.Drawing.Size(176, 44);
@@ -97,28 +98,6 @@
             this.cancelBtn.Text = "Cancel";
             this.cancelBtn.UseVisualStyleBackColor = false;
             this.cancelBtn.Click += new System.EventHandler(this.cancelBtn_Click);
-            // 
-            // arrivalDateLbl
-            // 
-            this.arrivalDateLbl.AutoSize = true;
-            this.arrivalDateLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.arrivalDateLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.arrivalDateLbl.Location = new System.Drawing.Point(236, 491);
-            this.arrivalDateLbl.Name = "arrivalDateLbl";
-            this.arrivalDateLbl.Size = new System.Drawing.Size(164, 32);
-            this.arrivalDateLbl.TabIndex = 92;
-            this.arrivalDateLbl.Text = "__________";
-            // 
-            // orderDateLbl
-            // 
-            this.orderDateLbl.AutoSize = true;
-            this.orderDateLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.orderDateLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.orderDateLbl.Location = new System.Drawing.Point(176, 424);
-            this.orderDateLbl.Name = "orderDateLbl";
-            this.orderDateLbl.Size = new System.Drawing.Size(164, 32);
-            this.orderDateLbl.TabIndex = 91;
-            this.orderDateLbl.Text = "__________";
             // 
             // label1
             // 
@@ -190,6 +169,7 @@
             // cmbArtisan
             // 
             this.cmbArtisan.BackColor = System.Drawing.Color.Linen;
+            this.cmbArtisan.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbArtisan.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbArtisan.ForeColor = System.Drawing.Color.SaddleBrown;
             this.cmbArtisan.FormattingEnabled = true;
@@ -202,6 +182,7 @@
             // cmbProduct
             // 
             this.cmbProduct.BackColor = System.Drawing.Color.Linen;
+            this.cmbProduct.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbProduct.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbProduct.ForeColor = System.Drawing.Color.SaddleBrown;
             this.cmbProduct.FormattingEnabled = true;
@@ -238,11 +219,11 @@
             this.totalPriceLbl.AutoSize = true;
             this.totalPriceLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.totalPriceLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.totalPriceLbl.Location = new System.Drawing.Point(166, 553);
+            this.totalPriceLbl.Location = new System.Drawing.Point(179, 553);
             this.totalPriceLbl.Name = "totalPriceLbl";
-            this.totalPriceLbl.Size = new System.Drawing.Size(164, 32);
+            this.totalPriceLbl.Size = new System.Drawing.Size(82, 32);
             this.totalPriceLbl.TabIndex = 96;
-            this.totalPriceLbl.Text = "__________";
+            this.totalPriceLbl.Text = "00.00";
             // 
             // label8
             // 
@@ -251,23 +232,55 @@
             this.label8.ForeColor = System.Drawing.Color.SaddleBrown;
             this.label8.Location = new System.Drawing.Point(12, 553);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(148, 32);
+            this.label8.Size = new System.Drawing.Size(174, 32);
             this.label8.TabIndex = 95;
-            this.label8.Text = "Total Price:";
+            this.label8.Text = "Total Price: ₱";
+            // 
+            // orderDateDtp
+            // 
+            this.orderDateDtp.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.orderDateDtp.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.orderDateDtp.Location = new System.Drawing.Point(176, 424);
+            this.orderDateDtp.Name = "orderDateDtp";
+            this.orderDateDtp.Size = new System.Drawing.Size(409, 34);
+            this.orderDateDtp.TabIndex = 97;
+            // 
+            // expectedDateDtp
+            // 
+            this.expectedDateDtp.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.expectedDateDtp.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.expectedDateDtp.Location = new System.Drawing.Point(236, 488);
+            this.expectedDateDtp.Name = "expectedDateDtp";
+            this.expectedDateDtp.Size = new System.Drawing.Size(409, 34);
+            this.expectedDateDtp.TabIndex = 98;
+            // 
+            // addItemBtn
+            // 
+            this.addItemBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.addItemBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.addItemBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.addItemBtn.Location = new System.Drawing.Point(168, 630);
+            this.addItemBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.addItemBtn.Name = "addItemBtn";
+            this.addItemBtn.Size = new System.Drawing.Size(176, 44);
+            this.addItemBtn.TabIndex = 99;
+            this.addItemBtn.Text = "Add Item";
+            this.addItemBtn.UseVisualStyleBackColor = false;
             // 
             // addIncomingForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
-            this.ClientSize = new System.Drawing.Size(665, 685);
+            this.ClientSize = new System.Drawing.Size(720, 685);
+            this.Controls.Add(this.addItemBtn);
+            this.Controls.Add(this.expectedDateDtp);
+            this.Controls.Add(this.orderDateDtp);
             this.Controls.Add(this.totalPriceLbl);
             this.Controls.Add(this.label8);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.saveBtn);
             this.Controls.Add(this.cancelBtn);
-            this.Controls.Add(this.arrivalDateLbl);
-            this.Controls.Add(this.orderDateLbl);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label7);
@@ -295,8 +308,6 @@
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Button saveBtn;
         private System.Windows.Forms.Button cancelBtn;
-        private System.Windows.Forms.Label arrivalDateLbl;
-        private System.Windows.Forms.Label orderDateLbl;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label7;
@@ -309,5 +320,8 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label totalPriceLbl;
         private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.DateTimePicker orderDateDtp;
+        private System.Windows.Forms.DateTimePicker expectedDateDtp;
+        private System.Windows.Forms.Button addItemBtn;
     }
 }

@@ -28,16 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(incomingForm));
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(incomingForm));
             this.panel1 = new System.Windows.Forms.Panel();
+            this.backBtn = new System.Windows.Forms.Button();
             this.label9 = new System.Windows.Forms.Label();
-            this.selectAllBtn = new System.Windows.Forms.Button();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
+            this.addOrderBtn = new System.Windows.Forms.Button();
+            this.addArtisanBtn = new System.Windows.Forms.Button();
+            this.changeStatusBtn = new System.Windows.Forms.Button();
+            this.showOrderDetailsBtn = new System.Windows.Forms.Button();
+            this.showAllBtn = new System.Windows.Forms.Button();
             this.dgvIncoming = new System.Windows.Forms.DataGridView();
             this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -45,7 +46,6 @@
             this.Column5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column6 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.backBtn = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvIncoming)).BeginInit();
             this.SuspendLayout();
@@ -61,6 +61,24 @@
             this.panel1.Size = new System.Drawing.Size(1609, 70);
             this.panel1.TabIndex = 60;
             // 
+            // backBtn
+            // 
+            this.backBtn.BackColor = System.Drawing.Color.Transparent;
+            this.backBtn.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("backBtn.BackgroundImage")));
+            this.backBtn.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.backBtn.FlatAppearance.BorderSize = 0;
+            this.backBtn.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
+            this.backBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gray;
+            this.backBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.backBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.backBtn.Location = new System.Drawing.Point(0, 2);
+            this.backBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.backBtn.Name = "backBtn";
+            this.backBtn.Size = new System.Drawing.Size(67, 68);
+            this.backBtn.TabIndex = 19;
+            this.backBtn.UseVisualStyleBackColor = false;
+            this.backBtn.Click += new System.EventHandler(this.backBtn_Click);
+            // 
             // label9
             // 
             this.label9.AutoSize = true;
@@ -72,70 +90,70 @@
             this.label9.TabIndex = 18;
             this.label9.Text = "Incoming Orders";
             // 
-            // selectAllBtn
+            // addOrderBtn
             // 
-            this.selectAllBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.selectAllBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.selectAllBtn.ForeColor = System.Drawing.Color.Ivory;
-            this.selectAllBtn.Location = new System.Drawing.Point(1006, 122);
-            this.selectAllBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.selectAllBtn.Name = "selectAllBtn";
-            this.selectAllBtn.Size = new System.Drawing.Size(196, 39);
-            this.selectAllBtn.TabIndex = 61;
-            this.selectAllBtn.Text = "Add Order";
-            this.selectAllBtn.UseVisualStyleBackColor = false;
+            this.addOrderBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.addOrderBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.addOrderBtn.ForeColor = System.Drawing.Color.Ivory;
+            this.addOrderBtn.Location = new System.Drawing.Point(1006, 122);
+            this.addOrderBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.addOrderBtn.Name = "addOrderBtn";
+            this.addOrderBtn.Size = new System.Drawing.Size(196, 39);
+            this.addOrderBtn.TabIndex = 61;
+            this.addOrderBtn.Text = "Add Order";
+            this.addOrderBtn.UseVisualStyleBackColor = false;
             // 
-            // button1
+            // addArtisanBtn
             // 
-            this.button1.BackColor = System.Drawing.Color.SaddleBrown;
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.ForeColor = System.Drawing.Color.Ivory;
-            this.button1.Location = new System.Drawing.Point(791, 122);
-            this.button1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(196, 39);
-            this.button1.TabIndex = 62;
-            this.button1.Text = "Add Artisan";
-            this.button1.UseVisualStyleBackColor = false;
+            this.addArtisanBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.addArtisanBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.addArtisanBtn.ForeColor = System.Drawing.Color.Ivory;
+            this.addArtisanBtn.Location = new System.Drawing.Point(791, 122);
+            this.addArtisanBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.addArtisanBtn.Name = "addArtisanBtn";
+            this.addArtisanBtn.Size = new System.Drawing.Size(196, 39);
+            this.addArtisanBtn.TabIndex = 62;
+            this.addArtisanBtn.Text = "Add Artisan";
+            this.addArtisanBtn.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // changeStatusBtn
             // 
-            this.button2.BackColor = System.Drawing.Color.SaddleBrown;
-            this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.ForeColor = System.Drawing.Color.Ivory;
-            this.button2.Location = new System.Drawing.Point(982, 593);
-            this.button2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(220, 39);
-            this.button2.TabIndex = 63;
-            this.button2.Text = "Change Status";
-            this.button2.UseVisualStyleBackColor = false;
+            this.changeStatusBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.changeStatusBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.changeStatusBtn.ForeColor = System.Drawing.Color.Ivory;
+            this.changeStatusBtn.Location = new System.Drawing.Point(982, 593);
+            this.changeStatusBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.changeStatusBtn.Name = "changeStatusBtn";
+            this.changeStatusBtn.Size = new System.Drawing.Size(220, 39);
+            this.changeStatusBtn.TabIndex = 63;
+            this.changeStatusBtn.Text = "Change Status";
+            this.changeStatusBtn.UseVisualStyleBackColor = false;
             // 
-            // button3
+            // showOrderDetailsBtn
             // 
-            this.button3.BackColor = System.Drawing.Color.SaddleBrown;
-            this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.ForeColor = System.Drawing.Color.Ivory;
-            this.button3.Location = new System.Drawing.Point(698, 593);
-            this.button3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(278, 39);
-            this.button3.TabIndex = 64;
-            this.button3.Text = "Show Order Details";
-            this.button3.UseVisualStyleBackColor = false;
+            this.showOrderDetailsBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.showOrderDetailsBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.showOrderDetailsBtn.ForeColor = System.Drawing.Color.Ivory;
+            this.showOrderDetailsBtn.Location = new System.Drawing.Point(698, 593);
+            this.showOrderDetailsBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.showOrderDetailsBtn.Name = "showOrderDetailsBtn";
+            this.showOrderDetailsBtn.Size = new System.Drawing.Size(278, 39);
+            this.showOrderDetailsBtn.TabIndex = 64;
+            this.showOrderDetailsBtn.Text = "Show Order Details";
+            this.showOrderDetailsBtn.UseVisualStyleBackColor = false;
             // 
-            // button4
+            // showAllBtn
             // 
-            this.button4.BackColor = System.Drawing.Color.SaddleBrown;
-            this.button4.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button4.ForeColor = System.Drawing.Color.Ivory;
-            this.button4.Location = new System.Drawing.Point(470, 593);
-            this.button4.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(213, 39);
-            this.button4.TabIndex = 65;
-            this.button4.Text = "Show All";
-            this.button4.UseVisualStyleBackColor = false;
+            this.showAllBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.showAllBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.showAllBtn.ForeColor = System.Drawing.Color.Ivory;
+            this.showAllBtn.Location = new System.Drawing.Point(470, 593);
+            this.showAllBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.showAllBtn.Name = "showAllBtn";
+            this.showAllBtn.Size = new System.Drawing.Size(213, 39);
+            this.showAllBtn.TabIndex = 65;
+            this.showAllBtn.Text = "Show All";
+            this.showAllBtn.UseVisualStyleBackColor = false;
             // 
             // dgvIncoming
             // 
@@ -215,24 +233,6 @@
             this.Column6.MinimumWidth = 6;
             this.Column6.Name = "Column6";
             // 
-            // backBtn
-            // 
-            this.backBtn.BackColor = System.Drawing.Color.Transparent;
-            this.backBtn.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("backBtn.BackgroundImage")));
-            this.backBtn.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.backBtn.FlatAppearance.BorderSize = 0;
-            this.backBtn.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
-            this.backBtn.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gray;
-            this.backBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.backBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.backBtn.Location = new System.Drawing.Point(0, 2);
-            this.backBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.backBtn.Name = "backBtn";
-            this.backBtn.Size = new System.Drawing.Size(67, 68);
-            this.backBtn.TabIndex = 19;
-            this.backBtn.UseVisualStyleBackColor = false;
-            this.backBtn.Click += new System.EventHandler(this.backBtn_Click);
-            // 
             // incomingForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -240,11 +240,11 @@
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(1255, 678);
             this.Controls.Add(this.dgvIncoming);
-            this.Controls.Add(this.button4);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.selectAllBtn);
+            this.Controls.Add(this.showAllBtn);
+            this.Controls.Add(this.showOrderDetailsBtn);
+            this.Controls.Add(this.changeStatusBtn);
+            this.Controls.Add(this.addArtisanBtn);
+            this.Controls.Add(this.addOrderBtn);
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
@@ -263,11 +263,11 @@
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Button backBtn;
-        private System.Windows.Forms.Button selectAllBtn;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button4;
+        private System.Windows.Forms.Button addOrderBtn;
+        private System.Windows.Forms.Button addArtisanBtn;
+        private System.Windows.Forms.Button changeStatusBtn;
+        private System.Windows.Forms.Button showOrderDetailsBtn;
+        private System.Windows.Forms.Button showAllBtn;
         private System.Windows.Forms.DataGridView dgvIncoming;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
