@@ -16,5 +16,58 @@ namespace Nito_Shop_System
         {
             InitializeComponent();
         }
+
+        private void saveBtn_Click(object sender, EventArgs e)
+        {
+            // Do .Replace("'", "''"); hay agod indi mag error ang SQL query kung may apostrophe sa input
+            // halimbawa sa artisan name or address: John's Workshop gina baylohan na ang apostrophe it daywa ka apostrophes para indi mag error ang SQL query.
+            string name = artisanNameTxt.Text.Trim().Replace("'", "''");
+            string address = artisanAddressTxt.Text.Trim().Replace("'", "''");
+            string number = artisanNumberTxt.Text.Trim().Replace("'", "''");
+            string email = artisanEmailTxt.Text.Trim().Replace("'", "''");
+
+            if (name == "")
+            {
+                MessageBox.Show("Please enter the artisan name.");
+                return;
+            }
+
+            if (address == "")
+            {
+                MessageBox.Show("Please enter the artisan's address.");
+                return;
+            }
+
+            if (number == "")
+            {
+                MessageBox.Show("Please enter the artisan's number.");
+                return;
+            }
+
+            if (email == "")
+            {
+                MessageBox.Show("Please enter the artisan's email.");
+                return;
+            }
+
+            string query = "INSERT INTO Artisan (ArtisanName, ContactNumber, Email, Address) " +
+                           "VALUES ('" + name + "', '" + number + "', '" + email + "', '" + address + "')";
+
+            try
+            {
+                dConnection.Execute(query);
+                MessageBox.Show("Artisan added.");
+                this.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+        }
+
+        private void cancelBtn_Click(object sender, EventArgs e)
+        {
+            Helper.Cancel(this);
+        }
     }
 }
