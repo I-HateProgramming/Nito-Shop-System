@@ -12,12 +12,6 @@ namespace Nito_Shop_System
 {
     public partial class incomingForm : Form
     {
-        string ordersQuery = "SELECT Incoming_Orders.IncomingOrderID, Artisan.ArtisanName, Product.ProductName, " +
-                     "Incoming_Orders.OrderDate, Incoming_Orders.ArrivalDate, Incoming_Orders.UnitPrice, " +
-                     "Incoming_Orders.Quantity, Incoming_Orders.TotalPrice, Incoming_Orders.Status " +
-                     "FROM Incoming_Orders " +
-                     "JOIN Artisan ON Incoming_Orders.ArtisanID = Artisan.ArtisanID " +
-                     "JOIN Product ON Incoming_Orders.ProductID = Product.ProductID";
         public incomingForm()
         {
             InitializeComponent();
@@ -29,25 +23,17 @@ namespace Nito_Shop_System
             Helper.toHomeScreen(this);
         }
 
-        private void addBtn_Click(object sender, EventArgs e)
-        {
-            addIncomingForm addForm = new addIncomingForm();
-            addForm.ShowDialog();
-
-            FillDropdowns();
-        }
 
         private void deleteBtn_Click(object sender, EventArgs e)
         {
-            string id = dgvIncoming.CurrentRow.Cells["colOrderNo"].Value.ToString();
-            string status = dgvIncoming.CurrentRow.Cells["colStatus"].Value.ToString();
-
             if (dgvIncoming.CurrentRow == null)
             {
                 MessageBox.Show("Please select an order first.");
                 return;
             }
 
+            string id = dgvIncoming.CurrentRow.Cells["colOrderNo"].Value.ToString();
+            string status = dgvIncoming.CurrentRow.Cells["colStatus"].Value.ToString();
 
             if (status == "Received")
             {
@@ -61,46 +47,89 @@ namespace Nito_Shop_System
             {
                 try
                 {
-                    dConnection.Execute("DELETE FROM Incoming_Orders WHERE IncomingOrderID = " + id);
+                    dConnection.Execute("DELETE FROM Purchase_Order_Items WHERE PurchaseOrderID = " + id);
+                    dConnection.Execute("DELETE FROM Purchase_Orders WHERE PurchaseOrderID = " + id);
                     MessageBox.Show("Order deleted.");
                     LoadOrders();
-                    FillDropdowns(); 
                 }
                 catch (Exception ex)
                 {
                     MessageBox.Show("Error: " + ex.Message);
                 }
             }
-        }
 
+        }
         private void incomingForm_Load(object sender, EventArgs e)
         {
-            FillDropdowns();
-        }
-
-        private void FillDropdowns()
-        {
-            cmbOrderNo.DisplayMember = "IncomingOrderID";
-            cmbOrderNo.DataSource = dConnection.GetData("SELECT IncomingOrderID FROM Incoming_Orders");
-            cmbOrderNo.SelectedIndex = -1;
-
-            cmbArtisan.DisplayMember = "ArtisanName";
-            cmbArtisan.ValueMember = "ArtisanID";
-            cmbArtisan.DataSource = dConnection.GetData("SELECT ArtisanID, ArtisanName FROM Artisan");
-            cmbArtisan.SelectedIndex = -1;
+            colExpected.DefaultCellStyle.Format = "MMM dd, yyyy";
+            colAmount.DefaultCellStyle.Format = "N2";
+            colAmount.DefaultCellStyle.Format = "₱#,##0.00";
+            LoadOrders();
         }
 
         private void LoadOrders()
         {
-            dgvIncoming.DataSource = dConnection.GetData(ordersQuery);
+            string query = "SELECT Purchase_Orders.PurchaseOrderID, Artisan.ArtisanName, Purchase_Orders.TotalQuantity, " +
+                           "Purchase_Orders.ExpectedDate, Purchase_Orders.TotalAmount, Purchase_Orders.Status " +
+                           "FROM Purchase_Orders " +
+                           "JOIN Artisan ON Purchase_Orders.ArtisanID = Artisan.ArtisanID";
+
+            dgvIncoming.DataSource = dConnection.GetData(query);
         }
 
         private void showAllBtn_Click(object sender, EventArgs e)
         {
+            LoadOrders();
+        }
+
+        private void addOrderBtn_Click(object sender, EventArgs e)
+        {
+            addIncomingForm addForm = new addIncomingForm();
+            addForm.ShowDialog();
+            LoadOrders();
+        }
+
+        private void addArtisanBtn_Click(object sender, EventArgs e)
+        {
+            AddArtisan artisanForm = new AddArtisan();
+            artisanForm.ShowDialog();
+        }
+
+        private void changeStatusBtn_Click(object sender, EventArgs e)
+        {
+            if (dgvIncoming.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select at least one order.");
+                return;
+            }
+
+            if (cmbStatus.Text == "")
+            {
+                MessageBox.Show("Please choose a status.");
+                return;
+            }
+
             try
             {
-                cmbOrderNo.SelectedIndex = -1;
-                cmbArtisan.SelectedIndex = -1;
+                // Go through the selected orders one by one
+                foreach (DataGridViewRow row in dgvIncoming.SelectedRows)
+                {
+                    string id = row.Cells["colOrderNo"].Value.ToString();
+                    string oldStatus = row.Cells["colStatus"].Value.ToString();
+
+                    // A Received order can't be changed, because its stock is already in the Inventory
+                    if (oldStatus != "Received")
+                    {
+                        if (cmbStatus.Text == "Received")
+                        {
+                            AddStock(id);
+                        }
+
+                        dConnection.Execute("UPDATE Purchase_Orders SET Status = '" + cmbStatus.Text + "' WHERE PurchaseOrderID = " + id);
+                    }
+                }
+
+                MessageBox.Show("Status updated.");
                 LoadOrders();
             }
             catch (Exception ex)
@@ -109,95 +138,34 @@ namespace Nito_Shop_System
             }
         }
 
-        private void clearBtn_Click(object sender, EventArgs e)
+        private void AddStock(string orderId)
         {
-            cmbOrderNo.SelectedIndex = -1;
-            cmbArtisan.SelectedIndex = -1;
+            DataTable items = dConnection.GetData("SELECT ProductID, Quantity FROM Purchase_Order_Items WHERE PurchaseOrderID = " + orderId);
+
+            foreach (DataRow item in items.Rows)
+            {
+                string productId = item["ProductID"].ToString();
+                string quantity = item["Quantity"].ToString();
+
+                dConnection.Execute("UPDATE Product SET Quantity = Quantity + " + quantity + " WHERE ProductID = " + productId);
+                dConnection.Execute("UPDATE Product SET Status = 'Low Stock' WHERE ProductID = " + productId + " AND Quantity <= 10");
+                dConnection.Execute("UPDATE Product SET Status = 'In Stock' WHERE ProductID = " + productId + " AND Quantity > 10");
+            }
         }
 
-        private void searchBtn_Click(object sender, EventArgs e)
+        private void showOrderDetailsBtn_Click(object sender, EventArgs e)
         {
-            string query = ordersQuery + " WHERE 1 = 1";
-
-            if (cmbOrderNo.SelectedIndex == -1 && cmbArtisan.SelectedIndex == -1)
-            {
-                MessageBox.Show("Please choose an order number or an artisan.");
-                return;
-            }
-
-            if (cmbOrderNo.SelectedIndex != -1)
-            {
-                query += " AND Incoming_Orders.IncomingOrderID = " + cmbOrderNo.Text;
-            }
-
-            if (cmbArtisan.SelectedIndex != -1)
-            {
-                query += " AND Incoming_Orders.ArtisanID = " + cmbArtisan.SelectedValue;
-            }
-
-            try
-            {
-                DataTable result = dConnection.GetData(query);
-                dgvIncoming.DataSource = result;
-
-                if (result.Rows.Count == 0)
-                {
-                    MessageBox.Show("No orders found.");
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error: " + ex.Message);
-            }
-
-        }
-
-        private void receivedBtn_Click(object sender, EventArgs e)
-        {
-            string id = dgvIncoming.CurrentRow.Cells["colOrderNo"].Value.ToString();
-            string status = dgvIncoming.CurrentRow.Cells["colStatus"].Value.ToString();
-
             if (dgvIncoming.CurrentRow == null)
             {
                 MessageBox.Show("Please select an order first.");
                 return;
             }
 
-            if (status == "Received")
-            {
-                MessageBox.Show("This order was already received.");
-                return;
-            }
+            string id = dgvIncoming.CurrentRow.Cells["colOrderNo"].Value.ToString();
+            string artisan = dgvIncoming.CurrentRow.Cells["colArtisan"].Value.ToString();
 
-            DialogResult answer = MessageBox.Show("Mark Order " + id + " as received?", "Confirm", MessageBoxButtons.YesNo);
-
-            if (answer != DialogResult.Yes)
-            {
-                return;
-            }
-
-            try
-            {
-                DataTable order = dConnection.GetData("SELECT ProductID, Quantity FROM Incoming_Orders WHERE IncomingOrderID = " + id);
-                string productId = order.Rows[0]["ProductID"].ToString();
-                string quantity = order.Rows[0]["Quantity"].ToString();
-
-                string today = DateTime.Today.ToString("yyyy-MM-dd");
-                dConnection.Execute("UPDATE Incoming_Orders SET Status = 'Received', ArrivalDate = '" + today + "' WHERE IncomingOrderID = " + id);
-
-                dConnection.Execute("UPDATE Product SET Quantity = Quantity + " + quantity + " WHERE ProductID = " + productId);
-
-                dConnection.Execute("UPDATE Product SET Status = 'Low Stock' WHERE ProductID = " + productId + " AND Quantity <= 10");
-                dConnection.Execute("UPDATE Product SET Status = 'In Stock' WHERE ProductID = " + productId + " AND Quantity > 10");
-
-                MessageBox.Show("Order received. Stock updated.");
-                LoadOrders();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error: " + ex.Message);
-            }
-
+            orderDetailsForm detailsForm = new orderDetailsForm(id, artisan);
+            detailsForm.ShowDialog();
         }
     }
 }

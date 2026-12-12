@@ -61,6 +61,8 @@
             this.dgvInventory.AllowUserToAddRows = false;
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.Linen;
             this.dgvInventory.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvInventory.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvInventory.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.DisplayedCells;
             this.dgvInventory.BackgroundColor = System.Drawing.Color.AntiqueWhite;
             dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle2.BackColor = System.Drawing.Color.Beige;
@@ -130,7 +132,6 @@
             this.Category.MinimumWidth = 6;
             this.Category.Name = "Category";
             this.Category.ReadOnly = true;
-            this.Category.Width = 125;
             // 
             // Quantity
             // 
@@ -139,7 +140,6 @@
             this.Quantity.MinimumWidth = 6;
             this.Quantity.Name = "Quantity";
             this.Quantity.ReadOnly = true;
-            this.Quantity.Width = 125;
             // 
             // Price
             // 
@@ -151,7 +151,6 @@
             this.Price.MinimumWidth = 6;
             this.Price.Name = "Price";
             this.Price.ReadOnly = true;
-            this.Price.Width = 125;
             // 
             // Status
             // 
@@ -160,7 +159,6 @@
             this.Status.MinimumWidth = 6;
             this.Status.Name = "Status";
             this.Status.ReadOnly = true;
-            this.Status.Width = 125;
             // 
             // filterBtn
             // 
@@ -339,7 +337,6 @@
             this.Controls.Add(this.cmbCategory);
             this.Controls.Add(this.txtSearch);
             this.Controls.Add(this.addProductBtn);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "inventoryForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;

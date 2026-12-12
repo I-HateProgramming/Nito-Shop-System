@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(incomingForm));
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
             this.backBtn = new System.Windows.Forms.Button();
@@ -39,13 +40,15 @@
             this.changeStatusBtn = new System.Windows.Forms.Button();
             this.showOrderDetailsBtn = new System.Windows.Forms.Button();
             this.showAllBtn = new System.Windows.Forms.Button();
+            this.deleteBtn = new System.Windows.Forms.Button();
+            this.cmbStatus = new System.Windows.Forms.ComboBox();
             this.dgvIncoming = new System.Windows.Forms.DataGridView();
-            this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Column5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Column6 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colOrderNo = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colArtisan = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colQuantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colExpected = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colAmount = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colStatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvIncoming)).BeginInit();
             this.SuspendLayout();
@@ -102,6 +105,7 @@
             this.addOrderBtn.TabIndex = 61;
             this.addOrderBtn.Text = "Add Order";
             this.addOrderBtn.UseVisualStyleBackColor = false;
+            this.addOrderBtn.Click += new System.EventHandler(this.addOrderBtn_Click);
             // 
             // addArtisanBtn
             // 
@@ -115,53 +119,93 @@
             this.addArtisanBtn.TabIndex = 62;
             this.addArtisanBtn.Text = "Add Artisan";
             this.addArtisanBtn.UseVisualStyleBackColor = false;
+            this.addArtisanBtn.Click += new System.EventHandler(this.addArtisanBtn_Click);
             // 
             // changeStatusBtn
             // 
             this.changeStatusBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.changeStatusBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.changeStatusBtn.ForeColor = System.Drawing.Color.Ivory;
-            this.changeStatusBtn.Location = new System.Drawing.Point(982, 593);
+            this.changeStatusBtn.Location = new System.Drawing.Point(248, 122);
             this.changeStatusBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.changeStatusBtn.Name = "changeStatusBtn";
             this.changeStatusBtn.Size = new System.Drawing.Size(220, 39);
             this.changeStatusBtn.TabIndex = 63;
             this.changeStatusBtn.Text = "Change Status";
             this.changeStatusBtn.UseVisualStyleBackColor = false;
+            this.changeStatusBtn.Click += new System.EventHandler(this.changeStatusBtn_Click);
             // 
             // showOrderDetailsBtn
             // 
             this.showOrderDetailsBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.showOrderDetailsBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.showOrderDetailsBtn.ForeColor = System.Drawing.Color.Ivory;
-            this.showOrderDetailsBtn.Location = new System.Drawing.Point(698, 593);
+            this.showOrderDetailsBtn.Location = new System.Drawing.Point(248, 593);
             this.showOrderDetailsBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.showOrderDetailsBtn.Name = "showOrderDetailsBtn";
             this.showOrderDetailsBtn.Size = new System.Drawing.Size(278, 39);
             this.showOrderDetailsBtn.TabIndex = 64;
             this.showOrderDetailsBtn.Text = "Show Order Details";
             this.showOrderDetailsBtn.UseVisualStyleBackColor = false;
+            this.showOrderDetailsBtn.Click += new System.EventHandler(this.showOrderDetailsBtn_Click);
             // 
             // showAllBtn
             // 
             this.showAllBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.showAllBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.showAllBtn.ForeColor = System.Drawing.Color.Ivory;
-            this.showAllBtn.Location = new System.Drawing.Point(470, 593);
+            this.showAllBtn.Location = new System.Drawing.Point(23, 593);
             this.showAllBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.showAllBtn.Name = "showAllBtn";
             this.showAllBtn.Size = new System.Drawing.Size(213, 39);
             this.showAllBtn.TabIndex = 65;
             this.showAllBtn.Text = "Show All";
             this.showAllBtn.UseVisualStyleBackColor = false;
+            this.showAllBtn.Click += new System.EventHandler(this.showAllBtn_Click);
+            // 
+            // deleteBtn
+            // 
+            this.deleteBtn.BackColor = System.Drawing.Color.SaddleBrown;
+            this.deleteBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.deleteBtn.ForeColor = System.Drawing.Color.Ivory;
+            this.deleteBtn.Location = new System.Drawing.Point(538, 593);
+            this.deleteBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.deleteBtn.Name = "deleteBtn";
+            this.deleteBtn.Size = new System.Drawing.Size(200, 39);
+            this.deleteBtn.TabIndex = 67;
+            this.deleteBtn.Text = "Delete Order";
+            this.deleteBtn.UseVisualStyleBackColor = false;
+            this.deleteBtn.Click += new System.EventHandler(this.deleteBtn_Click);
+            // 
+            // cmbStatus
+            // 
+            this.cmbStatus.BackColor = System.Drawing.Color.Linen;
+            this.cmbStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbStatus.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.cmbStatus.FormattingEnabled = true;
+            this.cmbStatus.Items.AddRange(new object[] {
+            "Pending",
+            "Received",
+            "Cancelled"});
+            this.cmbStatus.Location = new System.Drawing.Point(23, 122);
+            this.cmbStatus.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbStatus.Name = "cmbStatus";
+            this.cmbStatus.Size = new System.Drawing.Size(213, 38);
+            this.cmbStatus.TabIndex = 68;
             // 
             // dgvIncoming
             // 
-            this.dgvIncoming.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
+            this.dgvIncoming.AllowUserToAddRows = false;
+            this.dgvIncoming.AllowUserToDeleteRows = false;
+            this.dgvIncoming.AllowUserToResizeColumns = false;
+            this.dgvIncoming.AllowUserToResizeRows = false;
+            this.dgvIncoming.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvIncoming.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.DisplayedCells;
             this.dgvIncoming.BackgroundColor = System.Drawing.Color.OldLace;
             dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
             dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
@@ -169,69 +213,87 @@
             this.dgvIncoming.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvIncoming.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvIncoming.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.Column2,
-            this.Column3,
-            this.Column4,
-            this.Column5,
-            this.Column1,
-            this.Column6});
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.Tan;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle2;
+            this.colOrderNo,
+            this.colArtisan,
+            this.colQuantity,
+            this.colExpected,
+            this.colAmount,
+            this.colStatus});
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.Tan;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvIncoming.Location = new System.Drawing.Point(23, 179);
             this.dgvIncoming.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvIncoming.Name = "dgvIncoming";
+            this.dgvIncoming.ReadOnly = true;
             this.dgvIncoming.RowHeadersWidth = 51;
             this.dgvIncoming.RowTemplate.Height = 30;
+            this.dgvIncoming.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvIncoming.Size = new System.Drawing.Size(1179, 389);
             this.dgvIncoming.TabIndex = 66;
             // 
-            // Column2
+            // colOrderNo
             // 
-            this.Column2.HeaderText = "Product Order No.";
-            this.Column2.MinimumWidth = 6;
-            this.Column2.Name = "Column2";
-            this.Column2.Width = 200;
+            this.colOrderNo.DataPropertyName = "PurchaseOrderID";
+            this.colOrderNo.FillWeight = 99.17308F;
+            this.colOrderNo.HeaderText = "Product Order No.";
+            this.colOrderNo.MinimumWidth = 6;
+            this.colOrderNo.Name = "colOrderNo";
+            this.colOrderNo.ReadOnly = true;
             // 
-            // Column3
+            // colArtisan
             // 
-            this.Column3.HeaderText = "Artisan";
-            this.Column3.MinimumWidth = 6;
-            this.Column3.Name = "Column3";
-            this.Column3.Width = 125;
+            this.colArtisan.DataPropertyName = "ArtisanName";
+            this.colArtisan.FillWeight = 105.1528F;
+            this.colArtisan.HeaderText = "Artisan";
+            this.colArtisan.MinimumWidth = 6;
+            this.colArtisan.Name = "colArtisan";
+            this.colArtisan.ReadOnly = true;
             // 
-            // Column4
+            // colQuantity
             // 
-            this.Column4.HeaderText = "Total Quantity";
-            this.Column4.MinimumWidth = 6;
-            this.Column4.Name = "Column4";
-            this.Column4.Width = 200;
+            this.colQuantity.DataPropertyName = "TotalQuantity";
+            this.colQuantity.FillWeight = 104.5558F;
+            this.colQuantity.HeaderText = "Total Quantity";
+            this.colQuantity.MinimumWidth = 6;
+            this.colQuantity.Name = "colQuantity";
+            this.colQuantity.ReadOnly = true;
             // 
-            // Column5
+            // colExpected
             // 
-            this.Column5.HeaderText = "Expected Arrival Date";
-            this.Column5.MinimumWidth = 6;
-            this.Column5.Name = "Column5";
-            this.Column5.Width = 300;
+            this.colExpected.DataPropertyName = "ExpectedDate";
+            this.colExpected.FillWeight = 92.6338F;
+            this.colExpected.HeaderText = "Expected Arrival Date";
+            this.colExpected.MinimumWidth = 6;
+            this.colExpected.Name = "colExpected";
+            this.colExpected.ReadOnly = true;
             // 
-            // Column1
+            // colAmount
             // 
-            this.Column1.HeaderText = "Amount";
-            this.Column1.MinimumWidth = 6;
-            this.Column1.Name = "Column1";
-            this.Column1.Width = 125;
+            this.colAmount.DataPropertyName = "TotalAmount";
+            dataGridViewCellStyle2.Format = "C2";
+            dataGridViewCellStyle2.NullValue = "₱0.00";
+            this.colAmount.DefaultCellStyle = dataGridViewCellStyle2;
+            this.colAmount.FillWeight = 98.30702F;
+            this.colAmount.HeaderText = "Amount";
+            this.colAmount.MinimumWidth = 6;
+            this.colAmount.Name = "colAmount";
+            this.colAmount.ReadOnly = true;
             // 
-            // Column6
+            // colStatus
             // 
-            this.Column6.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.Column6.HeaderText = "Status";
-            this.Column6.MinimumWidth = 6;
-            this.Column6.Name = "Column6";
+            this.colStatus.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.colStatus.DataPropertyName = "Status";
+            this.colStatus.FillWeight = 100.1776F;
+            this.colStatus.HeaderText = "Status";
+            this.colStatus.MinimumWidth = 6;
+            this.colStatus.Name = "colStatus";
+            this.colStatus.ReadOnly = true;
             // 
             // incomingForm
             // 
@@ -239,6 +301,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(1255, 678);
+            this.Controls.Add(this.cmbStatus);
+            this.Controls.Add(this.deleteBtn);
             this.Controls.Add(this.dgvIncoming);
             this.Controls.Add(this.showAllBtn);
             this.Controls.Add(this.showOrderDetailsBtn);
@@ -268,12 +332,14 @@
         private System.Windows.Forms.Button changeStatusBtn;
         private System.Windows.Forms.Button showOrderDetailsBtn;
         private System.Windows.Forms.Button showAllBtn;
+        private System.Windows.Forms.Button deleteBtn;
+        private System.Windows.Forms.ComboBox cmbStatus;
         private System.Windows.Forms.DataGridView dgvIncoming;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column5;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column1;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column6;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colOrderNo;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colArtisan;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colQuantity;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colExpected;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colAmount;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colStatus;
     }
 }

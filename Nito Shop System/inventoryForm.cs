@@ -16,6 +16,7 @@ namespace Nito_Shop_System
         {
             InitializeComponent();
             dgvInventory.AutoGenerateColumns = false; //The grid tells the grid not to generate columns automatically. Ga dupe abi dayon do columns kuno
+            LoadProducts();
         }
 
         private void backBtn_Click(object sender, EventArgs e)

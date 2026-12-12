@@ -50,6 +50,17 @@ namespace Nito_Shop_System
                 return;
             }
 
+            DataTable existing = dConnection.GetData("SELECT ArtisanID FROM Artisan WHERE ArtisanName = '" + name + "' " +
+                                                     "AND ContactNumber = '" + number + "' " +
+                                                     "AND Email = '" + email + "' " +
+                                                     "AND Address = '" + address + "'");
+
+            if (existing.Rows.Count > 0)
+            {
+                MessageBox.Show("This artisan already exists.");
+                return;
+            }
+
             string query = "INSERT INTO Artisan (ArtisanName, ContactNumber, Email, Address) " +
                            "VALUES ('" + name + "', '" + number + "', '" + email + "', '" + address + "')";
 

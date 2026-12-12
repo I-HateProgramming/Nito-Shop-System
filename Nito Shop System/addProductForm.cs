@@ -65,6 +65,13 @@ namespace Nito_Shop_System
             string name = txtProductName.Text.Trim();
             string description = txtDescription.Text.Trim();
             string category = cmbCategory.Text;
+            DataTable existing = dConnection.GetData("SELECT ProductID FROM Product WHERE ProductName = '" + name.Replace("'", "''") + "'");
+
+            if (existing.Rows.Count > 0)
+            {
+                MessageBox.Show("This product already exists.");
+                return;
+            }
 
             string query = "INSERT INTO Product (ProductName, Description, Category, Price, Quantity, Status) " +
                            "VALUES ('" + name + "', '" + description + "', '" + category + "', " + price + ", " + quantity + ", '" + status + "')";

@@ -12,6 +12,7 @@ namespace Nito_Shop_System
 {
     public partial class addIncomingForm: Form
     {
+        PurchaseOrder order = new PurchaseOrder();
         public addIncomingForm()
         {
             InitializeComponent();
@@ -29,8 +30,9 @@ namespace Nito_Shop_System
             cmbProduct.DataSource = dConnection.GetData("SELECT ProductID, ProductName FROM Product");
             cmbProduct.SelectedIndex = -1;
 
-            orderDateLbl.Text = DateTime.Today.ToString("dd/MM/yyyy");
-            arrivalDateLbl.Text = DateTime.Today.AddDays(7).ToString("dd/MM/yyyy");
+            dgvItems.AutoGenerateColumns = false; //The grid tells the grid not to generate columns automatically. Ga dupe abi dayon do columns kuno
+            orderDateDtp.Value = DateTime.Today;
+            expectedDateDtp.Value = DateTime.Today.AddDays(7);
         }
 
         private void cancelBtn_Click(object sender, EventArgs e)
@@ -53,64 +55,141 @@ namespace Nito_Shop_System
             }
         }
 
-        private void quantityTxt_TextChanged(object sender, EventArgs e)
-        {
-            CalculateTotal();
-        }
-
-        private void unitPriceTxt_TextChanged(object sender, EventArgs e)
-        {
-            CalculateTotal();
-        }
-
         private void saveBtn_Click(object sender, EventArgs e)
         {
-            int quantity;
-            decimal unitPrice;
-
-
             if (cmbArtisan.SelectedIndex == -1)
             {
                 MessageBox.Show("Please choose an artisan.");
                 return;
             }
 
-            if (cmbProduct.SelectedIndex == -1)
+            if (order.Items.Count == 0)
             {
-                MessageBox.Show("Please choose a product.");
-                return;
-            }
-            
-            if (!int.TryParse(quantityTxt.Text, out quantity) || quantity <= 0)
-            {
-                MessageBox.Show("Please enter a valid quantity.");
+                MessageBox.Show("Please add at least one item to the order.");
                 return;
             }
 
-            if (!decimal.TryParse(unitPriceTxt.Text, out unitPrice) || unitPrice < 0)
+            if (expectedDateDtp.Value.Date < orderDateDtp.Value.Date)
             {
-                MessageBox.Show("Please enter a valid unit price.");
+                MessageBox.Show("The expected arrival can't be earlier than the order date.");
                 return;
             }
 
-            decimal total = quantity * unitPrice;
-            string orderDate = DateTime.Today.ToString("yyyy-MM-dd");
-            string arrivalDate = DateTime.Today.AddDays(7).ToString("yyyy-MM-dd");
-
-            string query = "INSERT INTO Incoming_Orders (ArtisanID, ProductID, OrderDate, ArrivalDate, Quantity, UnitPrice, TotalPrice, Status) " +
-                   "VALUES (" + cmbArtisan.SelectedValue + ", " + cmbProduct.SelectedValue + ", '" + orderDate + "', '" + arrivalDate + "', " +
-                   quantity + ", " + unitPrice + ", " + total + ", 'Pending')";
+            order.ArtisanID = Convert.ToInt32(cmbArtisan.SelectedValue);
+            order.OrderDate = orderDateDtp.Value;
+            order.ExpectedDate = expectedDateDtp.Value;
 
             try
             {
-                dConnection.Execute(query);
-                MessageBox.Show("Order added.");
+                int orderId = order.Save();
+                MessageBox.Show("Order added. Purchase Order No. " + orderId);
                 this.Close();
             }
             catch (Exception ex)
             {
                 MessageBox.Show("Error: " + ex.Message);
             }
+        }
+
+        private void removeItemBtn_Click(object sender, EventArgs e)
+        {
+            if (dgvItems.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select at least one item to remove.");
+                return;
+            }
+
+            foreach (DataGridViewRow row in dgvItems.SelectedRows)
+            {
+                OrderItem item = (OrderItem)row.DataBoundItem;
+                order.Items.Remove(item);
+            }
+
+            ShowItems();
+        }
+
+        private void addItemBtn_Click(object sender, EventArgs e)
+        {
+            int quantity;
+
+            if (cmbProduct.SelectedIndex == -1 || !int.TryParse(quantityTxt.Text, out quantity) || quantity <= 0)
+            {
+                MessageBox.Show("Please choose a product and enter a valid quantity.");
+                return;
+            }
+
+            int productId = Convert.ToInt32(cmbProduct.SelectedValue);
+
+            foreach (OrderItem i in order.Items)
+            {
+                if (i.ProductID == productId)
+                {
+                    MessageBox.Show("This product is already in the list.");
+                    return;
+                }
+            }
+
+            // Make an OrderItem object and add it to the order
+            OrderItem item = new OrderItem();
+            item.ProductID = productId;
+            item.ProductName = cmbProduct.Text;
+            item.Quantity = quantity;
+            item.UnitPrice = decimal.Parse(unitPriceTxt.Text);
+            order.Items.Add(item);
+
+            ShowItems();
+            cmbProduct.SelectedIndex = -1;
+        }
+
+        private void cmbProduct_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            string productId;
+
+            if (cmbProduct.SelectedIndex == -1 || cmbProduct.SelectedValue == null)
+            {
+                quantityTxt.Clear();
+                unitPriceTxt.Clear();
+                totalPriceLbl.Text = "0.00";
+                return;
+            }
+
+            productId = cmbProduct.SelectedValue.ToString();
+            DataTable result = dConnection.GetData("SELECT Price FROM Product WHERE ProductID = " + productId);
+
+            unitPriceTxt.Text = result.Rows[0][0].ToString();
+            quantityTxt.Text = "1";
+        }
+
+        private void quantityTxt_TextChanged(object sender, EventArgs e)
+        {
+            int quantity;
+            decimal unitPrice;
+
+            if (int.TryParse(quantityTxt.Text, out quantity) && decimal.TryParse(unitPriceTxt.Text, out unitPrice) && quantity > 0)
+            {
+                totalPriceLbl.Text = (quantity * unitPrice).ToString("N2");
+            }
+            else
+            {
+                totalPriceLbl.Text = "0.00";
+            }
+        }
+
+        private void ShowItems()
+        {
+            dgvItems.DataSource = null;
+            dgvItems.DataSource = order.Items;
+            orderTotalLbl.Text = order.GetTotal().ToString("N2");
+
+            if (order.Items.Count > 0)
+            {
+                cmbArtisan.Enabled = false;
+            }
+            else
+            {
+                cmbArtisan.Enabled = true;
+            }
+
         }
 
     }

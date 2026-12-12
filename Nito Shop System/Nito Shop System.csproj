@@ -96,6 +96,7 @@
     <Compile Include="orderDetailsForm.Designer.cs">
       <DependentUpon>orderDetailsForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="OrderItem.cs" />
     <Compile Include="outgoingForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -104,6 +105,7 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PurchaseOrder.cs" />
     <Compile Include="salesForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -201,6 +203,11 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\942308477_994961713262545_4283745919801382629_n.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="config.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

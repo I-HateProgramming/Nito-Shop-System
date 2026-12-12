@@ -43,7 +43,6 @@ namespace Nito_Shop_System
 
                 if (dataTable.Rows.Count > 0)
                 {
-                    MessageBox.Show("Login successful!");
                     NitoHomeScreen homeScreen = new NitoHomeScreen();
                     homeScreen.Show();
                     this.Hide();

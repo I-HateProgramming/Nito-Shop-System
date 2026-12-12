@@ -27,7 +27,7 @@ namespace Nito_Shop_System
         {
             decimal price;
             int quantity;
-            string status;
+            string status, query, name;
 
             if (txtProductName.Text.Trim() == "")
             {
@@ -62,13 +62,22 @@ namespace Nito_Shop_System
             else
                 status = "In Stock";
 
-            string query = "UPDATE Product SET ProductName = '" + txtProductName.Text.Trim() +
+            query = "UPDATE Product SET ProductName = '" + txtProductName.Text.Trim() +
                    "', Description = '" + txtDescription.Text.Trim() +
                    "', Category = '" + cmbCategory.Text +
                    "', Price = " + price +
                    ", Quantity = " + quantity +
                    ", Status = '" + status +
                    "' WHERE ProductID = " + productId;
+
+            name = txtProductName.Text.Trim().Replace("'", "''");
+            DataTable existing = dConnection.GetData("SELECT ProductID FROM Product WHERE ProductName = '" + name + "' AND ProductID <> " + productId);
+
+            if (existing.Rows.Count > 0)
+            {
+                MessageBox.Show("Another product already has this name.");
+                return;
+            }
 
             try
             {
