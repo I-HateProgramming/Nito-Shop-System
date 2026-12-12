@@ -461,7 +461,6 @@
             this.Controls.Add(this.addBtn);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.removeBtn);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "outgoingForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
