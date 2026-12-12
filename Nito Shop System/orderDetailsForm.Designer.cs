@@ -28,9 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(orderDetailsForm));
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dgvOrderDetails = new System.Windows.Forms.DataGridView();
             this.panel2 = new System.Windows.Forms.Panel();
             this.backBtn = new System.Windows.Forms.Button();
@@ -39,13 +41,17 @@
             this.label2 = new System.Windows.Forms.Label();
             this.purchaseOrderResultLbl = new System.Windows.Forms.Label();
             this.artisanResultLbl = new System.Windows.Forms.Label();
+            this.totalPriceToPayLbl = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.expectedDateLbl = new System.Windows.Forms.Label();
+            this.orderDateLbl = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
             this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.UnitPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.TotalPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.totalPriceToPayLbl = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOrderDetails)).BeginInit();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
@@ -59,14 +65,14 @@
             this.dgvOrderDetails.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvOrderDetails.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.DisplayedCells;
             this.dgvOrderDetails.BackgroundColor = System.Drawing.Color.OldLace;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.Ivory;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvOrderDetails.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvOrderDetails.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvOrderDetails.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvOrderDetails.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.Column2,
@@ -136,7 +142,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label1.Location = new System.Drawing.Point(31, 104);
+            this.label1.Location = new System.Drawing.Point(34, 156);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(263, 32);
             this.label1.TabIndex = 69;
@@ -147,7 +153,7 @@
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label2.Location = new System.Drawing.Point(31, 156);
+            this.label2.Location = new System.Drawing.Point(190, 104);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(107, 32);
             this.label2.TabIndex = 70;
@@ -158,7 +164,7 @@
             this.purchaseOrderResultLbl.AutoSize = true;
             this.purchaseOrderResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.purchaseOrderResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.purchaseOrderResultLbl.Location = new System.Drawing.Point(300, 104);
+            this.purchaseOrderResultLbl.Location = new System.Drawing.Point(303, 156);
             this.purchaseOrderResultLbl.Name = "purchaseOrderResultLbl";
             this.purchaseOrderResultLbl.Size = new System.Drawing.Size(164, 32);
             this.purchaseOrderResultLbl.TabIndex = 71;
@@ -169,11 +175,77 @@
             this.artisanResultLbl.AutoSize = true;
             this.artisanResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.artisanResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.artisanResultLbl.Location = new System.Drawing.Point(144, 156);
+            this.artisanResultLbl.Location = new System.Drawing.Point(303, 104);
             this.artisanResultLbl.Name = "artisanResultLbl";
             this.artisanResultLbl.Size = new System.Drawing.Size(164, 32);
             this.artisanResultLbl.TabIndex = 72;
             this.artisanResultLbl.Text = "__________";
+            // 
+            // totalPriceToPayLbl
+            // 
+            this.totalPriceToPayLbl.AutoSize = true;
+            this.totalPriceToPayLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.totalPriceToPayLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.totalPriceToPayLbl.Location = new System.Drawing.Point(814, 639);
+            this.totalPriceToPayLbl.Name = "totalPriceToPayLbl";
+            this.totalPriceToPayLbl.Size = new System.Drawing.Size(67, 32);
+            this.totalPriceToPayLbl.TabIndex = 74;
+            this.totalPriceToPayLbl.Text = "0.00";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label4.Location = new System.Drawing.Point(553, 639);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(255, 32);
+            this.label4.TabIndex = 73;
+            this.label4.Text = "Total price to pay: ₱";
+            // 
+            // expectedDateLbl
+            // 
+            this.expectedDateLbl.AutoSize = true;
+            this.expectedDateLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.expectedDateLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.expectedDateLbl.Location = new System.Drawing.Point(780, 156);
+            this.expectedDateLbl.Name = "expectedDateLbl";
+            this.expectedDateLbl.Size = new System.Drawing.Size(164, 32);
+            this.expectedDateLbl.TabIndex = 78;
+            this.expectedDateLbl.Text = "__________";
+            // 
+            // orderDateLbl
+            // 
+            this.orderDateLbl.AutoSize = true;
+            this.orderDateLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.orderDateLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.orderDateLbl.Location = new System.Drawing.Point(780, 104);
+            this.orderDateLbl.Name = "orderDateLbl";
+            this.orderDateLbl.Size = new System.Drawing.Size(164, 32);
+            this.orderDateLbl.TabIndex = 77;
+            this.orderDateLbl.Text = "__________";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label6.Location = new System.Drawing.Point(491, 156);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(283, 32);
+            this.label6.TabIndex = 76;
+            this.label6.Text = "Expected Arrival Date:";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label7.Location = new System.Drawing.Point(617, 104);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(157, 32);
+            this.label7.TabIndex = 75;
+            this.label7.Text = "Order Date:";
             // 
             // Column2
             // 
@@ -198,6 +270,9 @@
             // 
             // UnitPrice
             // 
+            dataGridViewCellStyle2.Format = "C2";
+            dataGridViewCellStyle2.NullValue = null;
+            this.UnitPrice.DefaultCellStyle = dataGridViewCellStyle2;
             this.UnitPrice.HeaderText = "Unit Price";
             this.UnitPrice.MinimumWidth = 6;
             this.UnitPrice.Name = "UnitPrice";
@@ -206,32 +281,13 @@
             // TotalPrice
             // 
             this.TotalPrice.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            dataGridViewCellStyle3.Format = "C2";
+            dataGridViewCellStyle3.NullValue = null;
+            this.TotalPrice.DefaultCellStyle = dataGridViewCellStyle3;
             this.TotalPrice.HeaderText = "Total Price";
             this.TotalPrice.MinimumWidth = 6;
             this.TotalPrice.Name = "TotalPrice";
             this.TotalPrice.ReadOnly = true;
-            // 
-            // totalPriceToPayLbl
-            // 
-            this.totalPriceToPayLbl.AutoSize = true;
-            this.totalPriceToPayLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.totalPriceToPayLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.totalPriceToPayLbl.Location = new System.Drawing.Point(814, 639);
-            this.totalPriceToPayLbl.Name = "totalPriceToPayLbl";
-            this.totalPriceToPayLbl.Size = new System.Drawing.Size(67, 32);
-            this.totalPriceToPayLbl.TabIndex = 74;
-            this.totalPriceToPayLbl.Text = "0.00";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label4.Location = new System.Drawing.Point(553, 639);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(255, 32);
-            this.label4.TabIndex = 73;
-            this.label4.Text = "Total price to pay: ₱";
             // 
             // orderDetailsForm
             // 
@@ -239,6 +295,10 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(1069, 692);
+            this.Controls.Add(this.expectedDateLbl);
+            this.Controls.Add(this.orderDateLbl);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.label7);
             this.Controls.Add(this.totalPriceToPayLbl);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.artisanResultLbl);
@@ -269,12 +329,16 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label purchaseOrderResultLbl;
         private System.Windows.Forms.Label artisanResultLbl;
+        private System.Windows.Forms.Label totalPriceToPayLbl;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label expectedDateLbl;
+        private System.Windows.Forms.Label orderDateLbl;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label7;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
         private System.Windows.Forms.DataGridViewTextBoxColumn UnitPrice;
         private System.Windows.Forms.DataGridViewTextBoxColumn TotalPrice;
-        private System.Windows.Forms.Label totalPriceToPayLbl;
-        private System.Windows.Forms.Label label4;
     }
 }

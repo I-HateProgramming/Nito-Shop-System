@@ -12,13 +12,15 @@ namespace Nito_Shop_System
 {
     public partial class orderDetailsForm : Form
     {
-        string orderId;
-        string artisanName;
-        public orderDetailsForm(string id, string name)
+        string orderId, artisanName;
+        DateTime orderDate,expectedDate;
+        public orderDetailsForm(string id, string name, DateTime orderDay, DateTime expectedDay)
         {
             InitializeComponent();
             orderId = id;
             artisanName = name;
+            orderDate = orderDay;
+            expectedDate = expectedDay;
         }
 
         private void backBtn_Click(object sender, EventArgs e)
@@ -30,10 +32,10 @@ namespace Nito_Shop_System
         {
             decimal total = 0;
 
-            UnitPrice.DefaultCellStyle.Format = "₱#,##0.00";
-            TotalPrice.DefaultCellStyle.Format = "₱#,##0.00";
             purchaseOrderResultLbl.Text = orderId;
             artisanResultLbl.Text = artisanName;
+            orderDateLbl.Text = orderDate.ToString("MMM dd, yyyy");
+            expectedDateLbl.Text = expectedDate.ToString("MMM dd, yyyy");
 
             string query = "SELECT Product.ProductName, Purchase_Order_Items.Quantity, Purchase_Order_Items.UnitPrice, " +
                            "Purchase_Order_Items.Quantity * Purchase_Order_Items.UnitPrice AS TotalPrice " +

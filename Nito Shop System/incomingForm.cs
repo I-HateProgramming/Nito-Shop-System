@@ -61,15 +61,12 @@ namespace Nito_Shop_System
         }
         private void incomingForm_Load(object sender, EventArgs e)
         {
-            colExpected.DefaultCellStyle.Format = "MMM dd, yyyy";
-            colAmount.DefaultCellStyle.Format = "N2";
-            colAmount.DefaultCellStyle.Format = "₱#,##0.00";
             LoadOrders();
         }
 
         private void LoadOrders()
         {
-            string query = "SELECT Purchase_Orders.PurchaseOrderID, Artisan.ArtisanName, Purchase_Orders.TotalQuantity, " +
+            string query = "SELECT Purchase_Orders.PurchaseOrderID, Artisan.ArtisanName, Purchase_Orders.OrderDate, Purchase_Orders.TotalQuantity, " +
                            "Purchase_Orders.ExpectedDate, Purchase_Orders.TotalAmount, Purchase_Orders.Status " +
                            "FROM Purchase_Orders " +
                            "JOIN Artisan ON Purchase_Orders.ArtisanID = Artisan.ArtisanID";
@@ -111,13 +108,11 @@ namespace Nito_Shop_System
 
             try
             {
-                // Go through the selected orders one by one
                 foreach (DataGridViewRow row in dgvIncoming.SelectedRows)
                 {
                     string id = row.Cells["colOrderNo"].Value.ToString();
                     string oldStatus = row.Cells["colStatus"].Value.ToString();
 
-                    // A Received order can't be changed, because its stock is already in the Inventory
                     if (oldStatus != "Received")
                     {
                         if (cmbStatus.Text == "Received")
@@ -155,16 +150,21 @@ namespace Nito_Shop_System
 
         private void showOrderDetailsBtn_Click(object sender, EventArgs e)
         {
+            string id, artisan;
+            DateTime orderDate, expectedDate;
+
             if (dgvIncoming.CurrentRow == null)
             {
                 MessageBox.Show("Please select an order first.");
                 return;
             }
 
-            string id = dgvIncoming.CurrentRow.Cells["colOrderNo"].Value.ToString();
-            string artisan = dgvIncoming.CurrentRow.Cells["colArtisan"].Value.ToString();
+            id = dgvIncoming.CurrentRow.Cells["colOrderNo"].Value.ToString();
+            artisan = dgvIncoming.CurrentRow.Cells["colArtisan"].Value.ToString();
+            orderDate = Convert.ToDateTime(dgvIncoming.CurrentRow.Cells["colOrderDate"].Value);
+            expectedDate = Convert.ToDateTime(dgvIncoming.CurrentRow.Cells["colExpected"].Value);
 
-            orderDetailsForm detailsForm = new orderDetailsForm(id, artisan);
+            orderDetailsForm detailsForm = new orderDetailsForm(id, artisan, orderDate, expectedDate);
             detailsForm.ShowDialog();
         }
     }

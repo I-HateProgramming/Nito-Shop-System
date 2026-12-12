@@ -30,8 +30,10 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(incomingForm));
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
             this.backBtn = new System.Windows.Forms.Button();
             this.label9 = new System.Windows.Forms.Label();
@@ -45,8 +47,9 @@
             this.dgvIncoming = new System.Windows.Forms.DataGridView();
             this.colOrderNo = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colArtisan = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colQuantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colOrderDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colExpected = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colQuantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colAmount = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colStatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.panel1.SuspendLayout();
@@ -215,18 +218,19 @@
             this.dgvIncoming.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colOrderNo,
             this.colArtisan,
-            this.colQuantity,
+            this.colOrderDate,
             this.colExpected,
+            this.colQuantity,
             this.colAmount,
             this.colStatus});
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.Tan;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.Tan;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle5;
             this.dgvIncoming.Location = new System.Drawing.Point(23, 179);
             this.dgvIncoming.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvIncoming.Name = "dgvIncoming";
@@ -255,6 +259,29 @@
             this.colArtisan.Name = "colArtisan";
             this.colArtisan.ReadOnly = true;
             // 
+            // colOrderDate
+            // 
+            this.colOrderDate.DataPropertyName = "OrderDate";
+            dataGridViewCellStyle2.Format = "MMM dd, yyyy";
+            dataGridViewCellStyle2.NullValue = null;
+            this.colOrderDate.DefaultCellStyle = dataGridViewCellStyle2;
+            this.colOrderDate.HeaderText = "Order Date";
+            this.colOrderDate.MinimumWidth = 6;
+            this.colOrderDate.Name = "colOrderDate";
+            this.colOrderDate.ReadOnly = true;
+            // 
+            // colExpected
+            // 
+            this.colExpected.DataPropertyName = "ExpectedDate";
+            dataGridViewCellStyle3.Format = "MMM dd, yyyy";
+            dataGridViewCellStyle3.NullValue = null;
+            this.colExpected.DefaultCellStyle = dataGridViewCellStyle3;
+            this.colExpected.FillWeight = 92.6338F;
+            this.colExpected.HeaderText = "Expected Arrival Date";
+            this.colExpected.MinimumWidth = 6;
+            this.colExpected.Name = "colExpected";
+            this.colExpected.ReadOnly = true;
+            // 
             // colQuantity
             // 
             this.colQuantity.DataPropertyName = "TotalQuantity";
@@ -264,21 +291,12 @@
             this.colQuantity.Name = "colQuantity";
             this.colQuantity.ReadOnly = true;
             // 
-            // colExpected
-            // 
-            this.colExpected.DataPropertyName = "ExpectedDate";
-            this.colExpected.FillWeight = 92.6338F;
-            this.colExpected.HeaderText = "Expected Arrival Date";
-            this.colExpected.MinimumWidth = 6;
-            this.colExpected.Name = "colExpected";
-            this.colExpected.ReadOnly = true;
-            // 
             // colAmount
             // 
             this.colAmount.DataPropertyName = "TotalAmount";
-            dataGridViewCellStyle2.Format = "C2";
-            dataGridViewCellStyle2.NullValue = "₱0.00";
-            this.colAmount.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle4.Format = "C2";
+            dataGridViewCellStyle4.NullValue = "₱0.00";
+            this.colAmount.DefaultCellStyle = dataGridViewCellStyle4;
             this.colAmount.FillWeight = 98.30702F;
             this.colAmount.HeaderText = "Amount";
             this.colAmount.MinimumWidth = 6;
@@ -337,8 +355,9 @@
         private System.Windows.Forms.DataGridView dgvIncoming;
         private System.Windows.Forms.DataGridViewTextBoxColumn colOrderNo;
         private System.Windows.Forms.DataGridViewTextBoxColumn colArtisan;
-        private System.Windows.Forms.DataGridViewTextBoxColumn colQuantity;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colOrderDate;
         private System.Windows.Forms.DataGridViewTextBoxColumn colExpected;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colQuantity;
         private System.Windows.Forms.DataGridViewTextBoxColumn colAmount;
         private System.Windows.Forms.DataGridViewTextBoxColumn colStatus;
     }
