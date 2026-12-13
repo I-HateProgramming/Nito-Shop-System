@@ -26,7 +26,7 @@ namespace Nito_Shop_System
         {
             decimal price;
             int quantity;
-            string status;
+            string status, name, description, category, query;
 
             if (txtProductName.Text.Trim() == "")
             {
@@ -62,9 +62,9 @@ namespace Nito_Shop_System
                 status = "In Stock";
 
 
-            string name = txtProductName.Text.Trim();
-            string description = txtDescription.Text.Trim();
-            string category = cmbCategory.Text;
+            name = txtProductName.Text.Trim();
+            description = txtDescription.Text.Trim();
+            category = cmbCategory.Text;
             DataTable existing = dConnection.GetData("SELECT ProductID FROM Product WHERE ProductName = '" + name.Replace("'", "''") + "'");
 
             if (existing.Rows.Count > 0)
@@ -73,7 +73,7 @@ namespace Nito_Shop_System
                 return;
             }
 
-            string query = "INSERT INTO Product (ProductName, Description, Category, Price, Quantity, Status) " +
+            query = "INSERT INTO Product (ProductName, Description, Category, Price, Quantity, Status) " +
                            "VALUES ('" + name + "', '" + description + "', '" + category + "', " + price + ", " + quantity + ", '" + status + "')";
 
             try

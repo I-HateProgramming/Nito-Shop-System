@@ -40,21 +40,6 @@ namespace Nito_Shop_System
             this.Close();
         }
 
-        private void CalculateTotal()
-        {
-            int quantity;
-            decimal unitPrice;
-
-            if (int.TryParse(quantityTxt.Text, out quantity) && decimal.TryParse(unitPriceTxt.Text, out unitPrice))
-            {
-                totalPriceLbl.Text = (quantity * unitPrice).ToString("N2");
-            }
-            else
-            {
-                totalPriceLbl.Text = "0.00";
-            }
-        }
-
         private void saveBtn_Click(object sender, EventArgs e)
         {
             if (cmbArtisan.SelectedIndex == -1)

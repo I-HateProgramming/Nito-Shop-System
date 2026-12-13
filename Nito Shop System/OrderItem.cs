@@ -20,9 +20,18 @@ namespace Nito_Shop_System
 
         public void Save(int orderId)
         {
-            string query = "INSERT INTO Purchase_Order_Items (PurchaseOrderID, ProductID, Quantity, UnitPrice) " +
+            try
+            {
+                string query = "INSERT INTO Purchase_Order_Items (PurchaseOrderID, ProductID, Quantity, UnitPrice) " +
                            "VALUES (" + orderId + ", " + ProductID + ", " + Quantity + ", " + UnitPrice + ")";
-            dConnection.Execute(query);
+
+                dConnection.Execute(query);
+            }
+            catch (Exception ex)
+            {
+                throw new Exception("Error saving order item: " + ex.Message);
+            }
+            
         }
 
     }

@@ -43,10 +43,17 @@ namespace Nito_Shop_System
 
         public int Save()
         {
+            try {     
             string query = "INSERT INTO Purchase_Orders (ArtisanID, OrderDate, ExpectedDate, TotalQuantity, TotalAmount, Status) " +
                            "VALUES (" + ArtisanID + ", '" + OrderDate.ToString("yyyy-MM-dd") + "', '" +
                            ExpectedDate.ToString("yyyy-MM-dd") + "', " + GetTotalQuantity() + ", " + GetTotal() + ", 'Pending')";
-            dConnection.Execute(query);
+            
+                dConnection.Execute(query);
+            }
+            catch (Exception ex)
+            {
+                throw new Exception("Error saving purchase order: " + ex.Message);
+            }
 
             DataTable result = dConnection.GetData("SELECT MAX(PurchaseOrderID) FROM Purchase_Orders");
             int orderId = Convert.ToInt32(result.Rows[0][0]);

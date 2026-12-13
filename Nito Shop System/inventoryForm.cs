@@ -45,6 +45,7 @@ namespace Nito_Shop_System
         {
             addProductForm addProductForm = new addProductForm();
             addProductForm.ShowDialog();
+            LoadProducts();
         }
 
         private void deleteBtn_Click(object sender, EventArgs e)
