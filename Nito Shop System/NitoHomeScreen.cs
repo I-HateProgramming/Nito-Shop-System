@@ -49,6 +49,5 @@ namespace Nito_Shop_System
             sales.Show();
             this.Hide();
         }
-
     }
 }

@@ -28,10 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.incomingBtn = new System.Windows.Forms.Button();
-            this.outgoingBtn = new System.Windows.Forms.Button();
-            this.salesBtn = new System.Windows.Forms.Button();
-            this.inventoryBtn = new System.Windows.Forms.Button();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(NitoHomeScreen));
             this.logoutBtn = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label4 = new System.Windows.Forms.Label();
@@ -42,83 +39,19 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
-            this.pictureBox5 = new System.Windows.Forms.PictureBox();
-            this.pictureBox4 = new System.Windows.Forms.PictureBox();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.button2 = new System.Windows.Forms.Button();
+            this.button3 = new System.Windows.Forms.Button();
+            this.button4 = new System.Windows.Forms.Button();
+            this.button5 = new System.Windows.Forms.Button();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
-            // 
-            // incomingBtn
-            // 
-            this.incomingBtn.BackColor = System.Drawing.Color.Tan;
-            this.incomingBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.incomingBtn.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.incomingBtn.Location = new System.Drawing.Point(469, 320);
-            this.incomingBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.incomingBtn.Name = "incomingBtn";
-            this.incomingBtn.Size = new System.Drawing.Size(245, 203);
-            this.incomingBtn.TabIndex = 6;
-            this.incomingBtn.TabStop = false;
-            this.incomingBtn.Text = "Incoming Orders";
-            this.incomingBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.incomingBtn.UseVisualStyleBackColor = false;
-            this.incomingBtn.Click += new System.EventHandler(this.incomingBtn_Click);
-            // 
-            // outgoingBtn
-            // 
-            this.outgoingBtn.BackColor = System.Drawing.Color.Tan;
-            this.outgoingBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.outgoingBtn.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.outgoingBtn.Location = new System.Drawing.Point(740, 320);
-            this.outgoingBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.outgoingBtn.Name = "outgoingBtn";
-            this.outgoingBtn.Size = new System.Drawing.Size(237, 203);
-            this.outgoingBtn.TabIndex = 7;
-            this.outgoingBtn.TabStop = false;
-            this.outgoingBtn.Text = "Outgoing Orders";
-            this.outgoingBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.outgoingBtn.UseVisualStyleBackColor = false;
-            this.outgoingBtn.Click += new System.EventHandler(this.outgoingBtn_Click);
-            // 
-            // salesBtn
-            // 
-            this.salesBtn.BackColor = System.Drawing.Color.Tan;
-            this.salesBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.salesBtn.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.salesBtn.Location = new System.Drawing.Point(1275, 320);
-            this.salesBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.salesBtn.Name = "salesBtn";
-            this.salesBtn.Size = new System.Drawing.Size(255, 203);
-            this.salesBtn.TabIndex = 9;
-            this.salesBtn.TabStop = false;
-            this.salesBtn.Text = "Sales";
-            this.salesBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.salesBtn.UseVisualStyleBackColor = false;
-            this.salesBtn.Click += new System.EventHandler(this.salesBtn_Click);
-            // 
-            // inventoryBtn
-            // 
-            this.inventoryBtn.BackColor = System.Drawing.Color.Tan;
-            this.inventoryBtn.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.inventoryBtn.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.inventoryBtn.Location = new System.Drawing.Point(1003, 320);
-            this.inventoryBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.inventoryBtn.Name = "inventoryBtn";
-            this.inventoryBtn.Size = new System.Drawing.Size(244, 203);
-            this.inventoryBtn.TabIndex = 8;
-            this.inventoryBtn.TabStop = false;
-            this.inventoryBtn.Text = "Inventory";
-            this.inventoryBtn.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.inventoryBtn.UseVisualStyleBackColor = false;
-            this.inventoryBtn.Click += new System.EventHandler(this.inventoryBtn_Click);
             // 
             // logoutBtn
             // 
@@ -241,53 +174,93 @@
             this.button1.Text = "Home";
             this.button1.UseVisualStyleBackColor = false;
             // 
-            // pictureBox5
+            // button2
             // 
-            this.pictureBox5.BackColor = System.Drawing.Color.Tan;
-            this.pictureBox5.Image = global::Nito_Shop_System.Properties.Resources._943243890_1142359415438048_3320296999595372081_n__1_;
-            this.pictureBox5.Location = new System.Drawing.Point(1323, 346);
-            this.pictureBox5.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(156, 130);
-            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox5.TabIndex = 66;
-            this.pictureBox5.TabStop = false;
+            this.button2.BackColor = System.Drawing.Color.Tan;
+            this.button2.Image = ((System.Drawing.Image)(resources.GetObject("button2.Image")));
+            this.button2.Location = new System.Drawing.Point(469, 320);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(237, 212);
+            this.button2.TabIndex = 63;
+            this.button2.UseVisualStyleBackColor = false;
             // 
-            // pictureBox4
+            // button3
             // 
-            this.pictureBox4.BackColor = System.Drawing.Color.Tan;
-            this.pictureBox4.Image = global::Nito_Shop_System.Properties.Resources._940929739_3386641675058124_1322613868408305604_n__1_;
-            this.pictureBox4.Location = new System.Drawing.Point(1045, 346);
-            this.pictureBox4.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(156, 130);
-            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox4.TabIndex = 65;
-            this.pictureBox4.TabStop = false;
+            this.button3.BackColor = System.Drawing.Color.Tan;
+            this.button3.Image = ((System.Drawing.Image)(resources.GetObject("button3.Image")));
+            this.button3.Location = new System.Drawing.Point(740, 320);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(237, 212);
+            this.button3.TabIndex = 64;
+            this.button3.UseVisualStyleBackColor = false;
             // 
-            // pictureBox3
+            // button4
             // 
-            this.pictureBox3.BackColor = System.Drawing.Color.Tan;
-            this.pictureBox3.Image = global::Nito_Shop_System.Properties.Resources._940768274_1532103852097508_4157090203705041761_n__1_;
-            this.pictureBox3.Location = new System.Drawing.Point(781, 346);
-            this.pictureBox3.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(156, 130);
-            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox3.TabIndex = 64;
-            this.pictureBox3.TabStop = false;
+            this.button4.BackColor = System.Drawing.Color.Tan;
+            this.button4.Image = ((System.Drawing.Image)(resources.GetObject("button4.Image")));
+            this.button4.Location = new System.Drawing.Point(1011, 320);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(237, 212);
+            this.button4.TabIndex = 65;
+            this.button4.UseVisualStyleBackColor = false;
             // 
-            // pictureBox2
+            // button5
             // 
-            this.pictureBox2.BackColor = System.Drawing.Color.Tan;
-            this.pictureBox2.Image = global::Nito_Shop_System.Properties.Resources._943099189_1135711685905453_3329464121782992144_n__1___1_;
-            this.pictureBox2.Location = new System.Drawing.Point(515, 346);
-            this.pictureBox2.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(156, 130);
-            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox2.TabIndex = 63;
-            this.pictureBox2.TabStop = false;
+            this.button5.BackColor = System.Drawing.Color.Tan;
+            this.button5.Image = ((System.Drawing.Image)(resources.GetObject("button5.Image")));
+            this.button5.Location = new System.Drawing.Point(1275, 320);
+            this.button5.Name = "button5";
+            this.button5.Size = new System.Drawing.Size(237, 212);
+            this.button5.TabIndex = 66;
+            this.button5.UseVisualStyleBackColor = false;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.BackColor = System.Drawing.Color.Tan;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label5.Location = new System.Drawing.Point(483, 494);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(207, 29);
+            this.label5.TabIndex = 67;
+            this.label5.Text = "Incoming Orders";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.BackColor = System.Drawing.Color.Tan;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label6.Location = new System.Drawing.Point(756, 494);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(208, 29);
+            this.label6.TabIndex = 68;
+            this.label6.Text = "Outgoing Orders";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.BackColor = System.Drawing.Color.Tan;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label7.Location = new System.Drawing.Point(1068, 494);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(118, 29);
+            this.label7.TabIndex = 69;
+            this.label7.Text = "Inventory";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.BackColor = System.Drawing.Color.Tan;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label8.Location = new System.Drawing.Point(1355, 494);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(79, 29);
+            this.label8.TabIndex = 70;
+            this.label8.Text = "Sales";
             // 
             // NitoHomeScreen
             // 
@@ -295,16 +268,16 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(1579, 814);
-            this.Controls.Add(this.pictureBox5);
-            this.Controls.Add(this.pictureBox4);
-            this.Controls.Add(this.pictureBox3);
-            this.Controls.Add(this.pictureBox2);
+            this.Controls.Add(this.label8);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.label5);
+            this.Controls.Add(this.button5);
+            this.Controls.Add(this.button4);
+            this.Controls.Add(this.button3);
+            this.Controls.Add(this.button2);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.salesBtn);
-            this.Controls.Add(this.inventoryBtn);
-            this.Controls.Add(this.outgoingBtn);
-            this.Controls.Add(this.incomingBtn);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "NitoHomeScreen";
@@ -316,19 +289,12 @@
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
         #endregion
-        private System.Windows.Forms.Button incomingBtn;
-        private System.Windows.Forms.Button outgoingBtn;
-        private System.Windows.Forms.Button salesBtn;
-        private System.Windows.Forms.Button inventoryBtn;
         private System.Windows.Forms.Button logoutBtn;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Panel panel2;
@@ -336,12 +302,16 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.PictureBox pictureBox2;
-        private System.Windows.Forms.PictureBox pictureBox3;
-        private System.Windows.Forms.PictureBox pictureBox4;
-        private System.Windows.Forms.PictureBox pictureBox5;
         private System.Windows.Forms.PictureBox pictureBox6;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button button3;
+        private System.Windows.Forms.Button button4;
+        private System.Windows.Forms.Button button5;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label8;
     }
 }
