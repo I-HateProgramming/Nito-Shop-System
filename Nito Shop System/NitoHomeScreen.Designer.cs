@@ -39,10 +39,10 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
+            this.incomingBtn = new System.Windows.Forms.Button();
+            this.outgoingBtn = new System.Windows.Forms.Button();
+            this.inventoryBtn = new System.Windows.Forms.Button();
+            this.salesBtn = new System.Windows.Forms.Button();
             this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
@@ -174,45 +174,49 @@
             this.button1.Text = "Home";
             this.button1.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // incomingBtn
             // 
-            this.button2.BackColor = System.Drawing.Color.Tan;
-            this.button2.Image = ((System.Drawing.Image)(resources.GetObject("button2.Image")));
-            this.button2.Location = new System.Drawing.Point(469, 320);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(237, 212);
-            this.button2.TabIndex = 63;
-            this.button2.UseVisualStyleBackColor = false;
+            this.incomingBtn.BackColor = System.Drawing.Color.Tan;
+            this.incomingBtn.Image = ((System.Drawing.Image)(resources.GetObject("incomingBtn.Image")));
+            this.incomingBtn.Location = new System.Drawing.Point(469, 320);
+            this.incomingBtn.Name = "incomingBtn";
+            this.incomingBtn.Size = new System.Drawing.Size(237, 212);
+            this.incomingBtn.TabIndex = 63;
+            this.incomingBtn.UseVisualStyleBackColor = false;
+            this.incomingBtn.Click += new System.EventHandler(this.incomingBtn_Click);
             // 
-            // button3
+            // outgoingBtn
             // 
-            this.button3.BackColor = System.Drawing.Color.Tan;
-            this.button3.Image = ((System.Drawing.Image)(resources.GetObject("button3.Image")));
-            this.button3.Location = new System.Drawing.Point(740, 320);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(237, 212);
-            this.button3.TabIndex = 64;
-            this.button3.UseVisualStyleBackColor = false;
+            this.outgoingBtn.BackColor = System.Drawing.Color.Tan;
+            this.outgoingBtn.Image = ((System.Drawing.Image)(resources.GetObject("outgoingBtn.Image")));
+            this.outgoingBtn.Location = new System.Drawing.Point(740, 320);
+            this.outgoingBtn.Name = "outgoingBtn";
+            this.outgoingBtn.Size = new System.Drawing.Size(237, 212);
+            this.outgoingBtn.TabIndex = 64;
+            this.outgoingBtn.UseVisualStyleBackColor = false;
+            this.outgoingBtn.Click += new System.EventHandler(this.outgoingBtn_Click);
             // 
-            // button4
+            // inventoryBtn
             // 
-            this.button4.BackColor = System.Drawing.Color.Tan;
-            this.button4.Image = ((System.Drawing.Image)(resources.GetObject("button4.Image")));
-            this.button4.Location = new System.Drawing.Point(1011, 320);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(237, 212);
-            this.button4.TabIndex = 65;
-            this.button4.UseVisualStyleBackColor = false;
+            this.inventoryBtn.BackColor = System.Drawing.Color.Tan;
+            this.inventoryBtn.Image = ((System.Drawing.Image)(resources.GetObject("inventoryBtn.Image")));
+            this.inventoryBtn.Location = new System.Drawing.Point(1011, 320);
+            this.inventoryBtn.Name = "inventoryBtn";
+            this.inventoryBtn.Size = new System.Drawing.Size(237, 212);
+            this.inventoryBtn.TabIndex = 65;
+            this.inventoryBtn.UseVisualStyleBackColor = false;
+            this.inventoryBtn.Click += new System.EventHandler(this.inventoryBtn_Click);
             // 
-            // button5
+            // salesBtn
             // 
-            this.button5.BackColor = System.Drawing.Color.Tan;
-            this.button5.Image = ((System.Drawing.Image)(resources.GetObject("button5.Image")));
-            this.button5.Location = new System.Drawing.Point(1275, 320);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(237, 212);
-            this.button5.TabIndex = 66;
-            this.button5.UseVisualStyleBackColor = false;
+            this.salesBtn.BackColor = System.Drawing.Color.Tan;
+            this.salesBtn.Image = ((System.Drawing.Image)(resources.GetObject("salesBtn.Image")));
+            this.salesBtn.Location = new System.Drawing.Point(1275, 320);
+            this.salesBtn.Name = "salesBtn";
+            this.salesBtn.Size = new System.Drawing.Size(237, 212);
+            this.salesBtn.TabIndex = 66;
+            this.salesBtn.UseVisualStyleBackColor = false;
+            this.salesBtn.Click += new System.EventHandler(this.salesBtn_Click);
             // 
             // label5
             // 
@@ -272,10 +276,10 @@
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
-            this.Controls.Add(this.button5);
-            this.Controls.Add(this.button4);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button2);
+            this.Controls.Add(this.salesBtn);
+            this.Controls.Add(this.inventoryBtn);
+            this.Controls.Add(this.outgoingBtn);
+            this.Controls.Add(this.incomingBtn);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
@@ -305,10 +309,10 @@
         private System.Windows.Forms.PictureBox pictureBox6;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button5;
+        private System.Windows.Forms.Button incomingBtn;
+        private System.Windows.Forms.Button outgoingBtn;
+        private System.Windows.Forms.Button inventoryBtn;
+        private System.Windows.Forms.Button salesBtn;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
