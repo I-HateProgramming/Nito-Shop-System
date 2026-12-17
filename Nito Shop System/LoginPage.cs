@@ -69,10 +69,5 @@ namespace Nito_Shop_System
             txtUserName.Focus();
         }
 
-        private void exitBtn_Click(object sender, EventArgs e)
-        {
-            Helper.ConfirmExit();
-        }
-
     }
 }

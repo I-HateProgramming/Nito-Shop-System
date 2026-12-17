@@ -338,6 +338,7 @@
             this.Controls.Add(this.txtSearch);
             this.Controls.Add(this.addProductBtn);
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.MaximizeBox = false;
             this.Name = "inventoryForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Nito Warehouse Management System";

@@ -30,7 +30,6 @@
         {
             this.loginBtn = new System.Windows.Forms.Button();
             this.clearBtn = new System.Windows.Forms.Button();
-            this.exitBtn = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.txtPassword = new System.Windows.Forms.TextBox();
@@ -48,10 +47,10 @@
             this.loginBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.loginBtn.Font = new System.Drawing.Font("Arial", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.loginBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.loginBtn.Location = new System.Drawing.Point(628, 606);
+            this.loginBtn.Location = new System.Drawing.Point(627, 606);
             this.loginBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.loginBtn.Name = "loginBtn";
-            this.loginBtn.Size = new System.Drawing.Size(253, 58);
+            this.loginBtn.Size = new System.Drawing.Size(325, 58);
             this.loginBtn.TabIndex = 5;
             this.loginBtn.Text = "Login";
             this.loginBtn.UseVisualStyleBackColor = false;
@@ -62,28 +61,14 @@
             this.clearBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.clearBtn.Font = new System.Drawing.Font("Arial", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.clearBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.clearBtn.Location = new System.Drawing.Point(399, 606);
+            this.clearBtn.Location = new System.Drawing.Point(287, 606);
             this.clearBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.clearBtn.Name = "clearBtn";
-            this.clearBtn.Size = new System.Drawing.Size(224, 58);
+            this.clearBtn.Size = new System.Drawing.Size(325, 58);
             this.clearBtn.TabIndex = 6;
             this.clearBtn.Text = "Clear";
             this.clearBtn.UseVisualStyleBackColor = false;
             this.clearBtn.Click += new System.EventHandler(this.clearBtn_Click);
-            // 
-            // exitBtn
-            // 
-            this.exitBtn.BackColor = System.Drawing.Color.SaddleBrown;
-            this.exitBtn.Font = new System.Drawing.Font("Arial", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.exitBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.exitBtn.Location = new System.Drawing.Point(161, 606);
-            this.exitBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.exitBtn.Name = "exitBtn";
-            this.exitBtn.Size = new System.Drawing.Size(232, 58);
-            this.exitBtn.TabIndex = 7;
-            this.exitBtn.Text = "Exit";
-            this.exitBtn.UseVisualStyleBackColor = false;
-            this.exitBtn.Click += new System.EventHandler(this.exitBtn_Click);
             // 
             // label1
             // 
@@ -91,7 +76,7 @@
             this.label1.ForeColor = System.Drawing.Color.SaddleBrown;
             this.label1.Location = new System.Drawing.Point(11, 122);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(142, 42);
+            this.label1.Size = new System.Drawing.Size(158, 42);
             this.label1.TabIndex = 15;
             this.label1.Text = "Nito Handicrafts";
             // 
@@ -183,11 +168,11 @@
             this.Controls.Add(this.txtPassword);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.txtUserName);
-            this.Controls.Add(this.exitBtn);
             this.Controls.Add(this.clearBtn);
             this.Controls.Add(this.loginBtn);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.MaximizeBox = false;
             this.Name = "LoginPage";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Nito Warehouse Management System";
@@ -201,7 +186,6 @@
         #endregion
         private System.Windows.Forms.Button loginBtn;
         private System.Windows.Forms.Button clearBtn;
-        private System.Windows.Forms.Button exitBtn;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.TextBox txtPassword;

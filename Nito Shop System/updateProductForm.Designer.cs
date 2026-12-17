@@ -227,9 +227,10 @@
             this.Controls.Add(this.label6);
             this.Controls.Add(this.priceTxt);
             this.Controls.Add(this.label3);
+            this.MaximizeBox = false;
             this.Name = "updateProductForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Edit Product";
+            this.Text = "Nito Warehouse Management System";
             this.Load += new System.EventHandler(this.updateProductForm_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

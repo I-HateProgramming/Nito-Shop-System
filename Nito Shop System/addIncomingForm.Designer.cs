@@ -29,9 +29,10 @@
         private void InitializeComponent()
         {
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label9 = new System.Windows.Forms.Label();
             this.saveBtn = new System.Windows.Forms.Button();
@@ -71,7 +72,7 @@
             this.panel1.Location = new System.Drawing.Point(1, -1);
             this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1210, 74);
+            this.panel1.Size = new System.Drawing.Size(1264, 74);
             this.panel1.TabIndex = 80;
             // 
             // label9
@@ -288,7 +289,7 @@
             this.orderTotalTextLbl.AutoSize = true;
             this.orderTotalTextLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.orderTotalTextLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.orderTotalTextLbl.Location = new System.Drawing.Point(889, 553);
+            this.orderTotalTextLbl.Location = new System.Drawing.Point(903, 553);
             this.orderTotalTextLbl.Name = "orderTotalTextLbl";
             this.orderTotalTextLbl.Size = new System.Drawing.Size(182, 32);
             this.orderTotalTextLbl.TabIndex = 102;
@@ -299,7 +300,7 @@
             this.orderTotalLbl.AutoSize = true;
             this.orderTotalLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.orderTotalLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.orderTotalLbl.Location = new System.Drawing.Point(1065, 553);
+            this.orderTotalLbl.Location = new System.Drawing.Point(1081, 553);
             this.orderTotalLbl.Name = "orderTotalLbl";
             this.orderTotalLbl.Size = new System.Drawing.Size(67, 32);
             this.orderTotalLbl.TabIndex = 103;
@@ -343,14 +344,14 @@
             this.colQty,
             this.colUnitPrice,
             this.colSubtotal});
-            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = System.Drawing.Color.Tan;
-            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvItems.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.Tan;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvItems.DefaultCellStyle = dataGridViewCellStyle5;
             this.dgvItems.Location = new System.Drawing.Point(665, 98);
             this.dgvItems.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvItems.Name = "dgvItems";
@@ -359,7 +360,7 @@
             this.dgvItems.RowHeadersWidth = 51;
             this.dgvItems.RowTemplate.Height = 30;
             this.dgvItems.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvItems.Size = new System.Drawing.Size(520, 440);
+            this.dgvItems.Size = new System.Drawing.Size(572, 440);
             this.dgvItems.TabIndex = 101;
             // 
             // colProductID
@@ -375,6 +376,7 @@
             // 
             this.colProduct.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
             this.colProduct.DataPropertyName = "ProductName";
+            this.colProduct.FillWeight = 180F;
             this.colProduct.HeaderText = "Product";
             this.colProduct.MinimumWidth = 6;
             this.colProduct.Name = "colProduct";
@@ -383,6 +385,8 @@
             // colQty
             // 
             this.colQty.DataPropertyName = "Quantity";
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.colQty.DefaultCellStyle = dataGridViewCellStyle2;
             this.colQty.HeaderText = "Quantity";
             this.colQty.MinimumWidth = 6;
             this.colQty.Name = "colQty";
@@ -391,9 +395,10 @@
             // colUnitPrice
             // 
             this.colUnitPrice.DataPropertyName = "UnitPrice";
-            dataGridViewCellStyle2.Format = "C2";
-            dataGridViewCellStyle2.NullValue = null;
-            this.colUnitPrice.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.Format = "C2";
+            dataGridViewCellStyle3.NullValue = null;
+            this.colUnitPrice.DefaultCellStyle = dataGridViewCellStyle3;
             this.colUnitPrice.HeaderText = "Unit Price";
             this.colUnitPrice.MinimumWidth = 6;
             this.colUnitPrice.Name = "colUnitPrice";
@@ -402,9 +407,10 @@
             // colSubtotal
             // 
             this.colSubtotal.DataPropertyName = "Subtotal";
-            dataGridViewCellStyle3.Format = "C2";
-            dataGridViewCellStyle3.NullValue = null;
-            this.colSubtotal.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle4.Format = "C2";
+            dataGridViewCellStyle4.NullValue = null;
+            this.colSubtotal.DefaultCellStyle = dataGridViewCellStyle4;
+            this.colSubtotal.FillWeight = 180F;
             this.colSubtotal.HeaderText = "Subtotal";
             this.colSubtotal.MinimumWidth = 6;
             this.colSubtotal.Name = "colSubtotal";
@@ -415,7 +421,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
-            this.ClientSize = new System.Drawing.Size(1210, 685);
+            this.ClientSize = new System.Drawing.Size(1264, 685);
             this.Controls.Add(this.orderTotalLbl);
             this.Controls.Add(this.orderTotalTextLbl);
             this.Controls.Add(this.removeItemBtn);
@@ -438,6 +444,7 @@
             this.Controls.Add(this.cmbProduct);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
+            this.MaximizeBox = false;
             this.Name = "addIncomingForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Nito Warehouse Management System";

@@ -184,7 +184,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label1.Location = new System.Drawing.Point(34, 156);
+            this.label1.Location = new System.Drawing.Point(31, 104);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(263, 32);
             this.label1.TabIndex = 69;
@@ -195,7 +195,7 @@
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label2.Location = new System.Drawing.Point(190, 104);
+            this.label2.Location = new System.Drawing.Point(187, 156);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(107, 32);
             this.label2.TabIndex = 70;
@@ -206,7 +206,7 @@
             this.purchaseOrderResultLbl.AutoSize = true;
             this.purchaseOrderResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.purchaseOrderResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.purchaseOrderResultLbl.Location = new System.Drawing.Point(303, 156);
+            this.purchaseOrderResultLbl.Location = new System.Drawing.Point(300, 104);
             this.purchaseOrderResultLbl.Name = "purchaseOrderResultLbl";
             this.purchaseOrderResultLbl.Size = new System.Drawing.Size(164, 32);
             this.purchaseOrderResultLbl.TabIndex = 71;
@@ -217,7 +217,7 @@
             this.artisanResultLbl.AutoSize = true;
             this.artisanResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.artisanResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.artisanResultLbl.Location = new System.Drawing.Point(303, 104);
+            this.artisanResultLbl.Location = new System.Drawing.Point(300, 156);
             this.artisanResultLbl.Name = "artisanResultLbl";
             this.artisanResultLbl.Size = new System.Drawing.Size(164, 32);
             this.artisanResultLbl.TabIndex = 72;
@@ -307,6 +307,7 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.dgvOrderDetails);
+            this.MaximizeBox = false;
             this.Name = "orderDetailsForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Nito Warehouse Management System";
