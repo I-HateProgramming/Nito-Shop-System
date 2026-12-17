@@ -216,5 +216,25 @@ namespace Nito_Shop_System
 
         }
 
+        private void quantityTxt_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void unitPriceTxt_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsDigit(e.KeyChar) && e.KeyChar != '.' && !char.IsControl(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+
+            if (e.KeyChar == '.' && unitPriceTxt.Text.Contains("."))
+            {
+                e.Handled = true;
+            }
+        }
     }
 }

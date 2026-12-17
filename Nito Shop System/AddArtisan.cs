@@ -80,5 +80,35 @@ namespace Nito_Shop_System
         {
             Helper.Cancel(this);
         }
+
+        private void artisanNameTxt_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (!char.IsLetter(e.KeyChar) && e.KeyChar != ' ' && !char.IsControl(e.KeyChar))
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void artisanNumberTxt_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            int maxLength = 13;
+
+            if (char.IsControl(e.KeyChar))
+                return;
+
+            if (artisanNumberTxt.Text.Length >= maxLength && artisanNumberTxt.SelectionLength == 0)
+            {
+                e.Handled = true;
+                return;
+            }
+
+            if (char.IsDigit(e.KeyChar))
+                return;
+
+            if (e.KeyChar == '+' && artisanNumberTxt.SelectionStart == 0 && !artisanNumberTxt.Text.Contains("+"))
+                return;
+
+            e.Handled = true;
+        }
     }
 }

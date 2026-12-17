@@ -40,6 +40,10 @@
             this.artisanEmailTxt = new System.Windows.Forms.TextBox();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label9 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -123,6 +127,7 @@
             this.artisanNameTxt.Name = "artisanNameTxt";
             this.artisanNameTxt.Size = new System.Drawing.Size(369, 36);
             this.artisanNameTxt.TabIndex = 66;
+            this.artisanNameTxt.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.artisanNameTxt_KeyPress);
             // 
             // artisanAddressTxt
             // 
@@ -141,6 +146,7 @@
             this.artisanNumberTxt.Name = "artisanNumberTxt";
             this.artisanNumberTxt.Size = new System.Drawing.Size(364, 36);
             this.artisanNumberTxt.TabIndex = 68;
+            this.artisanNumberTxt.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.artisanNumberTxt_KeyPress);
             // 
             // artisanEmailTxt
             // 
@@ -172,12 +178,60 @@
             this.label9.TabIndex = 18;
             this.label9.Text = "Artisan Details";
             // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Red;
+            this.label5.Location = new System.Drawing.Point(142, 138);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(25, 32);
+            this.label5.TabIndex = 82;
+            this.label5.Text = "*";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.Red;
+            this.label6.Location = new System.Drawing.Point(177, 224);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(25, 32);
+            this.label6.TabIndex = 83;
+            this.label6.Text = "*";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.Red;
+            this.label7.Location = new System.Drawing.Point(177, 320);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(25, 32);
+            this.label7.TabIndex = 84;
+            this.label7.Text = "*";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.Red;
+            this.label8.Location = new System.Drawing.Point(142, 411);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(25, 32);
+            this.label8.TabIndex = 85;
+            this.label8.Text = "*";
+            // 
             // AddArtisan
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
             this.ClientSize = new System.Drawing.Size(526, 590);
+            this.Controls.Add(this.label8);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.label5);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.artisanEmailTxt);
             this.Controls.Add(this.artisanNumberTxt);
@@ -214,5 +268,9 @@
         private System.Windows.Forms.TextBox artisanEmailTxt;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label8;
     }
 }
