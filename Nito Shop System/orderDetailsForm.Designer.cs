@@ -28,12 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(orderDetailsForm));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dgvOrderDetails = new System.Windows.Forms.DataGridView();
             this.panel2 = new System.Windows.Forms.Panel();
             this.backBtn = new System.Windows.Forms.Button();
@@ -48,7 +48,12 @@
             this.orderDateLbl = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
-            this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.contactResultLbl = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.emailResultLbl = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.addressResultLbl = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
             this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.UnitPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -66,30 +71,29 @@
             this.dgvOrderDetails.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvOrderDetails.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.DisplayedCells;
             this.dgvOrderDetails.BackgroundColor = System.Drawing.Color.OldLace;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.Ivory;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvOrderDetails.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.Ivory;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvOrderDetails.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle6;
             this.dgvOrderDetails.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvOrderDetails.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.Column2,
             this.Column3,
             this.Column4,
             this.UnitPrice,
             this.TotalPrice});
-            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = System.Drawing.Color.Tan;
-            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvOrderDetails.DefaultCellStyle = dataGridViewCellStyle5;
-            this.dgvOrderDetails.Location = new System.Drawing.Point(37, 234);
+            dataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle10.BackColor = System.Drawing.Color.Tan;
+            dataGridViewCellStyle10.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle10.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle10.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle10.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle10.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvOrderDetails.DefaultCellStyle = dataGridViewCellStyle10;
+            this.dgvOrderDetails.Location = new System.Drawing.Point(37, 358);
             this.dgvOrderDetails.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvOrderDetails.Name = "dgvOrderDetails";
             this.dgvOrderDetails.ReadOnly = true;
@@ -154,7 +158,7 @@
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label2.Location = new System.Drawing.Point(187, 156);
+            this.label2.Location = new System.Drawing.Point(31, 156);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(107, 32);
             this.label2.TabIndex = 70;
@@ -176,7 +180,7 @@
             this.artisanResultLbl.AutoSize = true;
             this.artisanResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.artisanResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.artisanResultLbl.Location = new System.Drawing.Point(300, 156);
+            this.artisanResultLbl.Location = new System.Drawing.Point(144, 156);
             this.artisanResultLbl.Name = "artisanResultLbl";
             this.artisanResultLbl.Size = new System.Drawing.Size(164, 32);
             this.artisanResultLbl.TabIndex = 72;
@@ -187,7 +191,7 @@
             this.totalPriceToPayLbl.AutoSize = true;
             this.totalPriceToPayLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.totalPriceToPayLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.totalPriceToPayLbl.Location = new System.Drawing.Point(814, 639);
+            this.totalPriceToPayLbl.Location = new System.Drawing.Point(814, 763);
             this.totalPriceToPayLbl.Name = "totalPriceToPayLbl";
             this.totalPriceToPayLbl.Size = new System.Drawing.Size(67, 32);
             this.totalPriceToPayLbl.TabIndex = 74;
@@ -198,7 +202,7 @@
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.label4.Location = new System.Drawing.Point(553, 639);
+            this.label4.Location = new System.Drawing.Point(553, 763);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(255, 32);
             this.label4.TabIndex = 73;
@@ -248,12 +252,71 @@
             this.label7.TabIndex = 75;
             this.label7.Text = "Order Date:";
             // 
-            // Column2
+            // contactResultLbl
             // 
-            this.Column2.HeaderText = "Order ID";
-            this.Column2.MinimumWidth = 6;
-            this.Column2.Name = "Column2";
-            this.Column2.ReadOnly = true;
+            this.contactResultLbl.AutoSize = true;
+            this.contactResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.contactResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.contactResultLbl.Location = new System.Drawing.Point(204, 203);
+            this.contactResultLbl.Name = "contactResultLbl";
+            this.contactResultLbl.Size = new System.Drawing.Size(164, 32);
+            this.contactResultLbl.TabIndex = 80;
+            this.contactResultLbl.Text = "__________";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label5.Location = new System.Drawing.Point(31, 203);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(167, 32);
+            this.label5.TabIndex = 79;
+            this.label5.Text = "Contact No.:";
+            // 
+            // emailResultLbl
+            // 
+            this.emailResultLbl.AutoSize = true;
+            this.emailResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.emailResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.emailResultLbl.Location = new System.Drawing.Point(126, 252);
+            this.emailResultLbl.Name = "emailResultLbl";
+            this.emailResultLbl.Size = new System.Drawing.Size(164, 32);
+            this.emailResultLbl.TabIndex = 82;
+            this.emailResultLbl.Text = "__________";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label9.Location = new System.Drawing.Point(31, 252);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(89, 32);
+            this.label9.TabIndex = 81;
+            this.label9.Text = "Email:";
+            // 
+            // addressResultLbl
+            // 
+            this.addressResultLbl.AutoSize = true;
+            this.addressResultLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.addressResultLbl.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.addressResultLbl.Location = new System.Drawing.Point(159, 301);
+            this.addressResultLbl.Name = "addressResultLbl";
+            this.addressResultLbl.Size = new System.Drawing.Size(164, 32);
+            this.addressResultLbl.TabIndex = 84;
+            this.addressResultLbl.Text = "__________";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.ForeColor = System.Drawing.Color.SaddleBrown;
+            this.label12.Location = new System.Drawing.Point(31, 301);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(122, 32);
+            this.label12.TabIndex = 83;
+            this.label12.Text = "Address:";
             // 
             // Column3
             // 
@@ -264,8 +327,8 @@
             // 
             // Column4
             // 
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            this.Column4.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.Column4.DefaultCellStyle = dataGridViewCellStyle7;
             this.Column4.HeaderText = "Quantity";
             this.Column4.MinimumWidth = 6;
             this.Column4.Name = "Column4";
@@ -273,10 +336,10 @@
             // 
             // UnitPrice
             // 
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle3.Format = "C2";
-            dataGridViewCellStyle3.NullValue = null;
-            this.UnitPrice.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle8.Format = "C2";
+            dataGridViewCellStyle8.NullValue = null;
+            this.UnitPrice.DefaultCellStyle = dataGridViewCellStyle8;
             this.UnitPrice.HeaderText = "Unit Price";
             this.UnitPrice.MinimumWidth = 6;
             this.UnitPrice.Name = "UnitPrice";
@@ -285,9 +348,9 @@
             // TotalPrice
             // 
             this.TotalPrice.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            dataGridViewCellStyle4.Format = "C2";
-            dataGridViewCellStyle4.NullValue = null;
-            this.TotalPrice.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle9.Format = "C2";
+            dataGridViewCellStyle9.NullValue = null;
+            this.TotalPrice.DefaultCellStyle = dataGridViewCellStyle9;
             this.TotalPrice.HeaderText = "Total Price";
             this.TotalPrice.MinimumWidth = 6;
             this.TotalPrice.Name = "TotalPrice";
@@ -298,7 +361,13 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Ivory;
-            this.ClientSize = new System.Drawing.Size(1069, 692);
+            this.ClientSize = new System.Drawing.Size(1114, 804);
+            this.Controls.Add(this.addressResultLbl);
+            this.Controls.Add(this.label12);
+            this.Controls.Add(this.emailResultLbl);
+            this.Controls.Add(this.label9);
+            this.Controls.Add(this.contactResultLbl);
+            this.Controls.Add(this.label5);
             this.Controls.Add(this.expectedDateLbl);
             this.Controls.Add(this.orderDateLbl);
             this.Controls.Add(this.label6);
@@ -340,7 +409,12 @@
         private System.Windows.Forms.Label orderDateLbl;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
+        private System.Windows.Forms.Label contactResultLbl;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label emailResultLbl;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label addressResultLbl;
+        private System.Windows.Forms.Label label12;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
         private System.Windows.Forms.DataGridViewTextBoxColumn UnitPrice;
