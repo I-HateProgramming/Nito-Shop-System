@@ -9,14 +9,28 @@ namespace Nito_Shop_System
 {
     public static class Helper
     {
-
-        public static void ConfirmExit()
+        public static bool isChangingForm = false;
+        public static void ConfirmExit(object sender, FormClosingEventArgs e)
         {
-            DialogResult result;
-            result = MessageBox.Show("Are you sure you want to exit?", "Confirm Exit", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (isChangingForm)
+            {
+                return;
+            }
+
+            if (e.CloseReason != CloseReason.UserClosing)
+            {
+                return;
+            }
+
+            DialogResult result = MessageBox.Show("Are you sure you want to exit?", "Confirm Exit", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
             if (result == DialogResult.Yes)
             {
                 Application.Exit();
+            }
+            else
+            {
+                e.Cancel = true;
             }
         }
 
@@ -24,14 +38,18 @@ namespace Nito_Shop_System
         {
             LoginPage login = new LoginPage();
             login.Show();
+            isChangingForm = true;
             currentForm.Close();
+            isChangingForm = false;
         }
 
         public static void toHomeScreen(Form currentForm)
         {
             NitoHomeScreen homescreen = new NitoHomeScreen();
             homescreen.Show();
+            isChangingForm = true;
             currentForm.Close();
+            isChangingForm = false;
         }
 
         public static void Cancel(Form currentForm)

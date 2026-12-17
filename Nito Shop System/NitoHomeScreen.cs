@@ -15,6 +15,7 @@ namespace Nito_Shop_System
         public NitoHomeScreen()
         {
             InitializeComponent();
+            this.FormClosing += Helper.ConfirmExit;
         }
 
         private void logoutBtn_Click(object sender, EventArgs e)

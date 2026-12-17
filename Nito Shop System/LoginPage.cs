@@ -17,6 +17,7 @@ namespace Nito_Shop_System
         public LoginPage()
         {
             InitializeComponent();
+            this.FormClosing += Helper.ConfirmExit;
             txtPassword.UseSystemPasswordChar = true;
         }
 

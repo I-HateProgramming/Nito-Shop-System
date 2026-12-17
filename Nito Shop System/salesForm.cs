@@ -15,6 +15,7 @@ namespace Nito_Shop_System
         public salesForm()
         {
             InitializeComponent();
+            this.FormClosing += Helper.ConfirmExit;
         }
 
         private void backBtn_Click(object sender, EventArgs e)
