@@ -464,7 +464,7 @@
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "outgoingForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Outgoing Orders";
+            this.Text = "Nito Warehouse Management System";
             ((System.ComponentModel.ISupportInitialize)(this.dgvOutgoing)).EndInit();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

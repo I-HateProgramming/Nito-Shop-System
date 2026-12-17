@@ -191,7 +191,7 @@
             this.Controls.Add(this.label1);
             this.Name = "AddArtisan";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "AddArtisan";
+            this.Text = "Nito Warehouse Management System";
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.ResumeLayout(false);

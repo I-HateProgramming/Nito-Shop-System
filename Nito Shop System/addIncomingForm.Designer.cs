@@ -288,7 +288,7 @@
             this.orderTotalTextLbl.AutoSize = true;
             this.orderTotalTextLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.orderTotalTextLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.orderTotalTextLbl.Location = new System.Drawing.Point(903, 553);
+            this.orderTotalTextLbl.Location = new System.Drawing.Point(889, 553);
             this.orderTotalTextLbl.Name = "orderTotalTextLbl";
             this.orderTotalTextLbl.Size = new System.Drawing.Size(182, 32);
             this.orderTotalTextLbl.TabIndex = 102;
@@ -299,7 +299,7 @@
             this.orderTotalLbl.AutoSize = true;
             this.orderTotalLbl.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.orderTotalLbl.ForeColor = System.Drawing.Color.SaddleBrown;
-            this.orderTotalLbl.Location = new System.Drawing.Point(1077, 553);
+            this.orderTotalLbl.Location = new System.Drawing.Point(1065, 553);
             this.orderTotalLbl.Name = "orderTotalLbl";
             this.orderTotalLbl.Size = new System.Drawing.Size(67, 32);
             this.orderTotalLbl.TabIndex = 103;
@@ -310,7 +310,7 @@
             this.removeItemBtn.BackColor = System.Drawing.Color.SaddleBrown;
             this.removeItemBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.removeItemBtn.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.removeItemBtn.Location = new System.Drawing.Point(665, 548);
+            this.removeItemBtn.Location = new System.Drawing.Point(665, 546);
             this.removeItemBtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.removeItemBtn.Name = "removeItemBtn";
             this.removeItemBtn.Size = new System.Drawing.Size(232, 44);
@@ -440,7 +440,7 @@
             this.Controls.Add(this.label2);
             this.Name = "addIncomingForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "New Incoming Order";
+            this.Text = "Nito Warehouse Management System";
             this.Load += new System.EventHandler(this.addIncomingForm_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
