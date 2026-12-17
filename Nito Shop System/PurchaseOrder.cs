@@ -66,5 +66,28 @@ namespace Nito_Shop_System
             return orderId;
         }
 
+        public void AddToExisting(int orderId)
+        {
+            foreach (OrderItem item in Items)
+            {
+                DataTable sameItem = dConnection.GetData("SELECT ItemID FROM Purchase_Order_Items WHERE PurchaseOrderID = " + orderId + " AND ProductID = " + item.ProductID);
+
+                if (sameItem.Rows.Count > 0)
+                {
+                    dConnection.Execute("UPDATE Purchase_Order_Items SET Quantity = Quantity + " + item.Quantity + " WHERE ItemID = " + sameItem.Rows[0]["ItemID"]);
+                }
+                else
+                {
+                    item.Save(orderId);
+                }
+            }
+
+            dConnection.Execute("UPDATE Purchase_Orders SET " +
+                                "TotalQuantity = (SELECT SUM(Quantity) FROM Purchase_Order_Items WHERE PurchaseOrderID = " + orderId + "), " +
+                                "TotalAmount = (SELECT SUM(Quantity * UnitPrice) FROM Purchase_Order_Items WHERE PurchaseOrderID = " + orderId + ") " +
+                                "WHERE PurchaseOrderID = " + orderId);
+        }
+
+
     }
 }

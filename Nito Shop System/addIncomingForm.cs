@@ -69,6 +69,24 @@ namespace Nito_Shop_System
 
             try
             {
+                DataTable pending = dConnection.GetData("SELECT TOP 1 PurchaseOrderID FROM Purchase_Orders WHERE ArtisanID = " + order.ArtisanID + " AND Status = 'Pending' ORDER BY PurchaseOrderID DESC");
+
+                if (pending.Rows.Count > 0)
+                {
+                    int oldId = Convert.ToInt32(pending.Rows[0]["PurchaseOrderID"]);
+
+                    DialogResult answer = MessageBox.Show("This artisan already has a pending order (No. " + oldId + ").\n\nYes = add these items to that order\nNo = create a new order",
+                                                          "Existing Order", MessageBoxButtons.YesNo);
+
+                    if (answer == DialogResult.Yes)
+                    {
+                        order.AddToExisting(oldId);
+                        MessageBox.Show("Items added to Purchase Order No. " + oldId);
+                        this.Close();
+                        return;
+                    }
+                }
+
                 int orderId = order.Save();
                 MessageBox.Show("Order added. Purchase Order No. " + orderId);
                 this.Close();
