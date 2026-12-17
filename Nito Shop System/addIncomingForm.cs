@@ -13,6 +13,7 @@ namespace Nito_Shop_System
     public partial class addIncomingForm: Form
     {
         PurchaseOrder order = new PurchaseOrder();
+        bool loading = true;
         public addIncomingForm()
         {
             InitializeComponent();
@@ -33,6 +34,8 @@ namespace Nito_Shop_System
             dgvItems.AutoGenerateColumns = false; //The grid tells the grid not to generate columns automatically. Ga dupe abi dayon do columns kuno
             orderDateDtp.Value = DateTime.Today;
             expectedDateDtp.Value = DateTime.Today.AddDays(7);
+
+            loading = false;
         }
 
         private void cancelBtn_Click(object sender, EventArgs e)
@@ -130,6 +133,11 @@ namespace Nito_Shop_System
         {
             string productId;
 
+            if (loading)
+            {
+                return;
+            }
+
             if (cmbProduct.SelectedIndex == -1 || cmbProduct.SelectedValue == null)
             {
                 quantityTxt.Clear();
@@ -138,14 +146,27 @@ namespace Nito_Shop_System
                 return;
             }
 
+            if (cmbArtisan.SelectedIndex == -1)
+            {
+                MessageBox.Show("Please select an artisan first.");
+                cmbProduct.SelectedIndex = -1;
+                return;
+            }
+
             productId = cmbProduct.SelectedValue.ToString();
             DataTable result = dConnection.GetData("SELECT Price FROM Product WHERE ProductID = " + productId);
 
             unitPriceTxt.Text = result.Rows[0][0].ToString();
             quantityTxt.Text = "1";
+            UpdateItemTotal();
         }
 
         private void quantityTxt_TextChanged(object sender, EventArgs e)
+        {
+            UpdateItemTotal();
+        }
+
+        private void UpdateItemTotal()
         {
             int quantity;
             decimal unitPrice;

@@ -279,6 +279,7 @@
             this.ProductId.MinimumWidth = 6;
             this.ProductId.Name = "ProductId";
             this.ProductId.ReadOnly = true;
+            this.ProductId.Visible = false;
             // 
             // ProductName
             // 

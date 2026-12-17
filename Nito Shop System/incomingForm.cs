@@ -70,7 +70,8 @@ namespace Nito_Shop_System
             string query = "SELECT Purchase_Orders.PurchaseOrderID, Artisan.ArtisanName, Purchase_Orders.OrderDate, Purchase_Orders.TotalQuantity, " +
                            "Purchase_Orders.ExpectedDate, Purchase_Orders.TotalAmount, Purchase_Orders.Status " +
                            "FROM Purchase_Orders " +
-                           "JOIN Artisan ON Purchase_Orders.ArtisanID = Artisan.ArtisanID";
+                           "JOIN Artisan ON Purchase_Orders.ArtisanID = Artisan.ArtisanID " +
+                           "WHERE Purchase_Orders.Status = 'Pending'"; ;
 
             dgvIncoming.DataSource = dConnection.GetData(query);
         }
