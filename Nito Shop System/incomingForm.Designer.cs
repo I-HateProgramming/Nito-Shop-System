@@ -30,10 +30,13 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(incomingForm));
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
             this.backBtn = new System.Windows.Forms.Button();
             this.label9 = new System.Windows.Forms.Label();
@@ -223,14 +226,14 @@
             this.colQuantity,
             this.colAmount,
             this.colStatus});
-            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = System.Drawing.Color.Tan;
-            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = System.Drawing.Color.Tan;
+            dataGridViewCellStyle8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle8.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvIncoming.DefaultCellStyle = dataGridViewCellStyle8;
             this.dgvIncoming.Location = new System.Drawing.Point(23, 179);
             this.dgvIncoming.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvIncoming.Name = "dgvIncoming";
@@ -244,6 +247,8 @@
             // colOrderNo
             // 
             this.colOrderNo.DataPropertyName = "PurchaseOrderID";
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.colOrderNo.DefaultCellStyle = dataGridViewCellStyle2;
             this.colOrderNo.FillWeight = 99.17308F;
             this.colOrderNo.HeaderText = "Product Order No.";
             this.colOrderNo.MinimumWidth = 6;
@@ -262,9 +267,9 @@
             // colOrderDate
             // 
             this.colOrderDate.DataPropertyName = "OrderDate";
-            dataGridViewCellStyle2.Format = "MMM dd, yyyy";
-            dataGridViewCellStyle2.NullValue = null;
-            this.colOrderDate.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle3.Format = "MMM dd, yyyy";
+            dataGridViewCellStyle3.NullValue = null;
+            this.colOrderDate.DefaultCellStyle = dataGridViewCellStyle3;
             this.colOrderDate.HeaderText = "Order Date";
             this.colOrderDate.MinimumWidth = 6;
             this.colOrderDate.Name = "colOrderDate";
@@ -273,9 +278,9 @@
             // colExpected
             // 
             this.colExpected.DataPropertyName = "ExpectedDate";
-            dataGridViewCellStyle3.Format = "MMM dd, yyyy";
-            dataGridViewCellStyle3.NullValue = null;
-            this.colExpected.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle4.Format = "MMM dd, yyyy";
+            dataGridViewCellStyle4.NullValue = null;
+            this.colExpected.DefaultCellStyle = dataGridViewCellStyle4;
             this.colExpected.FillWeight = 92.6338F;
             this.colExpected.HeaderText = "Expected Arrival Date";
             this.colExpected.MinimumWidth = 6;
@@ -285,6 +290,8 @@
             // colQuantity
             // 
             this.colQuantity.DataPropertyName = "TotalQuantity";
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.colQuantity.DefaultCellStyle = dataGridViewCellStyle5;
             this.colQuantity.FillWeight = 104.5558F;
             this.colQuantity.HeaderText = "Total Quantity";
             this.colQuantity.MinimumWidth = 6;
@@ -294,9 +301,9 @@
             // colAmount
             // 
             this.colAmount.DataPropertyName = "TotalAmount";
-            dataGridViewCellStyle4.Format = "C2";
-            dataGridViewCellStyle4.NullValue = "₱0.00";
-            this.colAmount.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle6.Format = "C2";
+            dataGridViewCellStyle6.NullValue = "₱0.00";
+            this.colAmount.DefaultCellStyle = dataGridViewCellStyle6;
             this.colAmount.FillWeight = 98.30702F;
             this.colAmount.HeaderText = "Amount";
             this.colAmount.MinimumWidth = 6;
@@ -307,6 +314,8 @@
             // 
             this.colStatus.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
             this.colStatus.DataPropertyName = "Status";
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.colStatus.DefaultCellStyle = dataGridViewCellStyle7;
             this.colStatus.FillWeight = 100.1776F;
             this.colStatus.HeaderText = "Status";
             this.colStatus.MinimumWidth = 6;
