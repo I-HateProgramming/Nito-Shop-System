@@ -27,13 +27,39 @@ namespace Nito_Shop_System
 
         private void LoadProducts()
         {
-            dgvInventory.DataSource = dConnection.GetData("SELECT * FROM Product");
+            string query = "SELECT * FROM Product WHERE 1 = 1";
+
+            string search = txtSearch.Text.Trim();
+            if (search != "" && search != "Search")
+            {
+                query += " AND ProductName LIKE '%" + search.Replace("'", "''") + "%'";
+            }
+
+            if (cmbCategory.Text != "" && cmbCategory.Text != "All Categories")
+            {
+                query += " AND Category = '" + cmbCategory.Text + "'";
+            }
+
+            if (cmbStockStatus.Text != "" && cmbStockStatus.Text != "All Stock Status")
+            {
+                query += " AND Status = '" + cmbStockStatus.Text + "'";
+            }
+
+            dgvInventory.DataSource = dConnection.GetData(query);
+        }
+
+        private void FilterChanged(object sender, EventArgs e)
+        {
+            LoadProducts();
         }
 
         private void showAllBtn_Click(object sender, EventArgs e)
         {
             try
             {
+                txtSearch.Text = "Search";
+                cmbCategory.SelectedIndex = 0;
+                cmbStockStatus.SelectedIndex = 0;
                 LoadProducts();
             }
             catch (Exception ex)
@@ -51,14 +77,15 @@ namespace Nito_Shop_System
 
         private void deleteBtn_Click(object sender, EventArgs e)
         {
-            string id = dgvInventory.CurrentRow.Cells["ProductId"].Value.ToString();
-            string name = dgvInventory.CurrentRow.Cells["ProductName"].Value.ToString();
-
+            string id, name;
             if (dgvInventory.CurrentRow == null)
             {
                 MessageBox.Show("Please select a product first.");
                 return;
             }
+
+            id = dgvInventory.CurrentRow.Cells["ProductId"].Value.ToString();
+            name = dgvInventory.CurrentRow.Cells["ProductName"].Value.ToString();
 
             DialogResult answer = MessageBox.Show("Delete " + name + "?", "Confirm Delete", MessageBoxButtons.YesNo);
 
@@ -104,40 +131,5 @@ namespace Nito_Shop_System
                 txtSearch.Text = "Search";
         }
 
-        private void filterBtn_Click(object sender, EventArgs e)
-        {
-            string query = "SELECT * FROM Product WHERE 1 = 1";
-
-            string search = txtSearch.Text.Trim();
-            if (search != "" && search != "Search")
-            {
-                query += " AND ProductName LIKE '%" + search + "%'";
-            }
-
-            if (cmbCategory.Text != "" && cmbCategory.Text != "All Categories")
-            {
-                query += " AND Category = '" + cmbCategory.Text + "'";
-            }
-
-            if (cmbStockStatus.Text != "" && cmbStockStatus.Text != "All Stock Status")
-            {
-                query += " AND Status = '" + cmbStockStatus.Text + "'";
-            }
-
-            try
-            {
-                DataTable result = dConnection.GetData(query);
-                dgvInventory.DataSource = result;
-
-                if (result.Rows.Count == 0)
-                {
-                    MessageBox.Show("No products found.");
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error: " + ex.Message);
-            }
-        }
     }
 }
